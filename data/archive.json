@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-11-28T22-10-42",
+      "scannedAt": "2026-11-28T22:10:42.211365+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Gearing Up For The Holidays",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/gearing-up-for-the-holidays-2-1697146.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. This week's selection of gear is...",
+          "image": "https://sprudge.com/wp-content/uploads/2026/02/coffee-gear-bookoo-2026.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-11-28T13:00:37+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Boquinha",
+          "source": "Standart",
+          "sourceUrl": "https://standartmag.com/blogs/journal/boquinha",
+          "summary": "From surviving three wars in the Vidigal Favela of Rio de Janeiro, Brazil during the 1990s to becoming a ‘coffee celebrity’ among professional surfers like Pedro Scooby, Gabriel Medina, Marcos Sifu, and Marcelo Trekinho in 2025, coffee has opened doors for Daniel Martins that he ",
+          "image": "http://standartmag.com/cdn/shop/articles/BVE25_454_Thumb-web_9232583f-f26f-4f58-94ca-c6bafdd8ceb6.webp?v=1786967583&width=2048",
+          "imageLocked": false,
+          "publishedAt": "2026-11-28T10:58:36+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Your daily coffee may be changing your gut in surprising ways",
+          "source": "Science Daily",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IaTlTcy1PQlIwWnVLOTZodGJnU1hjU3lvS21qdFN2YkV4ZFlfbkZiTUZ0UzhuYnd6dFNtaHNBdmlRTDN6RThmNXRwZXNSQUFuZWttdnVGWlluQzFRSTJOOWkxWm5UVkdNWWJiNXh1RQ",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-11-28T00:30:43+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "My Easy “Zen” Recipe for the Hario V60",
+          "source": "Coffee Chronicler",
+          "sourceUrl": "https://coffeechronicler.com/hario-v60-recipe-guide/",
+          "summary": "Here's everything you need to brew delicious and high clarity Hario V60 pour over coffee. The post My Easy “Zen” Recipe for the Hario V60 appeared first on The Coffee Chronicler .",
+          "image": "https://coffeechronicler.b-cdn.net/wp-content/uploads/2024/08/v60-brew-featured-image.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-11-28T11:08:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "Tokyo’s TurretCOFFEE brings an Earl Grey espresso latte to London for four days",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdG1CSUFaSGJaQ093Y3luN3kzaGpfWUM4RXc5enUzVFNKOFgyMXFLaWZCa2I1WTJ3UWZaa1R2VFRFXzJxUVRmY0xpc2RjRGRvb1VwUkFwV1RhNlhTWmhvVS1SaDN0SXB0R05ndU5LcW9UUEZqVjkzMUJNenVqdndwYWtCTW5vMHhFSy1uRHN3aTBXU21fRDhDSU5WYzd0TktZazlJWGhXNERhTUE",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-11-26T23:40:25+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Karma Coffee",
+          "source": "European Coffee Trip",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ua2JqRlRwQWE0bzNJMVNVa0tJUFZ6WWRxMDJTbV82N2JhR0lESVIzNy1WMGZBamkxX1dqNzBNOXpSVWFnV255czd5cjhnWW1kOEFOX2FMTTlJTmthU1QtSg",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-11-26T19:50:28+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-3",
+          "title": "Julius Meinl enters Italy’s horeca coffee top 5 with its largest buying, now is looking at regional roasters with turnover €5 million to 50",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPazNwLVNGLWVCazBWWVRqUVRWaUVtY29MRVZyVW1QT0ctendWQmpHLWhkRGhjbENteXljUVNEandUejFrdlNvb2xoRDFSV3ZQOWpiaTNGTExDNnZ1OVVpOVA5VVFHMWxZQzFDSm5SZHJDLVZNbEVwM3JYR01WYzBnQmNFZk5LNlZJRlpZYWR6RWt4RVpKTHdzbzBub296dmFjSUNMMGQxbUJWZEt3VGNqdG9EaWpsdHE2akRHSHRvUQ",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-11-26T15:50:39+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-4",
+          "title": "7:27 coffee shop",
+          "source": "European Coffee Trip",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRU0l5Vnk3NndOUG81b3R5NTZlUk5yZkJEekZUM25FSHIxUGJNaXhCTkRvRDVEWHA0OHpFUnpBUW5GTkp4ekJtZ2FMOGxRWUFyVEZjUGRKTnFvTUNFb2h4ZElubEtXalho",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-11-26T13:19:33+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-11-23",
       "scannedAt": "2026-11-28T18:41:49.233Z",
       "kind": "editorial_archive",
@@ -2541,84 +2643,6 @@
           "image": "https://coffeechronicler.b-cdn.net/wp-content/uploads/2023/01/grindsizeexplained.jpg",
           "imageLocked": false,
           "publishedAt": "2026-10-27T13:35:00+00:00",
-          "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-10-27T20-07-17",
-      "scannedAt": "2026-10-27T20:07:17.414964+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Sign Up For Sprudge Maps! Get Your Cafe Featured On Sprudge!",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/sign-up-for-sprudge-maps-get-your-cafe-featured-on-sprudge-1524072.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Sign up your cafe today.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/sprudge-maps-cheerleaders-buzzy-spesh.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-27T17:23:23+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "AI Coffee Defect Detector Gets Much Smarter When It Flips the Beans",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/10/27/ai-coffee-defect-detector-gets-much-smarter-when-it-flips-the-beans/",
-          "summary": "A new prototype coffee inspection system combines AI and a simple mechanical idea — flipping coffee beans over — to capture more data to improve defect detection. The prototype was...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/08/green-coffee-620x414.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-27T14:09:07+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Lovr Boys Cafe & Roastery is Pouring Hearts in Bonita Springs, Florida",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/10/27/lovr-boys-cafe-roastery-is-pouring-hearts-in-bonita-springs-florida/",
-          "summary": "Home is where the hearts are for Lovr Boys Cafe & Roastery in Bonita Springs, Florida. Between Adirondack-green walls, the 2,000-square-foot coffee shop that opened in late August includes a...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Lovr-Boys-Cafe-Roastery-Bonita-Springs-2-620x411.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-27T12:34:33+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Blueprint Coffee Is Giving Tariff Refunds Back To Their Customers",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/blueprint-coffee-is-giving-tariff-refunds-back-to-their-customers-1504991.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Blueprint is offering a 5% discount on coffee purchases until their tariff refund runs out.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/guji-bag-01.jpeg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-27T12:00:45+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Optimization of vibration parameters for selective coffee fruit harvesting on the basis of branch energy transfer characteristics",
-          "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XamlPYTNNRTFDeWxYa19MVl9CTC00dXRia3BMcDRaUFhBWU5oT2JSSmVLb2Yzd2JMczZoMTVpdC1qam96ZHdSRVRJTGdkZmcySE5hdFF2V2ViTGt5ZXM0",
-          "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "imageLocked": false,
-          "publishedAt": "2026-10-27T07:00:45+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "reviews-1",
-          "title": "After Drinking Buckets of Coffee, I Found the 4 Best Percolators—Including Stanley",
-          "source": "Serious Eats",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xYURPbFdpWGlmOG1GUXRUWFRzanluVnlqd1pDQTVHQUtQdU1FMzhsZjgxNWlxU25GTDlNYTVCbFFnckU1bnR0dmJ0TlJUN3MxcXdkOFZDLTVXczAxUzdleXhZZzVBaGJoOHc",
-          "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "imageLocked": false,
-          "publishedAt": "2026-10-23T07:00:00+00:00",
           "category": "reviews",
           "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
         }
