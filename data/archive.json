@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-01T08-38-46",
+      "scannedAt": "2026-12-01T08:38:46.603986+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Coffee trends to watch out for in 2027",
+          "source": "Perfect Daily Grind",
+          "sourceUrl": "https://perfectdailygrind.com/2026/12/coffee-trends-2027/",
+          "summary": "Whatever form predictions take, the businesses best placed for 2027 will plan for continued price volatility, follow their customers into the home and onto the shelf, and invest in products with staying power. The post Coffee trends to watch out for in 2027 appeared first on Perf",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/PDG_FB_post_coffee_trends_2027.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-01T06:49:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Gen Z’s Tastes are Leading to Coffee Shops that May No Longer Focus Primarily on Coffee",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/11-2026/111453/",
+          "summary": "Coffee chains are diversifying menus with non-coffee drinks to attract Gen Z, featuring sweet options like energy drinks and holiday cold foams. The post Gen Z’s Tastes are Leading to Coffee Shops that May No Longer Focus Primarily on Coffee appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/createasea-PR3vCkCpJIg-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-11-30T22:22:27+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Private Investment and Financing, Better Seed Access for Coffee Farmers Could Revolutionize Nigeria’s Coffee Industry",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111450/",
+          "summary": "Mai Shayi Coffee's CEO urges private investment and better seed access to unlock Nigeria's coffee potential, highlighting the shift towards specialty coffee among consumers. The post Private Investment and Financing, Better Seed Access for Coffee Farmers Could Revolutionize Niger",
+          "image": "https://coffeetalk.com/wp-content/uploads/joshua-jumarie-BXF8PUmBt9E-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-11-30T22:10:20+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "Design Details: Turning a Private Villa Inside Out at Zest Café in Iran",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/11/30/design-details-turning-a-private-villa-inside-out-at-zest-cafe-in-iran/",
+          "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Zest-Cafe-2-620x414.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-11-30T15:52:19+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-5",
+          "title": "Can Coffee Help Preserve Muscle? New Review Finds Clues, Not Proof",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/11/30/can-coffee-help-preserve-muscle-new-review-finds-clues-not-proof/",
+          "summary": "A new review found plausible links between coffee compounds and muscle health, though evidence that coffee preserves muscle mass or improves muscle function in humans remains thin. Published in August...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/08/drinking-coffee-3-620x436.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-11-30T15:51:54+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Harnessing solid lipid nanoparticles to amplify the antioxidant and In vitro cytotoxic activity of green coffee bean extract",
+          "source": "Nature",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04MkdXWVIxUnlfR181ZW1LTDdDQUQ2cFZBS0dEdWpidFFwOU4tQ1Y0OGNhZmZqSWVFSXhOY1M1am16NDNwb3ZSQ2dQNDN6dTZ3ck1nYW9GNDFhTHNXWkJV",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-11-30T05:15:35+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "origin-1",
+          "title": "RFINE launches KAFFIKA, a gluten-free cocoa extender from brewed coffee grounds",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWDFWRnJaMXZjLThTUE9JUTJXd2NHQ0dXdFBLcHZ6WlQ2ZnRtS2p6Z1lBUW5Ec2RUbWF4ZGZrSXJwc181bDFPUnFoTThCbFVROVd0SjRpcHhPSFhaeV90aFNfSlU5ZHBhV3VKc3cwRjV4OXdCcmZ4cjBTOEcybGRESDNaQTZtNHphazdJRlgwQXh4SVA4WldvRXNQSVIyb3NZVFA4bC15amQzck9TNi0yZUFhNFpyUE5WaGw1OThZdG03MmZRRkZZRW1vRVF1NU9zLU80cnIwNXZPdzBlcFVEb0pZLTJVdjZTa3h0MWQxdVNmS3R1a1E",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-11-30T09:16:09+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Coffee futures rebound as real strengthens, Mexican growers protest against Nestlé with Claudia Sheinbaum's backing",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTU5tcnljc21kdnFhU0lNTjFETFFNMHpNT3FCenlLd0RTeXk0dnNJQUFZSWFoZ21yWjZtb1RGRG9Fbk5fVXFzZ3ZkcERmTEVNVnJwSmd0RDc0X0paa3BrdV8wM0pQaG50MEgyQ1h0OVk5Rmhnei1VUFBSQzAxMVZyZ1FrNUtUdUJOdUtnVHFhX0w5ZU5sMmtobmNHa1V2dmcxeFRCMG9iWEZvVHNKNEp1YU9Cb1hfWDFNcGZiOWlwN080NXF2YXdPWWN0b043eWY4RG1kOW5lMHJva0Rk",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-11-29T23:59:18+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-01T05-49-24",
       "scannedAt": "2026-12-01T05:49:24.556549+00:00",
       "items": [
@@ -2673,84 +2775,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-10-28.html",
           "isEditorialArchive": true,
           "publishDate": "2026-10-28"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-10-29T20-20-51",
-      "scannedAt": "2026-10-29T20:20:51.363423+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "As EUDR Execution Dates Loom, the Coffee Industry Must Shift its Focus to Readiness and Compliance",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/10-2026/111254/",
-          "summary": "The coffee industry shifts focus to compliance as the EU Deforestation Regulation sets deadlines and expands to include soluble coffee, raising readiness concerns. The post As EUDR Execution Dates Loom, the Coffee Industry Must Shift its Focus to Readiness and Compliance appeared",
-          "image": "https://coffeetalk.com/wp-content/uploads/diego-catto-1JRQNpbakjM-unsplash.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-29T20:18:15+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Bodum USA Issues Voluntary Recall for Nearly 6 Million Coffee Makers",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/10-2026/111251/",
-          "summary": "Bodum USA recalls nearly six million coffee makers due to burn injury reports, urging customers to avoid metal utensils with glass carafes. The post Bodum USA Issues Voluntary Recall for Nearly 6 Million Coffee Makers appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/bodumrecall.jpeg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-29T20:13:17+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Tin Is In With Earnest Pursuit Coffee Roasting In New York City",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/tin-is-in-with-earnest-pursuit-coffee-roasting-in-new-york-city-1528237.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Coffee tins from Earnest Pursuit Coffee Roasting in New York City, New York.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/earnest-pursuit-five-tins-coffee-design-sprudge-01.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-29T17:01:49+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Bodum Recalls 5.9 Million French Presses After Burn Reports",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/10/29/bodum-recalls-5-9-million-french-presses-after-burn-reports/",
-          "summary": "Bodum USA is recalling approximately 5.9 million French press coffee makers in the United States sold during a 52-year span. The recall follows 70 reports of glass carafes breaking during...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Bodum-French-press-620x400.png",
-          "imageLocked": false,
-          "publishedAt": "2026-10-29T13:39:45+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "reviews-1",
-          "title": "Outin Fino Review",
-          "source": "Coffee Chronicler",
-          "sourceUrl": "https://coffeechronicler.com/outin-fino-review/",
-          "summary": "OutIn sells it as the partner for its portable espresso maker. It can just about do that job. But the Fino's real talent is pour over. The post Outin Fino Review appeared first on The Coffee Chronicler .",
-          "image": "https://coffeechronicler.b-cdn.net/wp-content/uploads/2026/10/outin-fino-grinder-featured-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-29T06:46:50+00:00",
-          "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
-        },
-        {
-          "id": "reviews-2",
-          "title": "Femobook A2 Review",
-          "source": "Coffee Chronicler",
-          "sourceUrl": "https://coffeechronicler.com/femobook-a2-review/",
-          "summary": "A hybrid between a manual and electric grinder. The A2 is a great bang-for-the-buck option The post Femobook A2 Review appeared first on The Coffee Chronicler .",
-          "image": "https://coffeechronicler.b-cdn.net/wp-content/uploads/2026/07/femobook-a2.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-27T08:47:41+00:00",
-          "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
         }
       ]
     }
