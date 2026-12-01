@@ -72,39 +72,42 @@
       "source": "Comunicaffe International",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXRfem1yb3hTSFRzNkxUcTNpZ2UtQTRDQnh3bXR0NzhDSS1wbU1BQ0Z0VW02emFJUDBtWW5vdjNfczJYQXMxSDJJOHM0TThvZUcwWUF4ZEhYenRxQUtpNmhfRndzLWl6Mm9WTDcwS25EcHl0aHpKNVZteVhpYWhxd294RWdzSm5Gc0M5bGlpRExJU0NoMnBDQTQtYmd6X1M2RDBSb0cyek1rT3JHUnhHd1ZoTlNldWhYVGV0QVpEOFk",
       "summary": "",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "https://www.comunicaffe.com/wp-content/uploads/2021/10/Ice-Futures-logo-new-e1657147478325.jpg",
       "publishedAt": "2026-11-26T13:02:09+00:00",
       "viaGoogleNews": true,
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-1",
-      "rank": 6
+      "rank": 6,
+      "imageLocked": true
     },
     {
       "title": "Javvy Coffee expands functional lineup with new Girl Scout Cookie inspired protein coffee and creamer",
       "source": "Comunicaffe International",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXp1S1RJUFVrX202bGVmMVdNblltUnBVN09YMVRFN3d2LUdLMzJqLVBLVGU5UXhtZVIxRXhNWDNrVy1DRDlMSWdTeDBXZV96UWtnMFBnTERKODBJRTlzZEtwUGVmY1FYVGtuOV9TRzVGTldCUmpjYXhfMzZ2YWQxRldhRWIyRzJCSW9SUkd1a1ZmWTM5Q1MyYnh1VUJCV1VPM1hHNnV3Vm9HNGk2RFVGMjJFdzdSUHF6TGRGTG9xNTZ3NEtZVW9aejVn",
       "summary": "",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "https://www.comunicaffe.com/wp-content/uploads/2025/05/Javvy.jpg",
       "publishedAt": "2026-11-25T23:03:55+00:00",
       "viaGoogleNews": true,
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-2",
-      "rank": 7
+      "rank": 7,
+      "imageLocked": true
     },
     {
       "title": "Café kudos - Bonn, Germany",
       "source": "European Coffee Trip",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mX2xEeVJUajZHLXJFeklUdl9HYnl4RFdSdHZ4aDBYcDBwVHBmSW1xbVRyX2FHcWw2by1MNlFkMFpjUkl5LUE5b0xzejlmWHZ4S2NMWG1fUWhsUmxUR3ZqMQ",
       "summary": "",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "https://europeancoffeetrip.com/wp-content/uploads/city-guides/cafes/36706/img_8130.jpeg",
       "publishedAt": "2026-11-24T16:50:34+00:00",
       "viaGoogleNews": true,
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-3",
-      "rank": 8
+      "rank": 8,
+      "imageLocked": true
     }
   ],
   "byCategory": {
@@ -170,47 +173,48 @@
         "rank": 5
       }
     ],
-    "science": [],
-    "reviews": [],
     "origin": [
       {
         "title": "Arabica coffee futures recover on Brazilian rain concerns, Robusta sinks to new three-year lows",
         "source": "Comunicaffe International",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXRfem1yb3hTSFRzNkxUcTNpZ2UtQTRDQnh3bXR0NzhDSS1wbU1BQ0Z0VW02emFJUDBtWW5vdjNfczJYQXMxSDJJOHM0TThvZUcwWUF4ZEhYenRxQUtpNmhfRndzLWl6Mm9WTDcwS25EcHl0aHpKNVZteVhpYWhxd294RWdzSm5Gc0M5bGlpRExJU0NoMnBDQTQtYmd6X1M2RDBSb0cyek1rT3JHUnhHd1ZoTlNldWhYVGV0QVpEOFk",
         "summary": "",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "image": "https://www.comunicaffe.com/wp-content/uploads/2021/10/Ice-Futures-logo-new-e1657147478325.jpg",
         "publishedAt": "2026-11-26T13:02:09+00:00",
         "viaGoogleNews": true,
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-1",
-        "rank": 6
+        "rank": 6,
+        "imageLocked": true
       },
       {
         "title": "Javvy Coffee expands functional lineup with new Girl Scout Cookie inspired protein coffee and creamer",
         "source": "Comunicaffe International",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXp1S1RJUFVrX202bGVmMVdNblltUnBVN09YMVRFN3d2LUdLMzJqLVBLVGU5UXhtZVIxRXhNWDNrVy1DRDlMSWdTeDBXZV96UWtnMFBnTERKODBJRTlzZEtwUGVmY1FYVGtuOV9TRzVGTldCUmpjYXhfMzZ2YWQxRldhRWIyRzJCSW9SUkd1a1ZmWTM5Q1MyYnh1VUJCV1VPM1hHNnV3Vm9HNGk2RFVGMjJFdzdSUHF6TGRGTG9xNTZ3NEtZVW9aejVn",
         "summary": "",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "image": "https://www.comunicaffe.com/wp-content/uploads/2025/05/Javvy.jpg",
         "publishedAt": "2026-11-25T23:03:55+00:00",
         "viaGoogleNews": true,
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-2",
-        "rank": 7
+        "rank": 7,
+        "imageLocked": true
       },
       {
         "title": "Café kudos - Bonn, Germany",
         "source": "European Coffee Trip",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mX2xEeVJUajZHLXJFeklUdl9HYnl4RFdSdHZ4aDBYcDBwVHBmSW1xbVRyX2FHcWw2by1MNlFkMFpjUkl5LUE5b0xzejlmWHZ4S2NMWG1fUWhsUmxUR3ZqMQ",
         "summary": "",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "image": "https://europeancoffeetrip.com/wp-content/uploads/city-guides/cafes/36706/img_8130.jpeg",
         "publishedAt": "2026-11-24T16:50:34+00:00",
         "viaGoogleNews": true,
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-3",
-        "rank": 8
+        "rank": 8,
+        "imageLocked": true
       }
     ]
   },
@@ -254,245 +258,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0pTT1lxNlcwS29Uc1dTekNURlZoQS1HUHpJdjBfaFdyVEN1T2pFRmFjc1Rid21XYVFCcHJQZzhCdzN0bDlCeHA0a3BncllyMEd5bXEtZ1k1V2NqQWl0Q2VYSVZ6TE9WSEN0YUJwSHdpYTZ3QXZlUWltb2Vab1BxWEo2REFJZkNmR1gtSXJIdXpCUGxibkZ5b3hJMi01VklyM2xPbXRMOUN6dGxNRG5fMWc5M3JGU29IcGl4NnplTGhhQ2ZDMGNJb21WS3V6Q3MxdVotVmk3NVI",
       "title": "Sydney Store - Vevey, Switzerland",
       "deletedAt": "2026-11-27T23:56:17.458Z"
-    }
-  ],
-  "log": [
-    {
-      "ok": true,
-      "source": "Sprudge",
-      "n": 30,
-      "url": "https://sprudge.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Daily Coffee News",
-      "n": 30,
-      "url": "https://dailycoffeenews.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Perfect Daily Grind",
-      "n": 30,
-      "url": "https://perfectdailygrind.com/feed"
-    },
-    {
-      "ok": false,
-      "source": "Roast Magazine",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://roastmagazine.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Standart",
-      "n": 2,
-      "url": "https://standartmag.com/blogs/journal.atom"
-    },
-    {
-      "ok": false,
-      "source": "Barista Magazine",
-      "error": "<urlopen error timed out>",
-      "url": "https://www.baristamagazine.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Fresh Cup",
-      "n": 30,
-      "url": "https://freshcup.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Talk",
-      "n": 30,
-      "url": "https://www.coffeetalk.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Barista Hustle",
-      "n": 30,
-      "url": "https://www.baristahustle.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Ad Astra",
-      "n": 30,
-      "url": "https://coffeeadastra.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Scott Rao",
-      "n": 0,
-      "url": "https://www.scottrao.com/blog?format=rss"
-    },
-    {
-      "ok": false,
-      "source": "Jim Seven",
-      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
-      "url": "https://www.jimseven.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "World Coffee Research",
-      "n": 0,
-      "url": "https://worldcoffeeresearch.org/news/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Nature",
-      "n": 38,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "News-Medical",
-      "n": 68,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Medical Xpress",
-      "n": 25,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Phys.org",
-      "n": 20,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "The Conversation",
-      "n": 33,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "ScienceDaily",
-      "n": 15,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "ScienceAlert",
-      "n": 8,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Review",
-      "n": 30,
-      "url": "https://www.coffeereview.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "CoffeeGeek",
-      "n": 30,
-      "url": "https://coffeegeek.com/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Home-Barista",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://www.home-barista.com/rss.xml"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Chronicler",
-      "n": 30,
-      "url": "https://coffeechronicler.com/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Espresso My Espresso",
-      "error": "disabled: 403 for every client tried (checked 2026-10-06)",
-      "url": "https://espressomyespresso.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Serious Eats",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Gear Patrol",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": false,
-      "source": "SCA News",
-      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
-      "url": "https://scanews.coffee/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Sweet Maria's",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://www.sweetmarias.com/blog/feed"
-    },
-    {
-      "ok": true,
-      "source": "Perfect Daily Grind Origins",
-      "n": 30,
-      "url": "https://perfectdailygrind.com/category/origins/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Cafe Imports",
-      "n": 0,
-      "url": "https://cafeimports.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "European Coffee Trip",
-      "n": 5,
-      "url": "https://europeancoffeetrip.com/feed/",
-      "via": "google-news",
-      "directError": "HTTP Error 403: Forbidden"
-    },
-    {
-      "ok": true,
-      "source": "Not a Barista",
-      "n": 30,
-      "url": "https://notabarista.org/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Comunicaffe",
-      "n": 64,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Fairtrade",
-      "n": 9,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "International Coffee Organization",
-      "n": 16,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Specialty Coffee Association",
-      "n": 4,
-      "url": "google-news",
-      "via": "google-news"
     }
   ]
 }
