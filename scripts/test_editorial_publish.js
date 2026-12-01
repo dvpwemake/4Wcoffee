@@ -50,19 +50,22 @@ check(api.stampEditorialSrc(bare, "???") === bare, "an unsafe token does not rew
 const labeled = '<button>Download editorial.data.js</button>\n<script src="editorial.data.js"></script>';
 check(api.stampEditorialSrc(labeled, "111").indexOf(">Download editorial.data.js</button>") !== -1, "a button label is not a script src");
 
-// The publish is CoC's: Contents API, one PUT per file with that file's sha, reads not cached.
+// The publish is ONE commit (one Pages build), every file built from main at that commit.
 const root = path.join(__dirname, "..");
 const editor = fs.readFileSync(path.join(root, "editor.js"), "utf8");
 const client = fs.readFileSync(path.join(__dirname, "github-publish-client.js"), "utf8");
 const html = fs.readFileSync(path.join(root, "editor.html"), "utf8");
 const fn = editor.slice(editor.indexOf("async publishEditorial"), editor.indexOf("async armLinkedIn"));
-check(editor.indexOf("putGithubCommit") === -1 && editor.indexOf("/git/refs/heads/main") === -1, "no one-commit writer that needs main unchanged");
-check(fn.indexOf("gh.getFile(\"editorial.data.js\")") !== -1 && fn.indexOf("gh.putFile(\"editorial.data.js\"") !== -1, "publish reads and writes the data file through the CoC client");
+check(/gh\.commitFiles\(/.test(fn) && !/putFile\(/.test(fn), "publish writes one commit, not one commit per file");
+check(fn.indexOf('read("editorial.data.js")') !== -1 && fn.indexOf('read("data/archive.json")') !== -1, "publish reads the essay and the archive from main at that commit");
 check(fn.indexOf("global.EDITORIAL_HISTORY,") === -1 && fn.indexOf("this.archive.") === -1, "publish never builds from what the page loaded");
-check(/edFile\.sha/.test(fn) && /archFile\.sha/.test(fn), "each PUT carries that file's own sha");
-check(/cache: 'no-store'/.test(client), "GitHub reads skip the browser cache");
+const commitFn = client.slice(client.indexOf("async function commitFiles"), client.indexOf("async function dispatchWorkflow"));
+check(/build\(\(path\) => readAt\(path, head\)\)/.test(commitFn), "files are built from the head the commit sits on");
+check(/e\.status !== 422 && e\.status !== 409/.test(commitFn) && /for \(let i = 0; i < \(tries \|\| 3\)/.test(commitFn), "if main moved, the files are built again from the new main");
+check(/vnd\.github\.raw\+json/.test(client), "files are read raw (no 1 MB JSON limit)");
+check((client.match(/cache: 'no-store'/g) || []).length === 2, "every GitHub read skips the browser cache");
 check(/const REPO = '4Wcoffee'/.test(client) && /const TOKEN_KEY = 'fw_gh_pat'/.test(client), "the client writes to 4Wcoffee with the editor's PAT");
-check(/err\.status = res\.status/.test(client) && /e\.status === 401 \|\| e\.status === 403/.test(fn) && !/401\|403/.test(fn), "a rejected token is told by the HTTP status, not by digits in the message");
+check(/err\.status = res\.status/.test(client) && /e\.status === 401 \|\| e\.status === 403/.test(fn), "a rejected token is told by the HTTP status");
 check(html.indexOf('src="scripts/github-publish-client.js') !== -1, "the editor loads the client");
 
 console.log("editorial-publish tests ok " + n);

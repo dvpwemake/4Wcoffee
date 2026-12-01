@@ -1643,11 +1643,10 @@
       );
     }
 
-    /* Publish editorial, copied from CoC's publishEditorialToGitHub (dvpwemake/CoC editor.html):
-       read the files from GitHub, build the new ones in memory, then one Contents API PUT per file,
-       in CoC's order: data, archive of the previous essay, pages that load the data, permalinks.
-       Each PUT carries that file's own sha, so a scan or Latest Beat commit to other files
-       in the meantime never blocks the publish. */
+    /* Publish editorial: CoC's rules (one date holds one essay; the essay leaving the homepage
+       becomes an archive card), written as ONE commit through FwGitHubPublish.commitFiles.
+       Every file is built from main as it is at that commit, so a scan or Latest Beat commit in
+       the meantime is kept, and one commit is one Pages build. */
     async publishEditorial() {
       if (this._publishingEditorial) {
         this.toast("Publish already in progress.", "info");
@@ -1676,66 +1675,41 @@
         return;
       }
       gh.setToken(token);
+      var self = this;
+      var slim = this.slimEditorial.bind(this);
+      var built = null;
       this._publishingEditorial = true;
       try {
         this.toast("Publishing editorial…", "info");
         this.log("inf", "Publish editorial → GitHub started");
-
-        var edFile = await gh.getFile("editorial.data.js");
-        var beatFile = await gh.getFile("latestbeat.html");
-        var editorFile = await gh.getFile("editor.html");
-        var archFile = null;
-        try {
-          archFile = await gh.getFile("data/archive.json");
-        } catch (e) {
-          this.log("inf", "archive.json fetch: " + e.message);
-        }
-
-        var onMain = rules.parseEditorialData(edFile.text);
-        var history = rules.historyForPublish(onMain.live, onMain.history, ed, this.slimEditorial.bind(this));
-        /* The essay on main for another date leaves the homepage (historyForPublish put it first). */
-        var prev = history[0] && history[0].publishDate === onMain.live.publishDate && onMain.live.publishDate !== ed.publishDate
-          ? onMain.live
-          : null;
-        var archive = null;
-        if (prev && archFile) {
-          archive = rules.archiveWithEditorial(JSON.parse(archFile.text), prev);
-        }
-
-        var msg = "Editorial publish: " + ed.publishDate + " — " + String(ed.title || "").slice(0, 60);
-        var stamp = rules.stampToken();
-        await gh.putFile("editorial.data.js", this.editorialFile(ed, history), edFile.sha, msg);
-        if (archive) {
-          await gh.putFile("data/archive.json", JSON.stringify(archive, null, 2) + "\n", archFile.sha, msg + " (archive previous editorial)");
-        }
-        await gh.putFile("latestbeat.html", rules.stampEditorialSrc(beatFile.text, stamp), beatFile.sha, msg + " (Latest Beat)");
-        await gh.putFile("editor.html", rules.stampEditorialSrc(editorFile.text, stamp), editorFile.sha, msg + " (editor)");
-
-        var toPage = [ed];
-        if (prev) toPage.push(prev);
-        for (var i = 0; i < toPage.length; i++) {
-          var piece = toPage[i];
-          var pagePath = "e/" + piece.publishDate + ".html";
-          var sha = null;
-          try {
-            sha = (await gh.getFile(pagePath)).sha;
-          } catch (e) {
-            sha = null;
+        await gh.commitFiles(async function (read) {
+          var onMain = rules.parseEditorialData(await read("editorial.data.js"));
+          var history = rules.historyForPublish(onMain.live, onMain.history, ed, slim);
+          /* The essay on main for another date leaves the homepage (historyForPublish put it first). */
+          var prev = history[0] && history[0].publishDate === onMain.live.publishDate && onMain.live.publishDate !== ed.publishDate
+            ? onMain.live
+            : null;
+          var stamp = rules.stampToken();
+          var files = {};
+          files["editorial.data.js"] = self.editorialFile(ed, history);
+          var archive = null;
+          if (prev) {
+            archive = rules.archiveWithEditorial(JSON.parse(await read("data/archive.json")), prev);
+            files["data/archive.json"] = JSON.stringify(archive, null, 2) + "\n";
           }
-          await gh.putFile(pagePath, this.permalinkHtml(piece), sha, msg + " (permalink " + piece.publishDate + ")");
-        }
-        var indexSha = null;
-        try {
-          indexSha = (await gh.getFile("e/index.html")).sha;
-        } catch (e) {
-          indexSha = null;
-        }
-        await gh.putFile("e/index.html", this.archiveIndexHtml(ed, history), indexSha, msg + " (all editorials)");
+          files["latestbeat.html"] = rules.stampEditorialSrc(await read("latestbeat.html"), stamp);
+          files["editor.html"] = rules.stampEditorialSrc(await read("editor.html"), stamp);
+          files["e/" + ed.publishDate + ".html"] = self.permalinkHtml(ed);
+          if (prev) files["e/" + prev.publishDate + ".html"] = self.permalinkHtml(prev);
+          files["e/index.html"] = self.archiveIndexHtml(ed, history);
+          built = { history: history, archive: archive, prev: prev };
+          return files;
+        }, "Editorial publish: " + ed.publishDate + " — " + String(ed.title || "").slice(0, 60));
 
         global.EDITORIAL = ed;
-        global.EDITORIAL_HISTORY = history;
-        if (archive) this.archive = archive;
-        this.log("ok", "Published to GitHub · " + ed.publishDate + " · " + (prev ? "previous → archive" : "no prior archive"));
+        global.EDITORIAL_HISTORY = built.history;
+        if (built.archive) this.archive = built.archive;
+        this.log("ok", "Published to GitHub in one commit · " + ed.publishDate + " · " + (built.prev ? "previous → archive" : "no prior archive"));
         this.toast("Published to GitHub. Live after Pages deploys (about 1 minute).", "success");
         await this.armLinkedIn(ed.publishDate, { delayMinutes: 10, quiet: true });
       } catch (e) {
