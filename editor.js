@@ -1465,17 +1465,6 @@
       };
     }
 
-    mergeHistory(ed) {
-      if (!global.EditorialPublish) return [];
-      var plan = global.EditorialPublish.historyForPublish(
-        global.EDITORIAL,
-        global.EDITORIAL_HISTORY,
-        ed,
-        this.slimEditorial.bind(this)
-      );
-      return plan.ok ? plan.history : [];
-    }
-
     editorialFile(ed, history) {
       var pack = this.slimEditorial(ed);
       pack.body = (ed.body || "").trim();
@@ -1654,6 +1643,11 @@
       );
     }
 
+    /* Publish editorial, copied from CoC's publishEditorialToGitHub (dvpwemake/CoC editor.html):
+       read the files from GitHub, build the new ones in memory, then one Contents API PUT per file,
+       in CoC's order: data, archive of the previous essay, pages that load the data, permalinks.
+       Each PUT carries that file's own sha, so a scan or Latest Beat commit to other files
+       in the meantime never blocks the publish. */
     async publishEditorial() {
       if (this._publishingEditorial) {
         this.toast("Publish already in progress.", "info");
@@ -1668,57 +1662,92 @@
         this.toast("Refuse outline brief. Replace with finished ~300-word prose first.", "error");
         return;
       }
-      if (!global.EditorialPublish) {
+      var gh = global.FwGitHubPublish;
+      var rules = global.EditorialPublish;
+      if (!gh || !rules) {
         this.toast("Reload the editor. The publish script did not load.", "error");
         return;
       }
-      var plan = global.EditorialPublish.historyForPublish(
-        global.EDITORIAL,
-        global.EDITORIAL_HISTORY,
-        ed,
-        this.slimEditorial.bind(this)
-      );
-      if (!plan.ok) {
-        this.toast(
-          "“" +
-            plan.conflict.liveTitle +
-            "” is already published for " +
-            plan.conflict.date +
-            ". Change the date to publish a different essay. That essay stays on the site.",
-          "error"
-        );
+      var token = this.readPat();
+      if (!token) {
+        var field = document.getElementById("ghPatEd") || document.querySelector(".gh-pat");
+        if (field) field.focus();
+        this.toast("Paste a GitHub PAT with Contents write on dvpwemake/4Wcoffee.", "error");
         return;
       }
+      gh.setToken(token);
       this._publishingEditorial = true;
-      var archiveSnapshot = this.archive ? JSON.parse(JSON.stringify(this.archive)) : null;
       try {
-        var history = plan.history;
-        var files = {};
-        files["editorial.data.js"] = this.editorialFile(ed, history);
-        files["e/" + ed.publishDate + ".html"] = this.permalinkHtml(ed);
-        files["e/index.html"] = this.archiveIndexHtml(ed, history);
-        var previous = history[0];
-        if (previous && previous.publishDate && previous.publishDate !== ed.publishDate) {
-          if (!this.archive) this.archive = { batches: [] };
-          this.archivePreviousEditorial(previous);
-          files["data/archive.json"] = JSON.stringify(this.archive, null, 2) + "\n";
-        }
         this.toast("Publishing editorial…", "info");
-        var ok = await this.putGithubCommit(
-          files,
-          "Publish editorial " + ed.publishDate + ": " + ed.title,
-          ["index.html", "latestbeat.html", "editor.html"],
-          global.EditorialPublish.stampToken()
-        );
-        if (!ok) {
-          this.archive = archiveSnapshot;
-          return;
+        this.log("inf", "Publish editorial → GitHub started");
+
+        var edFile = await gh.getFile("editorial.data.js");
+        var beatFile = await gh.getFile("latestbeat.html");
+        var editorFile = await gh.getFile("editor.html");
+        var archFile = null;
+        try {
+          archFile = await gh.getFile("data/archive.json");
+        } catch (e) {
+          this.log("inf", "archive.json fetch: " + e.message);
         }
+
+        var onMain = rules.parseEditorialData(edFile.text);
+        var history = rules.historyForPublish(onMain.live, onMain.history, ed, this.slimEditorial.bind(this));
+        /* The essay on main for another date leaves the homepage (historyForPublish put it first). */
+        var prev = history[0] && history[0].publishDate === onMain.live.publishDate && onMain.live.publishDate !== ed.publishDate
+          ? onMain.live
+          : null;
+        var archive = null;
+        if (prev && archFile) {
+          archive = rules.archiveWithEditorial(JSON.parse(archFile.text), prev);
+        }
+
+        var msg = "Editorial publish: " + ed.publishDate + " — " + String(ed.title || "").slice(0, 60);
+        var stamp = rules.stampToken();
+        await gh.putFile("editorial.data.js", this.editorialFile(ed, history), edFile.sha, msg);
+        if (archive) {
+          await gh.putFile("data/archive.json", JSON.stringify(archive, null, 2) + "\n", archFile.sha, msg + " (archive previous editorial)");
+        }
+        await gh.putFile("latestbeat.html", rules.stampEditorialSrc(beatFile.text, stamp), beatFile.sha, msg + " (Latest Beat)");
+        await gh.putFile("editor.html", rules.stampEditorialSrc(editorFile.text, stamp), editorFile.sha, msg + " (editor)");
+
+        var toPage = [ed];
+        if (prev) toPage.push(prev);
+        for (var i = 0; i < toPage.length; i++) {
+          var piece = toPage[i];
+          var pagePath = "e/" + piece.publishDate + ".html";
+          var sha = null;
+          try {
+            sha = (await gh.getFile(pagePath)).sha;
+          } catch (e) {
+            sha = null;
+          }
+          await gh.putFile(pagePath, this.permalinkHtml(piece), sha, msg + " (permalink " + piece.publishDate + ")");
+        }
+        var indexSha = null;
+        try {
+          indexSha = (await gh.getFile("e/index.html")).sha;
+        } catch (e) {
+          indexSha = null;
+        }
+        await gh.putFile("e/index.html", this.archiveIndexHtml(ed, history), indexSha, msg + " (all editorials)");
+
         global.EDITORIAL = ed;
         global.EDITORIAL_HISTORY = history;
-        this.log("ok", "Published one commit " + ed.publishDate + " — " + ed.title);
-        this.toast("Editorial published in one commit. Latest Beat and the permalink update when Pages finishes.", "success");
+        if (archive) this.archive = archive;
+        this.log("ok", "Published to GitHub · " + ed.publishDate + " · " + (prev ? "previous → archive" : "no prior archive"));
+        this.toast("Published to GitHub. Live after Pages deploys (about 1 minute).", "success");
         await this.armLinkedIn(ed.publishDate, { delayMinutes: 10, quiet: true });
+      } catch (e) {
+        this.log("err", "Publish failed: " + e.message);
+        this.toast(e.message || "Publish failed", "error");
+        if (e.status === 401 || e.status === 403) {
+          gh.setToken("");
+          document.querySelectorAll(".gh-pat").forEach(function (el) {
+            el.value = "";
+          });
+          this.toast("Token rejected. Paste a valid PAT and publish again.", "error");
+        }
       } finally {
         this._publishingEditorial = false;
       }
@@ -1789,35 +1818,6 @@
         return b.batchId !== batchId;
       });
       batches.unshift({ batchId: batchId, scannedAt: scanned, items: slim });
-      this.archive.batches = batches.slice(0, 45);
-    }
-
-    archivePreviousEditorial(prev) {
-      if (!prev || !prev.publishDate || !prev.title) return;
-      if (!this.archive) this.archive = { batches: [] };
-      var id = "editorial_" + prev.publishDate;
-      var card = {
-        id: id,
-        rank: 0,
-        title: prev.title,
-        category: "editorial",
-        categoryLabel: "Editorial",
-        summary: prev.dek || "",
-        image: prev.heroImage || "",
-        source: "Fourth Wave Coffee · Editorial",
-        sourceUrl: "https://fourthwavecoffee.org/e/" + prev.publishDate + ".html",
-        isEditorialArchive: true,
-        publishDate: prev.publishDate,
-      };
-      var batches = (this.archive.batches || []).filter(function (b) {
-        return b.batchId !== id;
-      });
-      batches.unshift({
-        batchId: id,
-        scannedAt: new Date().toISOString(),
-        kind: "editorial_archive",
-        items: [card],
-      });
       this.archive.batches = batches.slice(0, 45);
     }
 
@@ -2413,90 +2413,6 @@
         json = null;
       }
       return { ok: res.ok, status: res.status, json: json, text: text };
-    }
-
-    /* One commit so Pages does not cancel the essay behind a later archive commit.
-       Git data API: create a tree, one commit, fast-forward main. */
-    async putGithubCommit(files, message, stampPaths, stamp) {
-      var attempt = 0;
-      var last = "";
-      while (attempt < 3) {
-        attempt++;
-        try {
-          var ref = await this.github("GET", "/git/ref/heads/main");
-          if (!ref) return false;
-          if (!ref.ok || !ref.json || !ref.json.object) {
-            last = this.ghErrMessage(ref.status, ref.text);
-            if (ref.status === 401 || ref.status === 403) {
-              this.toast(last, "error");
-              return false;
-            }
-            continue;
-          }
-          var head = ref.json.object.sha;
-          var parent = await this.github("GET", "/git/commits/" + head);
-          if (!parent || !parent.ok || !parent.json || !parent.json.tree) {
-            last = parent ? this.ghErrMessage(parent.status, parent.text) : "no parent";
-            continue;
-          }
-          var payload = {};
-          Object.keys(files).forEach(function (p) {
-            payload[p] = files[p];
-          });
-          var i;
-          var stampList = stampPaths || [];
-          for (i = 0; i < stampList.length; i++) {
-            var page = stampList[i];
-            var got = await this.github("GET", "/contents/" + page + "?ref=" + encodeURIComponent(head));
-            if (!got || !got.ok || !got.json || !got.json.content) {
-              this.toast("Could not read " + page + " from main, so nothing was published.", "error");
-              return false;
-            }
-            payload[page] = global.EditorialPublish.stampEditorialSrc(this.b64ToUtf8(got.json.content), stamp);
-          }
-          var treeBody = Object.keys(payload).map(function (p) {
-            return { path: p, mode: "100644", type: "blob", content: payload[p] };
-          });
-          var tree = await this.github("POST", "/git/trees", {
-            base_tree: parent.json.tree.sha,
-            tree: treeBody,
-          });
-          if (!tree || !tree.ok || !tree.json || !tree.json.sha) {
-            last = tree ? this.ghErrMessage(tree.status, tree.text) : "tree failed";
-            this.log("err", "GitHub tree failed: " + last);
-            if (tree && tree.status !== 409 && tree.status !== 422) {
-              this.toast(last, "error");
-              return false;
-            }
-            continue;
-          }
-          var made = await this.github("POST", "/git/commits", {
-            message: message,
-            tree: tree.json.sha,
-            parents: [head],
-          });
-          if (!made || !made.ok || !made.json || !made.json.sha) {
-            last = made ? this.ghErrMessage(made.status, made.text) : "commit failed";
-            this.log("err", "GitHub commit failed: " + last);
-            this.toast(last, "error");
-            return false;
-          }
-          var moved = await this.github("PATCH", "/git/refs/heads/main", { sha: made.json.sha });
-          if (moved && moved.ok) return true;
-          last = moved ? this.ghErrMessage(moved.status, moved.text) : "ref failed";
-          this.log("err", "GitHub ref update failed: " + last);
-          if (moved && (moved.status === 422 || moved.status === 409) && attempt < 3) continue;
-          this.toast(last, "error");
-          return false;
-        } catch (err) {
-          last = err && err.message ? err.message : "network";
-          this.log("err", "GitHub one-commit publish threw: " + last);
-          this.toast("GitHub publish failed: " + last, "error");
-          return false;
-        }
-      }
-      this.toast(last || "GitHub moved during publish. Try again.", "error");
-      return false;
     }
 
     readPat() {

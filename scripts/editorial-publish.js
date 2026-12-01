@@ -1,9 +1,5 @@
 /* Pure rules for one editorial publish. No network. */
 (function (root) {
-  function normTitle(s) {
-    return String(s || "").replace(/\s+/g, " ").trim();
-  }
-
   function dayOf(ed) {
     return String((ed && ed.publishDate) || "").slice(0, 10);
   }
@@ -14,19 +10,10 @@
     return !!String(ed.body || "").trim();
   }
 
-  /* A different title on a date that already has prose is a second essay.
-     Same title is a revision of that day's essay. */
-  function sameDayConflict(live, next) {
-    if (!hasProse(live) || !next) return null;
-    var day = dayOf(next);
-    if (!day || day !== dayOf(live)) return null;
-    if (normTitle(live.title) === normTitle(next.title)) return null;
-    return { date: day, liveTitle: normTitle(live.title) };
-  }
-
+  /* History after a publish, as on CoC: one date is one essay. A publish on a date that already
+     has an essay replaces it (the replaced text stays in git history). The essay that leaves the
+     homepage goes to the front of the history. */
   function historyForPublish(live, history, next, slim) {
-    var conflict = sameDayConflict(live, next);
-    if (conflict) return { ok: false, conflict: conflict, history: [] };
     var nextDay = dayOf(next);
     var hist = (history || []).slice();
     var liveDay = dayOf(live);
@@ -39,7 +26,51 @@
     hist = hist.filter(function (h) {
       return dayOf(h) !== nextDay;
     });
-    return { ok: true, conflict: null, history: hist.slice(0, 60) };
+    return hist.slice(0, 60);
+  }
+
+  /* Reads editorial.data.js as it is on main (never the copy this page loaded, which can be
+     an older version from the Pages cache). Lines are written by the editor and by
+     scripts/generate-editorial-pages.py: "window.EDITORIAL = {...};" and
+     "window.EDITORIAL_HISTORY = [...];". */
+  function parseEditorialData(text) {
+    var src = String(text || "");
+    var live = src.match(/^window\.EDITORIAL = (\{.*\});\s*$/m);
+    var hist = src.match(/^window\.EDITORIAL_HISTORY = (\[.*\]);\s*$/m);
+    if (!live) throw new Error("editorial.data.js on main has no window.EDITORIAL line");
+    return { live: JSON.parse(live[1]), history: hist ? JSON.parse(hist[1]) : [] };
+  }
+
+  /* The essay that leaves the homepage becomes one Editorial card in data/archive.json.
+     Works on the archive as it is on main, so a batch the daily scan added is kept. */
+  function archiveWithEditorial(archive, prev, max) {
+    var out = archive && Array.isArray(archive.batches) ? archive : { batches: [] };
+    if (!prev || !prev.publishDate || !prev.title) return out;
+    var id = "editorial_" + prev.publishDate;
+    var card = {
+      id: id,
+      rank: 0,
+      title: prev.title,
+      category: "editorial",
+      categoryLabel: "Editorial",
+      summary: prev.dek || "",
+      image: prev.heroImage || "",
+      source: "Fourth Wave Coffee · Editorial",
+      sourceUrl: "https://fourthwavecoffee.org/e/" + prev.publishDate + ".html",
+      isEditorialArchive: true,
+      publishDate: prev.publishDate,
+    };
+    var batches = out.batches.filter(function (b) {
+      return b.batchId !== id;
+    });
+    batches.unshift({
+      batchId: id,
+      scannedAt: new Date().toISOString(),
+      kind: "editorial_archive",
+      items: [card],
+    });
+    out.batches = batches.slice(0, max || 45);
+    return out;
   }
 
   function stampEditorialSrc(html, token) {
@@ -56,9 +87,9 @@
   }
 
   var api = {
-    normTitle: normTitle,
-    sameDayConflict: sameDayConflict,
     historyForPublish: historyForPublish,
+    parseEditorialData: parseEditorialData,
+    archiveWithEditorial: archiveWithEditorial,
     stampEditorialSrc: stampEditorialSrc,
     stampToken: stampToken,
   };
