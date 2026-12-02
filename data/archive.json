@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-11-27",
+      "scannedAt": "2026-12-02T00:20:52.335Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-11-27",
+          "rank": 0,
+          "title": "Mapping Flavor, Scaling Legacy",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "From Kenyan tasting atlases to an illycaffè IPO, coffee balances origin craft with global ambition.",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/German-Coffee-Barometer-620x412.png",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-27.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-11-27"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-01T08-38-46",
       "scannedAt": "2026-12-01T08:38:46.603986+00:00",
       "items": [
@@ -2755,26 +2775,6 @@
           "publishedAt": "2026-10-27T11:48:45+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
-        }
-      ]
-    },
-    {
-      "batchId": "editorial_2026-10-28",
-      "scannedAt": "2026-10-29T21:43:39.145Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-10-28",
-          "rank": 0,
-          "title": "Precision Mechanics and Expanding Markets",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "From molecular flavor mapping to China's booming retail crossover, rigorous analysis is redefining every link of the coffee supply chain.",
-          "image": "https://coffeetalk.com/wp-content/uploads/ben-moreland-TVVkelGkvQs-unsplash-scaled.jpg",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-10-28.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-10-28"
         }
       ]
     }
