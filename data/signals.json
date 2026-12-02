@@ -48,13 +48,14 @@
       "source": "Phys.org",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vdDJGSkVUZUFzSnJVV0wtT3FXVmlFbE1BOWxibEdLc1BJLXVsZDZKX3RuZm8yUEc5RU8xVk50SnJIbFFfOTBDMXk3WUU1ZlgzUXQzbnhoZi1CTnhwNUlhcWZjb3FmQ3ZVWkE",
       "summary": "",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/cup-of-coffee-1.jpg",
       "publishedAt": "2026-12-02T05:00:01+00:00",
       "viaGoogleNews": true,
       "category": "science",
       "categoryLabel": "Coffee Science & Technical",
       "id": "science-1",
-      "rank": 4
+      "rank": 4,
+      "imageLocked": true
     },
     {
       "title": "Best Coffee Gifts Under $50 for 2026",
@@ -73,39 +74,42 @@
       "source": "Comunicaffe International",
       "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDFYUkxZU09LQUU5SU40MGYtX3gzMGkzUmZ1SF9INGVxUWEweXlkQjJjdjNxMFpxMEMzblg1VWx5dUZCZm5iN3czVUpoOGhzQmxPMWhSSVF6X3RKcV9nNE12cFE0ZGpxUm9QODM4T09DYjhEUzVMR3pOZGNtbUp4YzZmV1l2bGtsS1VycFg5Y0ZzQzRZT2E2SXphZUlzeWpJa3kwUmdKY2JIZ1hQTnJuOFJrbEFWekoyLTZYblFyeUJJMXFjeWItT1hnQQ",
       "summary": "",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "https://www.comunicaffe.com/wp-content/uploads/2024/04/WithMe_Logo_RGB.jpg",
       "publishedAt": "2026-12-02T11:42:14+00:00",
       "viaGoogleNews": true,
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-1",
-      "rank": 6
+      "rank": 6,
+      "imageLocked": true
     },
     {
       "title": "IWCA grows to 42 chapters as 25 women coffee farmers prepare for training in Indonesia",
       "source": "Comunicaffe International",
       "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaTVjVjBsOFpRUVplQnF4cWFwaHdmVjhRSUdReVVRMFNnbEd5T1lTbXBZVzBYS1pQSVNqTWtuUFN4UGQ0YWVnTzh6YWJUOWxHYzRKRFBLZHJ4NWR6UnVhcm50Tk9EQUdPMTRzam9sbGxGYWc3Z0V0R1EzdU1fSlIweGI4aGRsbUt4SGxWX1JxcDhlNld3dGI1MkQ3N2cxM0VIZURURm9RdDlrTTRWV3BBWDE2NzJfUQ",
       "summary": "",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/unnamed-43.png",
       "publishedAt": "2026-12-01T23:45:23+00:00",
       "viaGoogleNews": true,
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-2",
-      "rank": 7
+      "rank": 7,
+      "imageLocked": true
     },
     {
       "title": "Offpress Coffee",
       "source": "European Coffee Trip",
       "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0VGhNWC1Pa0RmWVdIOFFMZEFvVm1VUUhkOW9RWEU3WDNldHBaeWU2ajk0UnZvUjh4Uk11RjJ5Vnk3YWthZ0xtNmNWZjJpejJuaVJPUzExVDNLa0ZRX2xaSWl4TVduWlV6UlVQWg",
       "summary": "",
-      "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+      "image": "https://europeancoffeetrip.com/wp-content/uploads/city-guides/cafes/36883/img_4703.jpeg",
       "publishedAt": "2026-12-01T22:02:25+00:00",
       "viaGoogleNews": true,
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-3",
-      "rank": 8
+      "rank": 8,
+      "imageLocked": true
     }
   ],
   "byCategory": {
@@ -153,13 +157,14 @@
         "source": "Phys.org",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vdDJGSkVUZUFzSnJVV0wtT3FXVmlFbE1BOWxibEdLc1BJLXVsZDZKX3RuZm8yUEc5RU8xVk50SnJIbFFfOTBDMXk3WUU1ZlgzUXQzbnhoZi1CTnhwNUlhcWZjb3FmQ3ZVWkE",
         "summary": "",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/cup-of-coffee-1.jpg",
         "publishedAt": "2026-12-02T05:00:01+00:00",
         "viaGoogleNews": true,
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
         "id": "science-1",
-        "rank": 4
+        "rank": 4,
+        "imageLocked": true
       }
     ],
     "reviews": [
@@ -182,39 +187,42 @@
         "source": "Comunicaffe International",
         "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDFYUkxZU09LQUU5SU40MGYtX3gzMGkzUmZ1SF9INGVxUWEweXlkQjJjdjNxMFpxMEMzblg1VWx5dUZCZm5iN3czVUpoOGhzQmxPMWhSSVF6X3RKcV9nNE12cFE0ZGpxUm9QODM4T09DYjhEUzVMR3pOZGNtbUp4YzZmV1l2bGtsS1VycFg5Y0ZzQzRZT2E2SXphZUlzeWpJa3kwUmdKY2JIZ1hQTnJuOFJrbEFWekoyLTZYblFyeUJJMXFjeWItT1hnQQ",
         "summary": "",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "image": "https://www.comunicaffe.com/wp-content/uploads/2024/04/WithMe_Logo_RGB.jpg",
         "publishedAt": "2026-12-02T11:42:14+00:00",
         "viaGoogleNews": true,
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-1",
-        "rank": 6
+        "rank": 6,
+        "imageLocked": true
       },
       {
         "title": "IWCA grows to 42 chapters as 25 women coffee farmers prepare for training in Indonesia",
         "source": "Comunicaffe International",
         "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaTVjVjBsOFpRUVplQnF4cWFwaHdmVjhRSUdReVVRMFNnbEd5T1lTbXBZVzBYS1pQSVNqTWtuUFN4UGQ0YWVnTzh6YWJUOWxHYzRKRFBLZHJ4NWR6UnVhcm50Tk9EQUdPMTRzam9sbGxGYWc3Z0V0R1EzdU1fSlIweGI4aGRsbUt4SGxWX1JxcDhlNld3dGI1MkQ3N2cxM0VIZURURm9RdDlrTTRWV3BBWDE2NzJfUQ",
         "summary": "",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/unnamed-43.png",
         "publishedAt": "2026-12-01T23:45:23+00:00",
         "viaGoogleNews": true,
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-2",
-        "rank": 7
+        "rank": 7,
+        "imageLocked": true
       },
       {
         "title": "Offpress Coffee",
         "source": "European Coffee Trip",
         "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0VGhNWC1Pa0RmWVdIOFFMZEFvVm1VUUhkOW9RWEU3WDNldHBaeWU2ajk0UnZvUjh4Uk11RjJ5Vnk3YWthZ0xtNmNWZjJpejJuaVJPUzExVDNLa0ZRX2xaSWl4TVduWlV6UlVQWg",
         "summary": "",
-        "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+        "image": "https://europeancoffeetrip.com/wp-content/uploads/city-guides/cafes/36883/img_4703.jpeg",
         "publishedAt": "2026-12-01T22:02:25+00:00",
         "viaGoogleNews": true,
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-3",
-        "rank": 8
+        "rank": 8,
+        "imageLocked": true
       }
     ]
   },
@@ -258,245 +266,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0pTT1lxNlcwS29Uc1dTekNURlZoQS1HUHpJdjBfaFdyVEN1T2pFRmFjc1Rid21XYVFCcHJQZzhCdzN0bDlCeHA0a3BncllyMEd5bXEtZ1k1V2NqQWl0Q2VYSVZ6TE9WSEN0YUJwSHdpYTZ3QXZlUWltb2Vab1BxWEo2REFJZkNmR1gtSXJIdXpCUGxibkZ5b3hJMi01VklyM2xPbXRMOUN6dGxNRG5fMWc5M3JGU29IcGl4NnplTGhhQ2ZDMGNJb21WS3V6Q3MxdVotVmk3NVI",
       "title": "Sydney Store - Vevey, Switzerland",
       "deletedAt": "2026-11-27T23:56:17.458Z"
-    }
-  ],
-  "log": [
-    {
-      "ok": true,
-      "source": "Sprudge",
-      "n": 30,
-      "url": "https://sprudge.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Daily Coffee News",
-      "n": 29,
-      "url": "https://dailycoffeenews.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Perfect Daily Grind",
-      "n": 30,
-      "url": "https://perfectdailygrind.com/feed"
-    },
-    {
-      "ok": false,
-      "source": "Roast Magazine",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://roastmagazine.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Standart",
-      "n": 2,
-      "url": "https://standartmag.com/blogs/journal.atom"
-    },
-    {
-      "ok": false,
-      "source": "Barista Magazine",
-      "error": "<urlopen error timed out>",
-      "url": "https://www.baristamagazine.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Fresh Cup",
-      "n": 30,
-      "url": "https://freshcup.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Talk",
-      "n": 30,
-      "url": "https://www.coffeetalk.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Barista Hustle",
-      "n": 30,
-      "url": "https://www.baristahustle.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Ad Astra",
-      "n": 30,
-      "url": "https://coffeeadastra.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Scott Rao",
-      "n": 0,
-      "url": "https://www.scottrao.com/blog?format=rss"
-    },
-    {
-      "ok": false,
-      "source": "Jim Seven",
-      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
-      "url": "https://www.jimseven.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "World Coffee Research",
-      "n": 0,
-      "url": "https://worldcoffeeresearch.org/news/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Nature",
-      "n": 35,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "News-Medical",
-      "n": 57,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Medical Xpress",
-      "n": 15,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Phys.org",
-      "n": 68,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "The Conversation",
-      "n": 29,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "ScienceDaily",
-      "n": 10,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "ScienceAlert",
-      "n": 7,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Review",
-      "n": 30,
-      "url": "https://www.coffeereview.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "CoffeeGeek",
-      "n": 30,
-      "url": "https://coffeegeek.com/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Home-Barista",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://www.home-barista.com/rss.xml"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Chronicler",
-      "n": 30,
-      "url": "https://coffeechronicler.com/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Espresso My Espresso",
-      "error": "disabled: 403 for every client tried (checked 2026-10-06)",
-      "url": "https://espressomyespresso.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Serious Eats",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Gear Patrol",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": false,
-      "source": "SCA News",
-      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
-      "url": "https://scanews.coffee/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Sweet Maria's",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://www.sweetmarias.com/blog/feed"
-    },
-    {
-      "ok": true,
-      "source": "Perfect Daily Grind Origins",
-      "n": 30,
-      "url": "https://perfectdailygrind.com/category/origins/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Cafe Imports",
-      "n": 0,
-      "url": "https://cafeimports.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "European Coffee Trip",
-      "n": 6,
-      "url": "https://europeancoffeetrip.com/feed/",
-      "via": "google-news",
-      "directError": "HTTP Error 403: Forbidden"
-    },
-    {
-      "ok": true,
-      "source": "Not a Barista",
-      "n": 30,
-      "url": "https://notabarista.org/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Comunicaffe",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Fairtrade",
-      "n": 13,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "International Coffee Organization",
-      "n": 15,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Specialty Coffee Association",
-      "n": 3,
-      "url": "google-news",
-      "via": "google-news"
     }
   ]
 }
