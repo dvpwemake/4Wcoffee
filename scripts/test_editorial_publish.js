@@ -68,4 +68,11 @@ check(/const REPO = '4Wcoffee'/.test(client) && /const TOKEN_KEY = 'fw_gh_pat'/.
 check(/err\.status = res\.status/.test(client) && /e\.status === 401 \|\| e\.status === 403/.test(fn), "a rejected token is told by the HTTP status");
 check(html.indexOf('src="scripts/github-publish-client.js') !== -1, "the editor loads the client");
 
+// Latest Beat asks the server for the essay on every load, as CoC does (Pages lets Chrome keep the page 10 minutes).
+const desk = fs.readFileSync(path.join(root, "desk.js"), "utf8");
+const beat = fs.readFileSync(path.join(root, "latestbeat.html"), "utf8");
+check(/fetch\(prefix\(\) \+ "editorial\.data\.js", \{ cache: "no-cache" \}\)/.test(desk) && /Desk\.fetchEditorial\(\);/.test(desk), "Latest Beat revalidates the editorial on every load");
+check(/rules\.parseEditorialData\(text\)/.test(desk), "Latest Beat reads the file with the one shared parser");
+check(beat.indexOf('src="scripts/editorial-publish.js') !== -1 && beat.indexOf('src="scripts/editorial-publish.js') < beat.indexOf('src="desk.js'), "Latest Beat loads the parser before desk.js");
+
 console.log("editorial-publish tests ok " + n);

@@ -214,6 +214,7 @@
       Desk.applyRoute(false);
       Desk.drawGrid();
       Desk.fetchArchive();
+      Desk.fetchEditorial();
       var dateEl = document.getElementById("curDate");
       if (dateEl) {
         dateEl.textContent = new Date().toLocaleDateString("en-US", {
@@ -793,6 +794,35 @@
           Desk.drawGrid();
         });
       }
+    },
+
+    /* As on CoC: the page asks the server for the editorial on every load (no-cache = revalidate,
+       304 when unchanged). The script tag may come from a page Chrome kept for up to 10 minutes
+       (Pages sends max-age=600), and that page names the previous essay. */
+    fetchEditorial: function () {
+      var rules = global.EditorialPublish;
+      if (!rules || !rules.parseEditorialData) return;
+      fetch(prefix() + "editorial.data.js", { cache: "no-cache" })
+        .then(function (r) {
+          return r.ok ? r.text() : null;
+        })
+        .then(function (text) {
+          if (!text) return;
+          var fresh = rules.parseEditorialData(text);
+          var now = global.EDITORIAL || {};
+          if (fresh.live.id === now.id && fresh.live.title === now.title &&
+              JSON.stringify(fresh.live.paragraphs || []) === JSON.stringify(now.paragraphs || [])) return;
+          fresh.live.body = (fresh.live.paragraphs || []).join("\n\n");
+          global.EDITORIAL = fresh.live;
+          global.EDITORIAL_HISTORY = fresh.history;
+          Desk.liveEditorial = hasEditorial(fresh.live) ? fresh.live : null;
+          Desk.indexHistory();
+          Desk.applyRoute(false);
+          Desk.drawGrid();
+        })
+        .catch(function () {
+          /* keep what the script tag loaded */
+        });
     },
 
     fetchArchive: function () {
