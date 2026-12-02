@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-02T13-08-03",
+      "scannedAt": "2026-12-02T13:08:03.288392+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Starting a Creator Marketing Program? Start With Your Baristas",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/starting-a-creator-marketing-program-start-with-your-baristas/",
+          "summary": "The algorithms are creator-led. And you probably already have creators ripe to work with you. The post Starting a Creator Marketing Program? Start With Your Baristas appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Featured-Image-12-1024x637.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-02T12:49:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Why equipment longevity is a long-term investment for coffee shops",
+          "source": "Perfect Daily Grind",
+          "sourceUrl": "https://perfectdailygrind.com/2026/12/coffee-equipment-longevity-investment/",
+          "summary": "Cafés that treat cleaning as protection for their machines and grinders avoid many hidden costs of early failure, and they keep coffee quality consistent from one shift to the next. The post Why equipment longevity is a long-term investment for coffee shops appeared first on Perf",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/19_11_Article__PDG_EN_-_FB_post.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-02T06:43:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Kenya Coffee Flavor Map & Origin Expo Draws 3,000 Visitors As Country Builds Its First National Coffee Flavor Atlas",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/kenya-coffee-flavor-map-origin-expo-draws-3000-visitors-as-country-builds-its-first-national-coffee-flavor-atlas-1716261.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Kenyan coffee professionals came together to document the country’s coffee diversity and lay the foundations for its first publicly accessible national coffee flavor atlas, plann",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/coffee-flavour-63.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-01T22:40:22+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Climate change could make your cup of coffee taste less good",
+          "source": "Phys.org",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vdDJGSkVUZUFzSnJVV0wtT3FXVmlFbE1BOWxibEdLc1BJLXVsZDZKX3RuZm8yUEc5RU8xVk50SnJIbFFfOTBDMXk3WUU1ZlgzUXQzbnhoZi1CTnhwNUlhcWZjb3FmQ3ZVWkE",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-12-02T05:00:01+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "Best Coffee Gifts Under $50 for 2026",
+          "source": "CoffeeGeek",
+          "sourceUrl": "https://coffeegeek.com/blog/new-products/best-coffee-gifts-under-50-holiday-list-for-2026/",
+          "summary": "Here's CoffeeGeek's 2026 curated list of coffee gift suggestions under $50, with very unique and useful suggestions for all coffee lovers. The post Best Coffee Gifts Under $50 for 2026 appeared first on CoffeeGeek .",
+          "image": "https://coffeegeek.com/wp-content/uploads/2026/12/HolidayGiftGuideCoffee50-800x533.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-02T02:30:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "WithMe launches coffee machine offering true espresso and fresh-brewed drip coffee, plus chai or matcha",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDFYUkxZU09LQUU5SU40MGYtX3gzMGkzUmZ1SF9INGVxUWEweXlkQjJjdjNxMFpxMEMzblg1VWx5dUZCZm5iN3czVUpoOGhzQmxPMWhSSVF6X3RKcV9nNE12cFE0ZGpxUm9QODM4T09DYjhEUzVMR3pOZGNtbUp4YzZmV1l2bGtsS1VycFg5Y0ZzQzRZT2E2SXphZUlzeWpJa3kwUmdKY2JIZ1hQTnJuOFJrbEFWekoyLTZYblFyeUJJMXFjeWItT1hnQQ",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-12-02T11:42:14+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "IWCA grows to 42 chapters as 25 women coffee farmers prepare for training in Indonesia",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaTVjVjBsOFpRUVplQnF4cWFwaHdmVjhRSUdReVVRMFNnbEd5T1lTbXBZVzBYS1pQSVNqTWtuUFN4UGQ0YWVnTzh6YWJUOWxHYzRKRFBLZHJ4NWR6UnVhcm50Tk9EQUdPMTRzam9sbGxGYWc3Z0V0R1EzdU1fSlIweGI4aGRsbUt4SGxWX1JxcDhlNld3dGI1MkQ3N2cxM0VIZURURm9RdDlrTTRWV3BBWDE2NzJfUQ",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-12-01T23:45:23+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-3",
+          "title": "Offpress Coffee",
+          "source": "European Coffee Trip",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0VGhNWC1Pa0RmWVdIOFFMZEFvVm1VUUhkOW9RWEU3WDNldHBaeWU2ajk0UnZvUjh4Uk11RjJ5Vnk3YWthZ0xtNmNWZjJpejJuaVJPUzExVDNLa0ZRX2xaSWl4TVduWlV6UlVQWg",
+          "summary": "",
+          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "imageLocked": false,
+          "publishedAt": "2026-12-01T22:02:25+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-11-27",
       "scannedAt": "2026-12-02T00:20:52.335Z",
       "kind": "editorial_archive",
@@ -2697,84 +2799,6 @@
           "publishedAt": "2026-10-30T10:00:00+00:00",
           "category": "reviews",
           "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-10-30T19-57-41",
-      "scannedAt": "2026-10-30T19:57:41.322110+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Coffee News Recap, 30 Oct: China’s Pan Wei is the 2026 World Barista Champion, coffee now accounts for up to 20% of sales at China’s leading tea chains & other stories",
-          "source": "Perfect Daily Grind",
-          "sourceUrl": "https://perfectdailygrind.com/2026/10/coffee-news-recap-30-october-2026/",
-          "summary": "China’s Pan Wei is the 2026 World Barista Champion, Blue Bottle Coffee scales back oat milk default in the US, coffee now accounts for up to 20% of sales at China’s biggest tea chains & more. The post Coffee News Recap, 30 Oct: China’s Pan Wei is the 2026 World Barista Champion, ",
-          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/10/30_10_FridayRecap__MAINPAGE-COVER.png",
-          "imageLocked": false,
-          "publishedAt": "2026-10-30T14:41:38+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Popular San Francisco Coffee Company Closes Both Cafes After Landlord Disputes",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/10/30/popular-san-francisco-coffee-company-closes-both-cafes-after-landlord-disputes/",
-          "summary": "Three-year-old San Francisco specialty coffee company Outset Coffee has closed both of its cafes after separate landlord disputes, one ending in a $200,196 court judgment and the other in a...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-shop-beans-620x414.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-30T13:38:46+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Weekly Coffee News: FAO Grant Opportunity + Multiple Home Brewer Launches",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/10/30/weekly-coffee-news-fao-grant-opportunity-multiple-home-brewer-launches/",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. FAO Opens Grants for Coffee Enterprises...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Kenya-coffee-620x413.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-30T12:50:36+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "La Marzocco And Porsche Team Up For A 911 Carrera RS 2.7 Espresso Machine Collection",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/la-marzocco-and-porsche-team-up-for-a-911-carrera-rs-2-7-espresso-machine-collection-1532478.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The new 911 Carrera RS 2.7 collection by La Marzocco and Porsche.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/la-marzocco-porsche-trio.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-30T12:00:31+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Caffeine-related exposure and dry eye disease: a systematic review and meta-analysis of epidemiological associations and tear-related outcomes",
-          "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFByblNvUlA4bENkN1FLLTJHQUROcVRkQkMzSGlIWmRjVl9SNkJSaURSWVhackpYWW1rbzdSUWJoUnZZYmdNZFZKaXJEckVscndBYlptNzJWYVZyN2ZsbDBZ",
-          "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "imageLocked": false,
-          "publishedAt": "2026-10-30T18:47:40+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "science-2",
-          "title": "Optimization of vibration parameters for selective coffee fruit harvesting on the basis of branch energy transfer characteristics",
-          "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBQR3pHMkxvLUd5R0U3V3RyX1Q1SzA5a191eXZEUlVTZHkzQVB2dThYNDdWMnNxMlBhV2oyZmdaMHJHMHZrd3RFejZ4N3pOUDNIWXQ1a0J6M0pxWTlYLWU2dnNqQmY",
-          "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
-          "imageLocked": false,
-          "publishedAt": "2026-10-27T11:48:45+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
         }
       ]
     }
