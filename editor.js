@@ -1957,10 +1957,8 @@
         lines.push("");
       }
       lines.push("— Admin checklist —");
-      lines.push("• Draft original title + dek (vary form: not always What… / Convergence of…)");
+      lines.push("• Draft original title + short subtitle within 10 words");
       lines.push("• Write body (~280–320 words) in Fourth Wave voice");
-      lines.push("• Select hero from selected-article head image thumbnails (or paste URL)");
-      lines.push("• Mark published when ready");
       var body = lines.join("\n");
       function set(id, val) {
         var el = document.getElementById(id);

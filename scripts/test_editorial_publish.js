@@ -75,4 +75,12 @@ check(/fetch\(prefix\(\) \+ "editorial\.data\.js", \{ cache: "no-cache" \}\)/.te
 check(/rules\.parseEditorialData\(text\)/.test(desk), "Latest Beat reads the file with the one shared parser");
 check(beat.indexOf('src="scripts/editorial-publish.js') !== -1 && beat.indexOf('src="scripts/editorial-publish.js') < beat.indexOf('src="desk.js'), "Latest Beat loads the parser before desk.js");
 
+// Outline checklist (owner 2026-12-01): short subtitle, no hero or "mark published" lines, in both generators.
+const crawler = fs.readFileSync(path.join(__dirname, "crawl-signals.py"), "utf8");
+[editor, crawler].forEach(function (src, i) {
+  const who = i ? "daily scan" : "editor outline";
+  check(src.indexOf("Draft original title + short subtitle within 10 words") !== -1, who + " asks for a short subtitle within 10 words");
+  check(!/vary form|Select hero from selected|Mark published when ready/.test(src), who + " has no dek-form, hero or mark-published lines");
+});
+
 console.log("editorial-publish tests ok " + n);

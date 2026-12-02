@@ -811,10 +811,8 @@ def build_editorial_draft(batch: dict) -> dict:
         lines.append(" · ".join(cats))
         lines.append("")
     lines.append("— Admin checklist —")
-    lines.append("• Draft original title + dek (vary form: not always What… / Convergence of…)")
+    lines.append("• Draft original title + short subtitle within 10 words")
     lines.append("• Write body (~280–320 words) in Fourth Wave voice")
-    lines.append("• Select hero from selected-article head image thumbnails (or paste URL)")
-    lines.append("• Mark published when ready")
     body = "\n".join(lines)
     paras = [p.strip() for p in re.split(r"\n\n+", body) if p.strip()]
     first_img = next((h for h in headlines if h.get("image")), {})
