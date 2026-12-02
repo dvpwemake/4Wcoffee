@@ -184,7 +184,7 @@ textarea.fi{min-height:12rem;resize:vertical}
       <div class="sec-t">Vendor rescan</div>
       <div class="status-bar"><span class="dot idle" id="sDot"></span><span class="st-text" id="sTxt">Idle</span></div>
       <button class="btn btn-scan" id="sBtn" onclick="doScan()"><span class="sp"></span><span class="bl">Rescan shops</span></button>
-      <p class="side-note">Reads each listed vendor storefront. Drops bags over 1 lb / 16 oz. Legacy 1892 is never auto-removed.</p>
+      <p class="side-note">Reads each listed vendor storefront. Keeps only bagged coffee of 1 lb / 16 oz or less. Legacy 1892 is never auto-removed.</p>
     </div>
     <div class="sec">
       <div class="sec-t">Vendors</div>
@@ -361,7 +361,8 @@ textarea.fi{min-height:12rem;resize:vertical}
 <script src="scripts/github-publish-client.js?v=20261201c"></script>
 <script src="editor-touchid.js"></script>
 <script src="editor-auth.js?v=20261014b"></script>
-<script src="editor.js?v=20261202a"></script>
+<script src="scripts/bagged-coffee.js?v=20261202a"></script>
+<script src="editor.js?v=20261202b"></script>
 <script type="module">
 // Email sender (outbox/): mounted the first time the Email tab opens; sending runs on GitHub Actions.
 import { OutboxPanel } from "./outbox/panel.mjs?v=20261014a";

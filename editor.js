@@ -14,12 +14,6 @@
     },
   ];
 
-  var MERCH = [
-    "mug", "shirt", "t-shirt", "hoodie", "hat", "beanie", "sticker",
-    "gift card", "giftcard", "kettle", "grinder", "machine", "course",
-    "training", "sauce", "pie", "cake", "apparel", "tote", "candle",
-    "soap", "subscription box", "sample box",
-  ];
   var LOCAL_PHOTOS = [
     "image/carosal/cafe-scene-6887.jpg",
     "image/carosal/cafe-scene-7252.jpg",
@@ -40,11 +34,7 @@
     "image/carosal/cafe-scene-8204.png",
     "image/carosal/cafe-scene-8205.png",
   ];
-  var COFFEE_KEYS = [
-    "coffee", "roast", "blend", "bean", "espresso", "yemen", "ethiopia",
-    "colombia", "decaf", "arabica", "gesha", "bourbon", "natural", "washed",
-  ];
-  var OVERSIZE = /\b(2\s*lb|2\.5\s*lb|2,5\s*lb|500\s*g|family bag|first sip kit|4\s*[x×]\s*5|3\s*[x×]\s*12)\b/i;
+  var Bag = global.BaggedCoffee; // scripts/bagged-coffee.js: which shop SKUs are bagged coffee
 
   class CatalogKey {
     static normUrl(u) {
@@ -68,18 +58,6 @@
   }
 
   class ProductFilter {
-    static isCoffee(title, extra) {
-      var blob = (title + " " + (extra || "")).toLowerCase();
-      if (OVERSIZE.test(blob)) return false;
-      var merchHit = MERCH.some(function (x) {
-        return blob.indexOf(x) !== -1;
-      });
-      var coffeeHit = COFFEE_KEYS.some(function (x) {
-        return blob.indexOf(x) !== -1;
-      });
-      if (merchHit && !coffeeHit) return false;
-      return coffeeHit || blob.indexOf("coffee") !== -1;
-    }
     static money(v) {
       if (v == null || v === "") return "";
       var n = parseFloat(String(v).replace(/[^0-9.]/g, ""));
@@ -139,11 +117,12 @@
     }
 
     mapShopify(p) {
-      var variant = (p.variants && p.variants[0]) || {};
+      var bag = Bag.classify(Bag.fromShopify(p));
+      if (!bag.ok) return null;
+      var variant = (p.variants && p.variants[bag.variant]) || {};
       var price = ProductFilter.money(variant.price);
       if (!price) return null;
-      var extra = [p.product_type, (p.tags || []).join(" "), p.body_html || ""].join(" ");
-      if (!ProductFilter.isCoffee(p.title, extra)) return null;
+      var extra = [p.product_type, (p.tags || []).join(" ")].join(" ");
       var img = "";
       if (p.images && p.images[0] && p.images[0].src) img = p.images[0].src;
       var handle = p.handle || "";
@@ -174,7 +153,7 @@
         var row = this.mapShopify(products[i]);
         if (row) items.push(row);
       }
-      return { items: items, via: got.via, raw: products.length };
+      return { items: items, via: got.via, raw: products.length, dropped: products.length - items.length };
     }
 
     async scanSquarespace() {
@@ -187,10 +166,13 @@
       for (var i = 0; i < itemsSrc.length; i++) {
         var it = itemsSrc[i];
         var title = it.title || it.name || "";
+        var bag = Bag.classify(Bag.fromSquarespace(it));
+        if (!bag.ok) continue;
         var price = "";
         var priceValue = 0;
-        if (it.structuredContent && it.structuredContent.variants && it.structuredContent.variants[0]) {
-          var cents = it.structuredContent.variants[0].price;
+        var sv = it.structuredContent && it.structuredContent.variants;
+        if (sv && sv[Math.max(0, bag.variant)]) {
+          var cents = sv[Math.max(0, bag.variant)].price;
           if (typeof cents === "number") {
             priceValue = cents / 100;
             price = ProductFilter.money(priceValue);
@@ -201,7 +183,6 @@
           priceValue = parseFloat(String(it.price).replace(/[^0-9.]/g, "")) || 0;
         }
         if (!price) continue;
-        if (!ProductFilter.isCoffee(title, it.excerpt || "")) continue;
         var path = it.fullUrl || it.urlId || "";
         var url = path.indexOf("http") === 0 ? path : this.vendor.base.replace(/\/+$/, "") + path;
         items.push({
@@ -220,7 +201,7 @@
           vendorId: this.vendor.id,
         });
       }
-      return { items: items, via: got.via, raw: itemsSrc.length };
+      return { items: items, via: got.via, raw: itemsSrc.length, dropped: itemsSrc.length - items.length };
     }
 
     async scanHtml() {
@@ -240,7 +221,7 @@
         seen[key] = true;
         var text = m[2].replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
         if (!text || text.length < 3 || text.length > 80) continue;
-        if (!ProductFilter.isCoffee(text, href)) continue;
+        if (Bag.titleProblem(text, "")) continue;
         items.push({
           id: this.vendor.id + "-" + CatalogKey.slug(text),
           name: text,
@@ -257,7 +238,7 @@
           vendorId: this.vendor.id,
         });
       }
-      return { items: items, via: got.via, raw: Object.keys(seen).length };
+      return { items: items, via: got.via, raw: Object.keys(seen).length, dropped: Object.keys(seen).length - items.length };
     }
   }
 
@@ -298,6 +279,12 @@
         var vid = this.vendorOf(p);
         if (vid === "legacy") {
           kept.push(p);
+          return;
+        }
+        /* A row on our catalog that is not a bag of coffee goes, whether or not its shop answered. */
+        var why = Bag.titleProblem(p.name, p.specs && p.specs.type);
+        if (why) {
+          outdated.push(Object.assign({}, p, { outdatedWhy: why }));
           return;
         }
         if (scannedVendorIds.indexOf(vid) === -1) {
@@ -2219,6 +2206,7 @@
           (p.brand || "") +
           " · " +
           (p.price || "no price") +
+          (p.outdatedWhy ? " · " + p.outdatedWhy : "") +
           "</i><a href=\"" +
           (p.url || "#") +
           '" target="_blank" rel="noopener">' +
@@ -2252,6 +2240,7 @@
       if (btn) btn.classList.add("ld");
       this.status("Scanning…", true);
       this.liveByVendor = {};
+      var answered = [];
       for (var i = 0; i < this.vendors.length; i++) {
         var v = this.vendors[i];
         if (ids.indexOf(v.id) === -1) continue;
@@ -2261,22 +2250,23 @@
           var scanner = new VendorScanner(v);
           var result = await scanner.scan();
           this.liveByVendor[v.id] = result.items || [];
+          if (v.kind !== "static") answered.push(v.id);
           this.log(
             "ok",
             v.name +
               ": " +
               (result.items || []).length +
-              " coffee items (" +
+              " bagged coffees" +
+              (result.dropped ? ", " + result.dropped + " other SKUs filtered out" : "") +
+              " (" +
               (result.via || result.note || "ok") +
-              (result.raw != null ? ", raw " + result.raw : "") +
               ")"
           );
         } catch (err) {
-          this.liveByVendor[v.id] = [];
-          this.log("err", v.name + " failed: " + (err.message || err));
+          this.log("err", v.name + " failed: " + (err.message || err) + ". Its catalog rows are kept.");
         }
       }
-      this.diff = new CatalogDiff(this.working, this.liveByVendor).run(ids);
+      this.diff = new CatalogDiff(this.working, this.liveByVendor).run(answered);
       this.renderDiff();
       this.status("Idle", false);
       if (btn) btn.classList.remove("ld");

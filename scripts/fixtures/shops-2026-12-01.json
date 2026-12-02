@@ -1,0 +1,8019 @@
+{
+"shopify": {
+"portrait": [
+{
+"title": "Kindred, A Portrait Candle",
+"product_type": "Accessories",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "22.00"
+}
+]
+},
+{
+"title": "COLOMBIA, ANDRES' BLACKBERRY HONEY",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "30.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "30.00"
+}
+]
+},
+{
+"title": "COLOMBIA, BAYRON'S BLACK HONEY",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "28.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "28.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "56.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "56.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "120.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "120.00"
+}
+]
+},
+{
+"title": "Gift - 12 Month Coffee Club Subscription",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "240.00"
+}
+]
+},
+{
+"title": "Gift - 6 Month Coffee Club Subscription",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "120.00"
+}
+]
+},
+{
+"title": "Gift - 3 Month Coffee Club Subscription",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "60.00"
+}
+]
+},
+{
+"title": "KINDRED, a Holiday Coffee - WS",
+"product_type": "Wholesale Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"Retail Case Pack (6)",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "Retail Case Pack (6) / Whole Bean",
+"price": "60.00"
+},
+{
+"title": "Retail Case Pack (6) / Ground Coffee",
+"price": "60.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "30.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "30.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "70.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "70.00"
+}
+]
+},
+{
+"title": "KINDRED, a Holiday Coffee",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "22.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "22.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "44.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "44.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "95.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "95.00"
+}
+]
+},
+{
+"title": "Breville Barista Express Impress",
+"product_type": "Espresso Machine",
+"options": [
+{
+"name": "Color",
+"values": [
+"Brushed Stainless Steel"
+]
+}
+],
+"variants": [
+{
+"title": "Brushed Stainless Steel",
+"price": "899.95"
+}
+]
+},
+{
+"title": "Breville Barista Touch Impress",
+"product_type": "Espresso Machine",
+"options": [
+{
+"name": "Color",
+"values": [
+"Brushed Stainless Steel"
+]
+}
+],
+"variants": [
+{
+"title": "Brushed Stainless Steel",
+"price": "1499.95"
+}
+]
+},
+{
+"title": "Baratza Encore ESP Grinder",
+"product_type": "Grinder",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black",
+"White"
+]
+}
+],
+"variants": [
+{
+"title": "Black",
+"price": "199.95"
+},
+{
+"title": "White",
+"price": "199.95"
+}
+]
+},
+{
+"title": "Breville Bambino Plus",
+"product_type": "Espresso Machine",
+"options": [
+{
+"name": "Color",
+"values": [
+"Brushed Stainless Steel"
+]
+}
+],
+"variants": [
+{
+"title": "Brushed Stainless Steel",
+"price": "499.95"
+}
+]
+},
+{
+"title": "West End Atlanta Baseball Cap",
+"product_type": "Clothing",
+"options": [
+{
+"name": "Color",
+"values": [
+"White/Green",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "White/Green",
+"price": "30.00"
+},
+{
+"title": "Black",
+"price": "30.00"
+}
+]
+},
+{
+"title": "ATLiens Grammy Set",
+"product_type": "Gift Set",
+"options": [
+{
+"name": "Shirt Size",
+"values": [
+"Small",
+"Medium",
+"Large",
+"XL",
+"2XL",
+"3XL"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+},
+{
+"name": "Mug Color",
+"values": [
+"White",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "Small / Whole Bean / White",
+"price": "70.00"
+},
+{
+"title": "Small / Ground Coffee / White",
+"price": "70.00"
+},
+{
+"title": "Medium / Whole Bean / White",
+"price": "70.00"
+},
+{
+"title": "Medium / Ground Coffee / White",
+"price": "70.00"
+},
+{
+"title": "Large / Whole Bean / White",
+"price": "70.00"
+},
+{
+"title": "Large / Ground Coffee / White",
+"price": "70.00"
+},
+{
+"title": "XL / Whole Bean / White",
+"price": "70.00"
+},
+{
+"title": "XL / Ground Coffee / White",
+"price": "70.00"
+},
+{
+"title": "2XL / Whole Bean / White",
+"price": "70.00"
+},
+{
+"title": "2XL / Ground Coffee / White",
+"price": "70.00"
+},
+{
+"title": "3XL / Whole Bean / White",
+"price": "70.00"
+},
+{
+"title": "3XL / Ground Coffee / White",
+"price": "70.00"
+},
+{
+"title": "Small / Whole Bean / Black",
+"price": "70.00"
+},
+{
+"title": "Small / Ground Coffee / Black",
+"price": "70.00"
+},
+{
+"title": "Medium / Whole Bean / Black",
+"price": "70.00"
+},
+{
+"title": "Medium / Ground Coffee / Black",
+"price": "70.00"
+},
+{
+"title": "Large / Whole Bean / Black",
+"price": "70.00"
+},
+{
+"title": "Large / Ground Coffee / Black",
+"price": "70.00"
+},
+{
+"title": "XL / Whole Bean / Black",
+"price": "70.00"
+},
+{
+"title": "XL / Ground Coffee / Black",
+"price": "70.00"
+},
+{
+"title": "2XL / Whole Bean / Black",
+"price": "70.00"
+},
+{
+"title": "2XL / Ground Coffee / Black",
+"price": "70.00"
+},
+{
+"title": "3XL / Whole Bean / Black",
+"price": "70.00"
+},
+{
+"title": "3XL / Ground Coffee / Black",
+"price": "70.00"
+}
+]
+},
+{
+"title": "Two Dope Boyz Set",
+"product_type": "Coffee Bundle",
+"options": [
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+},
+{
+"name": "Mug Color",
+"values": [
+"White",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "Whole Bean / White",
+"price": "45.00"
+},
+{
+"title": "Ground Coffee / White",
+"price": "45.00"
+},
+{
+"title": "Whole Bean / Black",
+"price": "45.00"
+},
+{
+"title": "Ground Coffee / Black",
+"price": "45.00"
+}
+]
+},
+{
+"title": "ETHIOPIA METU ILLUBABOR",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "24.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "24.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "48.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "48.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "105.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "105.00"
+}
+]
+},
+{
+"title": "ETHIOPIA YABITU KOBA NATURAL",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "24.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "24.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "48.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "48.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "105.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "105.00"
+}
+]
+},
+{
+"title": "Pair of Classics Set",
+"product_type": "Coffee Bundle",
+"options": [
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "Whole Bean",
+"price": "45.00"
+},
+{
+"title": "Ground Coffee",
+"price": "45.00"
+}
+]
+},
+{
+"title": "ATLiens Ringer Tee",
+"product_type": "Clothing",
+"options": [
+{
+"name": "Size",
+"values": [
+"Small",
+"Medium",
+"Large",
+"XL",
+"2XL",
+"3XL"
+]
+}
+],
+"variants": [
+{
+"title": "Small",
+"price": "40.00"
+},
+{
+"title": "Medium",
+"price": "40.00"
+},
+{
+"title": "Large",
+"price": "40.00"
+},
+{
+"title": "XL",
+"price": "40.00"
+},
+{
+"title": "2XL",
+"price": "40.00"
+},
+{
+"title": "3XL",
+"price": "40.00"
+}
+]
+},
+{
+"title": "ATLiens Mug",
+"product_type": "Accessories",
+"options": [
+{
+"name": "Color",
+"values": [
+"White",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "White",
+"price": "20.00"
+},
+{
+"title": "Black",
+"price": "20.00"
+}
+]
+},
+{
+"title": "ATLiens Travel Tumbler",
+"product_type": "Accessories",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "40.00"
+}
+]
+},
+{
+"title": "ATLiens Coffee",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Size",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "25.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "25.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "54.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "54.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "115.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "115.00"
+}
+]
+},
+{
+"title": "Ethiopia Genji Challa",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Size",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Format",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "22.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "22.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "48.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "48.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "105.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "105.00"
+}
+]
+},
+{
+"title": "FRKO x Portrait | Juneteenth T-Shirt",
+"product_type": "Clothing",
+"options": [
+{
+"name": "Size",
+"values": [
+"Small",
+"Medium",
+"Large",
+"XL",
+"2XL",
+"3XL"
+]
+}
+],
+"variants": [
+{
+"title": "Small",
+"price": "35.00"
+},
+{
+"title": "Medium",
+"price": "35.00"
+},
+{
+"title": "Large",
+"price": "35.00"
+},
+{
+"title": "XL",
+"price": "35.00"
+},
+{
+"title": "2XL",
+"price": "35.00"
+},
+{
+"title": "3XL",
+"price": "35.00"
+}
+]
+},
+{
+"title": "The Hey Mama Set",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "25.00"
+}
+]
+},
+{
+"title": "Hey Mama - Mother's Day Mug",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "20.00"
+}
+]
+},
+{
+"title": "Hey Mama - Mother's Day Card",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "8.50"
+}
+]
+},
+{
+"title": "\"Black is Beautiful\" Coffee Box",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "45.00"
+}
+]
+},
+{
+"title": "Wool Baseball Cap",
+"product_type": "Clothing",
+"options": [
+{
+"name": "Color",
+"values": [
+"Brown",
+"Maroon"
+]
+}
+],
+"variants": [
+{
+"title": "Brown",
+"price": "40.00"
+},
+{
+"title": "Maroon",
+"price": "40.00"
+}
+]
+},
+{
+"title": "Stankonia Coffee",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "25.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "25.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "54.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "54.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "115.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "115.00"
+}
+]
+},
+{
+"title": "Stankonia x Portrait | 25th Anniversary T-Shirt",
+"product_type": "Clothing",
+"options": [
+{
+"name": "Size",
+"values": [
+"Small",
+"Medium",
+"Large",
+"XL",
+"2XL",
+"3XL"
+]
+}
+],
+"variants": [
+{
+"title": "Small",
+"price": "40.00"
+},
+{
+"title": "Medium",
+"price": "40.00"
+},
+{
+"title": "Large",
+"price": "40.00"
+},
+{
+"title": "XL",
+"price": "40.00"
+},
+{
+"title": "2XL",
+"price": "40.00"
+},
+{
+"title": "3XL",
+"price": "40.00"
+}
+]
+},
+{
+"title": "ROCKET LOVE - A Portrait Candle",
+"product_type": "Accessories",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "22.00"
+}
+]
+},
+{
+"title": "TRIPLE DOUBLE",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "24.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "24.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "52.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "52.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "110.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "110.00"
+}
+]
+},
+{
+"title": "Baldwin's Coffee Club",
+"product_type": "Subscriptions",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Style",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "22.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "22.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "46.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "46.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "100.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "100.00"
+}
+]
+},
+{
+"title": "AUNT VIV - A Portrait Candle",
+"product_type": "Accessories",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "22.00"
+}
+]
+},
+{
+"title": "COLOMBIA SUGARCANE DECAF",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "20.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "44.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "100.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "20.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "44.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "100.00"
+}
+]
+},
+{
+"title": "VIP Subscription",
+"product_type": "Subscriptions",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "220.00"
+}
+]
+},
+{
+"title": "DOUBLE DOUBLE",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "19.25"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "19.25"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "46.00"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "46.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "95.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "95.00"
+}
+]
+},
+{
+"title": "DARKER THE CHERRY",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "16.75"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "44.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "95.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "16.75"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "44.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "95.00"
+}
+]
+},
+{
+"title": "FINCA TO FILTER",
+"product_type": "Wholesale Coffee",
+"options": [
+{
+"name": "Blend",
+"values": [
+"Fountain of Youth",
+"House Drip",
+"Star Quality",
+"Feelin' Festive"
+]
+},
+{
+"name": "Pack Size",
+"values": [
+"Case of 6",
+"5 lb"
+]
+}
+],
+"variants": [
+{
+"title": "Fountain of Youth / Case of 6",
+"price": "57.50"
+},
+{
+"title": "Fountain of Youth / 5 lb",
+"price": "67.50"
+},
+{
+"title": "House Drip / Case of 6",
+"price": "57.50"
+},
+{
+"title": "House Drip / 5 lb",
+"price": "67.50"
+},
+{
+"title": "Star Quality / Case of 6",
+"price": "65.00"
+},
+{
+"title": "Star Quality / 5 lb",
+"price": "69.50"
+},
+{
+"title": "Feelin' Festive / Case of 6",
+"price": "60.00"
+},
+{
+"title": "Feelin' Festive / 5 lb",
+"price": "67.50"
+}
+]
+},
+{
+"title": "BARRY",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "16.75"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "44.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "95.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "16.75"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "44.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "95.00"
+}
+]
+},
+{
+"title": "STACEY",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "16.75"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "44.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "95.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "16.75"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "44.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "95.00"
+}
+]
+},
+{
+"title": "Portrait Coffee Gift Card - Online Only",
+"product_type": "Gift Cards",
+"options": [
+{
+"name": "Amount",
+"values": [
+"$25.00 USD",
+"$50.00 USD",
+"$100.00 USD"
+]
+}
+],
+"variants": [
+{
+"title": "$25.00 USD",
+"price": "25.00"
+},
+{
+"title": "$50.00 USD",
+"price": "50.00"
+},
+{
+"title": "$100.00 USD",
+"price": "100.00"
+}
+]
+},
+{
+"title": "TONI",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "16.75"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "44.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "95.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "16.75"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "44.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "95.00"
+}
+]
+},
+{
+"title": "FOUNDERS",
+"product_type": "Retail Coffee",
+"options": [
+{
+"name": "Weight",
+"values": [
+"310 g",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Ground Coffee"
+]
+}
+],
+"variants": [
+{
+"title": "310 g / Whole Bean",
+"price": "16.75"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "44.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "95.00"
+},
+{
+"title": "310 g / Ground Coffee",
+"price": "16.75"
+},
+{
+"title": "2 lb / Ground Coffee",
+"price": "44.00"
+},
+{
+"title": "5 lb / Ground Coffee",
+"price": "95.00"
+}
+]
+}
+],
+"june": [
+{
+"title": "Ethiopia Gedicho",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"10oz",
+"5lbs"
+]
+}
+],
+"variants": [
+{
+"title": "10oz",
+"price": "25.00"
+},
+{
+"title": "5lbs",
+"price": "132.75"
+}
+]
+},
+{
+"title": "Jairo Arcila Red Fruits",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"10oz",
+"5lbs"
+]
+}
+],
+"variants": [
+{
+"title": "10oz",
+"price": "28.00"
+},
+{
+"title": "5lbs",
+"price": "140.00"
+}
+]
+},
+{
+"title": "Brazil Frutado",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"10oz",
+"5lbs"
+]
+}
+],
+"variants": [
+{
+"title": "10oz",
+"price": "20.00"
+},
+{
+"title": "5lbs",
+"price": "104.00"
+}
+]
+},
+{
+"title": "Ethiopia Habtamu Gato",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"10oz",
+"5lbs"
+]
+}
+],
+"variants": [
+{
+"title": "10oz",
+"price": "22.00"
+},
+{
+"title": "5lbs",
+"price": "120.00"
+}
+]
+},
+{
+"title": "Relaxed Crew Sweatshirt",
+"product_type": "",
+"options": [
+{
+"name": "Color",
+"values": [
+"Clay",
+"Pine Green"
+]
+},
+{
+"name": "Size",
+"values": [
+"S",
+"M",
+"L",
+"XL"
+]
+}
+],
+"variants": [
+{
+"title": "Clay / S",
+"price": "55.00"
+},
+{
+"title": "Clay / M",
+"price": "55.00"
+},
+{
+"title": "Clay / L",
+"price": "55.00"
+},
+{
+"title": "Clay / XL",
+"price": "55.00"
+},
+{
+"title": "Pine Green / S",
+"price": "55.00"
+},
+{
+"title": "Pine Green / M",
+"price": "55.00"
+},
+{
+"title": "Pine Green / L",
+"price": "55.00"
+},
+{
+"title": "Pine Green / XL",
+"price": "55.00"
+}
+]
+},
+{
+"title": "JUNE x BHM Tattoo Company",
+"product_type": "",
+"options": [
+{
+"name": "Sizes",
+"values": [
+"S",
+"M",
+"L",
+"XL",
+"2XL"
+]
+}
+],
+"variants": [
+{
+"title": "S",
+"price": "28.00"
+},
+{
+"title": "M",
+"price": "28.00"
+},
+{
+"title": "L",
+"price": "28.00"
+},
+{
+"title": "XL",
+"price": "28.00"
+},
+{
+"title": "2XL",
+"price": "28.00"
+}
+]
+},
+{
+"title": "Kenya Riakiberu AA",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"10oz",
+"5lbs"
+]
+}
+],
+"variants": [
+{
+"title": "10oz",
+"price": "23.50"
+},
+{
+"title": "5lbs",
+"price": "129.00"
+}
+]
+},
+{
+"title": "ECHO Blend",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"10oz",
+"5lbs"
+]
+}
+],
+"variants": [
+{
+"title": "10oz",
+"price": "20.00"
+},
+{
+"title": "5lbs",
+"price": "94.00"
+}
+]
+},
+{
+"title": "Colombia Atunkaa Sugarcane Decaf",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"10oz",
+"5lb"
+]
+}
+],
+"variants": [
+{
+"title": "10oz",
+"price": "23.50"
+},
+{
+"title": "5lb",
+"price": "120.00"
+}
+]
+},
+{
+"title": "JUNE Dad Hat",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "30.00"
+}
+]
+},
+{
+"title": "JUNE Tumblr",
+"product_type": "",
+"options": [
+{
+"name": "Lid Type",
+"values": [
+"Twist and Sip",
+"Handle"
+]
+}
+],
+"variants": [
+{
+"title": "Twist and Sip",
+"price": "32.00"
+},
+{
+"title": "Handle",
+"price": "32.00"
+}
+]
+},
+{
+"title": "Tote",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "22.00"
+}
+]
+},
+{
+"title": "JUNE Death Metal Hoodie",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"S",
+"M",
+"L",
+"XL",
+"2XL"
+]
+}
+],
+"variants": [
+{
+"title": "S",
+"price": "60.00"
+},
+{
+"title": "M",
+"price": "60.00"
+},
+{
+"title": "L",
+"price": "60.00"
+},
+{
+"title": "XL",
+"price": "60.00"
+},
+{
+"title": "2XL",
+"price": "60.00"
+}
+]
+},
+{
+"title": "Cold Brew Concentrate",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "26.00"
+}
+]
+}
+],
+"haraz": [
+{
+"title": "Japanese Matcha",
+"product_type": "Matcha",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "60.00"
+}
+]
+},
+{
+"title": "La Marzocco Strada S Espresso Machine",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "28000.00"
+}
+]
+},
+{
+"title": "La Marzocco Linea Classic S (2 group)",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "16000.00"
+}
+]
+},
+{
+"title": "Mahlkönig EK43 Allround Grinder",
+"product_type": "",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black",
+"White"
+]
+}
+],
+"variants": [
+{
+"title": "Black",
+"price": "3300.00"
+},
+{
+"title": "White",
+"price": "3300.00"
+}
+]
+},
+{
+"title": "Coffee & Tea",
+"product_type": "Food Items",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "300.00"
+}
+]
+},
+{
+"title": "Brewing",
+"product_type": "Course",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "199.00"
+}
+]
+},
+{
+"title": "Espresso Extraction",
+"product_type": "Course",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "199.00"
+}
+]
+},
+{
+"title": "Latte Art",
+"product_type": "Course",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "199.00"
+}
+]
+},
+{
+"title": "Café Training",
+"product_type": "Course",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "5000.00"
+}
+]
+},
+{
+"title": "Premium black Tea NO SPICE - 20 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "150.00"
+}
+]
+},
+{
+"title": "Dark Roast Beans - 15 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "270.00"
+}
+]
+},
+{
+"title": "Medium Roast Coffee - 15 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "275.00"
+}
+]
+},
+{
+"title": "Turkish Blend - 20 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "360.00"
+}
+]
+},
+{
+"title": "Qishr/Husks - 20 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "360.00"
+}
+]
+},
+{
+"title": "Jubani Blend - 20 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "360.00"
+}
+]
+},
+{
+"title": "Saudi Blend - 20 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "360.00"
+}
+]
+},
+{
+"title": "Adeni Blend - 20 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "360.00"
+}
+]
+},
+{
+"title": "Harazi Blend Coffee - 20 LB",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "360.00"
+}
+]
+},
+{
+"title": "Hollander Barista Sauce - Sweet Ground White Chocolate",
+"product_type": "Classic Koffiebar Caramel",
+"options": [
+{
+"name": "Style",
+"values": [
+"Single 64 oz bottle",
+"case of 6 bottles size of the box 8x8 41lbs"
+]
+}
+],
+"variants": [
+{
+"title": "Single 64 oz bottle",
+"price": "22.00"
+},
+{
+"title": "case of 6 bottles size of the box 8x8 41lbs",
+"price": "132.00"
+}
+]
+},
+{
+"title": "Hollander Barista Sauce - Pump",
+"product_type": "Classic Koffiebar Caramel",
+"options": [
+{
+"name": "Style",
+"values": [
+"single pump"
+]
+}
+],
+"variants": [
+{
+"title": "single pump",
+"price": "9.00"
+}
+]
+},
+{
+"title": "Hollander Barista Sauce - Sweet Ground Dutched Chocolate",
+"product_type": "Classic Koffiebar Caramel",
+"options": [
+{
+"name": "Style",
+"values": [
+"Single 64 oz bottle",
+"case of 6 bottles  8x8 41ibs"
+]
+}
+],
+"variants": [
+{
+"title": "Single 64 oz bottle",
+"price": "22.00"
+},
+{
+"title": "case of 6 bottles  8x8 41ibs",
+"price": "132.00"
+}
+]
+},
+{
+"title": "Hollander Barista Sauce - Classic Koffiebar Caramel",
+"product_type": "Classic Koffiebar Caramel",
+"options": [
+{
+"name": "Style",
+"values": [
+"Single 64 oz bottle",
+"case of 6 bottles size of the box 8x8 41lbs"
+]
+}
+],
+"variants": [
+{
+"title": "Single 64 oz bottle",
+"price": "22.00"
+},
+{
+"title": "case of 6 bottles size of the box 8x8 41lbs",
+"price": "132.00"
+}
+]
+},
+{
+"title": "Nuova Simonelli Aurelia Wave Espresso Machine",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "14900.00"
+}
+]
+},
+{
+"title": "Puqpress M4 Automatic Tamper",
+"product_type": "",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Black",
+"Matte White"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Black",
+"price": "1250.00"
+},
+{
+"title": "Matte White",
+"price": "1250.00"
+}
+]
+},
+{
+"title": "Puqpress Q1 Gen 5 Automatic Tamper",
+"product_type": "",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black",
+"White"
+]
+}
+],
+"variants": [
+{
+"title": "Black",
+"price": "1050.00"
+},
+{
+"title": "White",
+"price": "1050.00"
+}
+]
+},
+{
+"title": "Mahlkönig E80 Supreme Espresso Grinder",
+"product_type": "",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black",
+"White"
+]
+}
+],
+"variants": [
+{
+"title": "Black",
+"price": "3400.00"
+},
+{
+"title": "White",
+"price": "3400.00"
+}
+]
+},
+{
+"title": "Haraz Mug - 16oz",
+"product_type": "Coffee",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black",
+"White"
+]
+}
+],
+"variants": [
+{
+"title": "Black",
+"price": "20.00"
+},
+{
+"title": "White",
+"price": "20.00"
+}
+]
+},
+{
+"title": "100% Persian Saffron - 5 Gram",
+"product_type": "Saffron",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "50.00"
+}
+]
+},
+{
+"title": "Harazi Blend Yemeni Style",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "33.00"
+}
+]
+},
+{
+"title": "Haraz Khaleeji Specialty Blend",
+"product_type": "",
+"options": [
+{
+"name": "Add 100% Persian Saffron - 5 Gram",
+"values": [
+"Yes",
+"No"
+]
+}
+],
+"variants": [
+{
+"title": "Yes",
+"price": "83.00"
+},
+{
+"title": "No",
+"price": "33.00"
+}
+]
+},
+{
+"title": "Haraz Jubani Specialty Blend",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "33.00"
+}
+]
+},
+{
+"title": "Coffee Pot with 4 cups",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "50.00"
+}
+]
+},
+{
+"title": "Thermos 63oz - 2 pounds",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "35.00"
+}
+]
+},
+{
+"title": "Coffee Mug",
+"product_type": "Coffee",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "20.00"
+}
+]
+},
+{
+"title": "Haraz Turkish Specialty Blend",
+"product_type": "",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "33.00"
+}
+]
+},
+{
+"title": "Haraz Adeni Tea Bag",
+"product_type": "Coffee",
+"options": [
+{
+"name": "Grind",
+"values": [
+"Ground"
+]
+}
+],
+"variants": [
+{
+"title": "Ground",
+"price": "33.00"
+}
+]
+},
+{
+"title": "Dark Roasted Coffee",
+"product_type": "",
+"options": [
+{
+"name": "Ground",
+"values": [
+"Fine",
+"Coarse",
+"Whole Beans"
+]
+}
+],
+"variants": [
+{
+"title": "Fine",
+"price": "33.00"
+},
+{
+"title": "Coarse",
+"price": "33.00"
+},
+{
+"title": "Whole Beans",
+"price": "33.00"
+}
+]
+},
+{
+"title": "Medium Roasted Coffee",
+"product_type": "",
+"options": [
+{
+"name": "Ground",
+"values": [
+"Whole Bean",
+"Ground"
+]
+}
+],
+"variants": [
+{
+"title": "Whole Bean",
+"price": "33.00"
+},
+{
+"title": "Ground",
+"price": "33.00"
+}
+]
+}
+],
+"polite": [
+{
+"title": "\"COWBOY HAT TIP\" Hat",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "30.00"
+}
+]
+},
+{
+"title": "\"POLITE\" hat",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "30.00"
+}
+]
+},
+{
+"title": "Next Level Pulsar Brewer",
+"product_type": "",
+"options": [
+{
+"name": "Color",
+"values": [
+"White",
+"Blue",
+"Red",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "White",
+"price": "64.00"
+},
+{
+"title": "Blue",
+"price": "64.00"
+},
+{
+"title": "Red",
+"price": "64.00"
+},
+{
+"title": "Black",
+"price": "64.00"
+}
+]
+},
+{
+"title": "SWEATER WEATHER | SEASONAL BLEND",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"French Press",
+"Chemex",
+"Drip",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "21.00"
+},
+{
+"title": "12oz / French Press",
+"price": "21.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "21.00"
+},
+{
+"title": "12oz / Drip",
+"price": "21.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "21.00"
+}
+]
+},
+{
+"title": "LA BELLA ESTATE | GUATEMALA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2 lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"French Press",
+"Chemex",
+"Drip",
+"v60",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "18.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "18.00"
+},
+{
+"title": "12oz / French Press",
+"price": "18.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "18.00"
+},
+{
+"title": "12oz / Drip",
+"price": "18.00"
+},
+{
+"title": "12oz / v60",
+"price": "18.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "18.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "42.00"
+},
+{
+"title": "2 lb / Cold Brew",
+"price": "42.00"
+},
+{
+"title": "2 lb / French Press",
+"price": "42.00"
+},
+{
+"title": "2 lb / Chemex",
+"price": "42.00"
+},
+{
+"title": "2 lb / Drip",
+"price": "42.00"
+},
+{
+"title": "2 lb / v60",
+"price": "42.00"
+},
+{
+"title": "2 lb / Espresso",
+"price": "42.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "85.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "85.00"
+},
+{
+"title": "5lb / French Press",
+"price": "85.00"
+},
+{
+"title": "5lb / Chemex",
+"price": "85.00"
+},
+{
+"title": "5lb / Drip",
+"price": "85.00"
+},
+{
+"title": "5lb / v60",
+"price": "85.00"
+},
+{
+"title": "5lb / Espresso",
+"price": "85.00"
+}
+]
+},
+{
+"title": "Black \"Polite BCSTX\" Shirt",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"3XL",
+"2XL",
+"XL",
+"L",
+"M",
+"S"
+]
+}
+],
+"variants": [
+{
+"title": "3XL",
+"price": "30.00"
+},
+{
+"title": "2XL",
+"price": "30.00"
+},
+{
+"title": "XL",
+"price": "30.00"
+},
+{
+"title": "L",
+"price": "30.00"
+},
+{
+"title": "M",
+"price": "30.00"
+},
+{
+"title": "S",
+"price": "30.00"
+}
+]
+},
+{
+"title": "Black 5 Panel \"Polite BCSTX\" Hat",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "30.00"
+}
+]
+},
+{
+"title": "Polite Tote Bag",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "16.00"
+}
+]
+},
+{
+"title": "KARAMO | ETHIOPIA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "35.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "35.00"
+},
+{
+"title": "12oz / Drip",
+"price": "35.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "83.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "83.00"
+},
+{
+"title": "2lb / Drip",
+"price": "83.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "162.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "162.00"
+},
+{
+"title": "5lb / Drip",
+"price": "162.00"
+}
+]
+},
+{
+"title": "VILLA LUNA | COLOMBIA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "31.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "31.00"
+},
+{
+"title": "12oz / Drip",
+"price": "31.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "73.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "73.00"
+},
+{
+"title": "2lb / Drip",
+"price": "73.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "143.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "143.00"
+},
+{
+"title": "5lb / Drip",
+"price": "143.00"
+}
+]
+},
+{
+"title": "EL ESPEJO #2 | COLOMBIA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "29.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "29.00"
+},
+{
+"title": "12oz / Drip",
+"price": "29.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "68.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "68.00"
+},
+{
+"title": "2lb / Drip",
+"price": "68.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "135.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "135.00"
+},
+{
+"title": "5lb / Drip",
+"price": "135.00"
+}
+]
+},
+{
+"title": "EL ESPEJO #1 | COLOMBIA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "30.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "30.00"
+},
+{
+"title": "12oz / Drip",
+"price": "30.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "70.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "70.00"
+},
+{
+"title": "2lb / Drip",
+"price": "70.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "140.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "140.00"
+},
+{
+"title": "5lb / Drip",
+"price": "140.00"
+}
+]
+},
+{
+"title": "EL DIAMANTE | COLOMBIA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "29.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "29.00"
+},
+{
+"title": "12oz / Drip",
+"price": "29.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "68.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "68.00"
+},
+{
+"title": "2lb / Drip",
+"price": "68.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "135.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "135.00"
+},
+{
+"title": "5lb / Drip",
+"price": "135.00"
+}
+]
+},
+{
+"title": "OJO DE AGUA | GUATEMALA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "25.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "25.00"
+},
+{
+"title": "12oz / Drip",
+"price": "25.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "59.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "59.00"
+},
+{
+"title": "2lb / Drip",
+"price": "59.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "116.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "116.00"
+},
+{
+"title": "5lb / Drip",
+"price": "116.00"
+}
+]
+},
+{
+"title": "FINCA FATIMA | MEXICO",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "28.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "28.00"
+},
+{
+"title": "12oz / Drip",
+"price": "28.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "66.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "66.00"
+},
+{
+"title": "2lb / Drip",
+"price": "66.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "130.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "130.00"
+},
+{
+"title": "5lb / Drip",
+"price": "130.00"
+}
+]
+},
+{
+"title": "V60 Paper Filter for 02 Size Dripper",
+"product_type": "Coffee Filters",
+"options": [
+{
+"name": "Color",
+"values": [
+"White",
+"Natural Brown"
+]
+},
+{
+"name": "Size",
+"values": [
+"40ct",
+"100ct",
+"100ct (Boxed)"
+]
+},
+{
+"name": "Dripper Size",
+"values": [
+"02"
+]
+}
+],
+"variants": [
+{
+"title": "White / 40ct / 02",
+"price": "6.50"
+},
+{
+"title": "White / 100ct / 02",
+"price": "10.25"
+},
+{
+"title": "White / 100ct (Boxed) / 02",
+"price": "10.75"
+},
+{
+"title": "Natural Brown / 40ct / 02",
+"price": "6.50"
+},
+{
+"title": "Natural Brown / 100ct / 02",
+"price": "10.25"
+},
+{
+"title": "Natural Brown / 100ct (Boxed) / 02",
+"price": "10.75"
+}
+]
+},
+{
+"title": "V60 Ceramic Coffee Dripper 02 - Classic Colors",
+"product_type": "Dripper",
+"options": [
+{
+"name": "Color",
+"values": [
+"White",
+"Red"
+]
+},
+{
+"name": "Size",
+"values": [
+"02"
+]
+}
+],
+"variants": [
+{
+"title": "White / 02",
+"price": "30.50"
+},
+{
+"title": "Red / 02",
+"price": "32.50"
+}
+]
+},
+{
+"title": "V60 Drip Scale Black",
+"product_type": "Scale",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "60.00"
+}
+]
+},
+{
+"title": "V60 Drip Scale White",
+"product_type": "Scale",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "60.00"
+}
+]
+},
+{
+"title": "V60 Ceramic Coffee Dripper 02 - New Colors",
+"product_type": "Dripper",
+"options": [
+{
+"name": "Color",
+"values": [
+"Turquoise",
+"Matte Black",
+"Matte Pink",
+"Purple Heather",
+"Oil Green",
+"Navy",
+"Canyon",
+"Dune",
+"Juniper",
+"Saddle",
+"Grey"
+]
+},
+{
+"name": "Size",
+"values": [
+"02"
+]
+}
+],
+"variants": [
+{
+"title": "Turquoise / 02",
+"price": "35.00"
+},
+{
+"title": "Matte Black / 02",
+"price": "35.00"
+},
+{
+"title": "Matte Pink / 02",
+"price": "35.00"
+},
+{
+"title": "Purple Heather / 02",
+"price": "35.00"
+},
+{
+"title": "Oil Green / 02",
+"price": "35.00"
+},
+{
+"title": "Navy / 02",
+"price": "35.00"
+},
+{
+"title": "Canyon / 02",
+"price": "35.00"
+},
+{
+"title": "Dune / 02",
+"price": "35.00"
+},
+{
+"title": "Juniper / 02",
+"price": "35.00"
+},
+{
+"title": "Saddle / 02",
+"price": "35.00"
+},
+{
+"title": "Grey / 02",
+"price": "35.00"
+}
+]
+},
+{
+"title": "Hario V60 \"Simply\" Glass Pour Over Kit",
+"product_type": "Brew Set",
+"options": [
+{
+"name": "Size",
+"values": [
+"02"
+]
+}
+],
+"variants": [
+{
+"title": "02",
+"price": "42.50"
+}
+]
+},
+{
+"title": "V60 \"Buono\" Drip Kettle 1.2L Matte Black",
+"product_type": "Kettle",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "80.00"
+}
+]
+},
+{
+"title": "V60 \"Buono\" Electric Drip Kettle",
+"product_type": "Kettle",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "95.00"
+}
+]
+},
+{
+"title": "V60 SWITCH Glass Dripper",
+"product_type": "Switch",
+"options": [
+{
+"name": "Size",
+"values": [
+"02",
+"03"
+]
+}
+],
+"variants": [
+{
+"title": "02",
+"price": "45.00"
+},
+{
+"title": "03",
+"price": "50.00"
+}
+]
+},
+{
+"title": "Pinkies Up T-Shirt",
+"product_type": "Merch",
+"options": [
+{
+"name": "Size",
+"values": [
+"S",
+"M",
+"L",
+"XL",
+"2XL"
+]
+}
+],
+"variants": [
+{
+"title": "S",
+"price": "30.00"
+},
+{
+"title": "M",
+"price": "30.00"
+},
+{
+"title": "L",
+"price": "30.00"
+},
+{
+"title": "XL",
+"price": "30.00"
+},
+{
+"title": "2XL",
+"price": "30.00"
+}
+]
+},
+{
+"title": "REALTREE EDGE X Created Co Cold Cup | 16oz",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "35.00"
+}
+]
+},
+{
+"title": "REALTREE EDGE X Created Co Nomad Tumbler | 16oz",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "35.00"
+}
+]
+},
+{
+"title": "EL JARDIN GESHA | HONDURAS",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"8oz",
+"12oz",
+"2lb",
+"5lb"
+]
+}
+],
+"variants": [
+{
+"title": "8oz",
+"price": "19.00"
+},
+{
+"title": "12oz",
+"price": "27.00"
+},
+{
+"title": "2lb",
+"price": "67.00"
+},
+{
+"title": "5lb",
+"price": "132.00"
+}
+]
+},
+{
+"title": "DON'T BE A PRICK MUG | notNeutral 12oz",
+"product_type": "Gear",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "25.00"
+}
+]
+},
+{
+"title": "RIDE WILD MUG | notNeutral 12oz Ceramic",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "25.00"
+}
+]
+},
+{
+"title": "Limited Run K Cups - Friends and Family",
+"product_type": "",
+"options": [
+{
+"name": "COUNT",
+"values": [
+"12 count Friends and Family Single Serve Pod",
+"100 count Friends and Family Single Serve Pod"
+]
+}
+],
+"variants": [
+{
+"title": "12 count Friends and Family Single Serve Pod",
+"price": "10.20"
+},
+{
+"title": "100 count Friends and Family Single Serve Pod",
+"price": "70.00"
+}
+]
+},
+{
+"title": "BOMBE ABORE | ETHIOPIA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lbs",
+"5lbs"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"French Press",
+"Chemex",
+"Drip",
+"v60",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "24.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "24.00"
+},
+{
+"title": "12oz / French Press",
+"price": "24.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "24.00"
+},
+{
+"title": "12oz / Drip",
+"price": "24.00"
+},
+{
+"title": "12oz / v60",
+"price": "24.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "24.00"
+},
+{
+"title": "2lbs / Whole Bean",
+"price": "56.00"
+},
+{
+"title": "2lbs / Cold Brew",
+"price": "56.00"
+},
+{
+"title": "2lbs / French Press",
+"price": "56.00"
+},
+{
+"title": "2lbs / Chemex",
+"price": "56.00"
+},
+{
+"title": "2lbs / Drip",
+"price": "56.00"
+},
+{
+"title": "2lbs / v60",
+"price": "56.00"
+},
+{
+"title": "2lbs / Espresso",
+"price": "56.00"
+},
+{
+"title": "5lbs / Whole Bean",
+"price": "112.00"
+},
+{
+"title": "5lbs / Cold Brew",
+"price": "112.00"
+},
+{
+"title": "5lbs / French Press",
+"price": "112.00"
+},
+{
+"title": "5lbs / Chemex",
+"price": "112.00"
+},
+{
+"title": "5lbs / Drip",
+"price": "112.00"
+},
+{
+"title": "5lbs / v60",
+"price": "112.00"
+},
+{
+"title": "5lbs / Espresso",
+"price": "112.00"
+}
+]
+},
+{
+"title": "HUEHUETENANGO | GUATEMALA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2 lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"French Press",
+"Chemex",
+"Drip",
+"v60",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "20.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "20.00"
+},
+{
+"title": "12oz / French Press",
+"price": "20.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "20.00"
+},
+{
+"title": "12oz / Drip",
+"price": "20.00"
+},
+{
+"title": "12oz / v60",
+"price": "20.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "20.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "48.00"
+},
+{
+"title": "2 lb / Cold Brew",
+"price": "48.00"
+},
+{
+"title": "2 lb / French Press",
+"price": "48.00"
+},
+{
+"title": "2 lb / Chemex",
+"price": "48.00"
+},
+{
+"title": "2 lb / Drip",
+"price": "48.00"
+},
+{
+"title": "2 lb / v60",
+"price": "48.00"
+},
+{
+"title": "2 lb / Espresso",
+"price": "48.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "94.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "94.00"
+},
+{
+"title": "5lb / French Press",
+"price": "94.00"
+},
+{
+"title": "5lb / Chemex",
+"price": "94.00"
+},
+{
+"title": "5lb / Drip",
+"price": "94.00"
+},
+{
+"title": "5lb / v60",
+"price": "94.00"
+},
+{
+"title": "5lb / Espresso",
+"price": "94.00"
+}
+]
+},
+{
+"title": "AGA GORO | ETHIOPIA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "28.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "28.00"
+},
+{
+"title": "12oz / Drip",
+"price": "28.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "65.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "65.00"
+},
+{
+"title": "2lb / Drip",
+"price": "65.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "130.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "130.00"
+},
+{
+"title": "5lb / Drip",
+"price": "130.00"
+}
+]
+},
+{
+"title": "Polite Blend Bundle",
+"product_type": "",
+"options": [
+{
+"name": "FRIENDS & FAMILY BLEND (Grind)",
+"values": [
+"Whole Bean",
+"Drip"
+]
+},
+{
+"name": "CORNER BOOTH BLEND (Grind)",
+"values": [
+"Whole Bean",
+"Drip"
+]
+},
+{
+"name": "BROWNIE POINTS BLEND (Grind)",
+"values": [
+"Whole Bean",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "Whole Bean / Whole Bean / Whole Bean",
+"price": "40.00"
+},
+{
+"title": "Whole Bean / Whole Bean / Drip",
+"price": "40.00"
+},
+{
+"title": "Whole Bean / Drip / Whole Bean",
+"price": "40.00"
+},
+{
+"title": "Whole Bean / Drip / Drip",
+"price": "40.00"
+},
+{
+"title": "Drip / Whole Bean / Whole Bean",
+"price": "40.00"
+},
+{
+"title": "Drip / Whole Bean / Drip",
+"price": "40.00"
+},
+{
+"title": "Drip / Drip / Whole Bean",
+"price": "40.00"
+},
+{
+"title": "Drip / Drip / Drip",
+"price": "40.00"
+}
+]
+},
+{
+"title": "OXO Barista Brain 9-Cup Coffee Maker - Black/Silver",
+"product_type": "WARES",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "249.99"
+}
+]
+},
+{
+"title": "V60 Plastic Coffee Dripper 02 - Clear",
+"product_type": "WARES",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "13.30"
+}
+]
+},
+{
+"title": "ORIGAMI Barrel Flavor Cup - 7oz",
+"product_type": "Cups",
+"options": [
+{
+"name": "Color",
+"values": [
+"Gloss/ Alpine White",
+"Natural / Stoneware Grey"
+]
+}
+],
+"variants": [
+{
+"title": "Gloss/ Alpine White",
+"price": "17.50"
+},
+{
+"title": "Natural / Stoneware Grey",
+"price": "17.50"
+}
+]
+},
+{
+"title": "Timemore 360/ 600cc Carafes in two colors",
+"product_type": "Coffee Decanters",
+"options": [
+{
+"name": "Color",
+"values": [
+"Smoke",
+"Clear"
+]
+},
+{
+"name": "Volume",
+"values": [
+"360cc",
+"600cc"
+]
+}
+],
+"variants": [
+{
+"title": "Smoke / 360cc",
+"price": "20.00"
+},
+{
+"title": "Smoke / 600cc",
+"price": "22.00"
+},
+{
+"title": "Clear / 360cc",
+"price": "20.00"
+},
+{
+"title": "Clear / 600cc",
+"price": "22.00"
+}
+]
+},
+{
+"title": "[Newest Version] Timemore Black Mirror Basic 2 Weighing Panel with Flow Rate Display",
+"product_type": "Digital Scale",
+"options": [
+{
+"name": "Color",
+"values": [
+"BLACK",
+"WHITE"
+]
+}
+],
+"variants": [
+{
+"title": "BLACK",
+"price": "59.00"
+},
+{
+"title": "WHITE",
+"price": "64.00"
+}
+]
+},
+{
+"title": "APAX LAB Water Minerals for Coffee - TONIK [1]",
+"product_type": "Water Minerals",
+"options": [
+{
+"name": "Size",
+"values": [
+"100ml",
+"20ml"
+]
+}
+],
+"variants": [
+{
+"title": "100ml",
+"price": "39.00"
+},
+{
+"title": "20ml",
+"price": "23.00"
+}
+]
+},
+{
+"title": "APAX LAB Water Minerals for Coffee - JAMM [2]",
+"product_type": "Water Minerals",
+"options": [
+{
+"name": "Size",
+"values": [
+"100ml",
+"20ml"
+]
+}
+],
+"variants": [
+{
+"title": "100ml",
+"price": "39.00"
+},
+{
+"title": "20ml",
+"price": "23.00"
+}
+]
+},
+{
+"title": "APAX LAB Water Minerals for Coffee - LYLAC [3]",
+"product_type": "Water Minerals",
+"options": [
+{
+"name": "Size",
+"values": [
+"100ml",
+"20ml"
+]
+}
+],
+"variants": [
+{
+"title": "100ml",
+"price": "39.00"
+},
+{
+"title": "20ml",
+"price": "23.00"
+}
+]
+},
+{
+"title": "APAX LAB  Water Minerals Concentrate box set of 3 - 100ml",
+"product_type": "Water Minerals",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "115.00"
+}
+]
+},
+{
+"title": "GIFT SUBSCRIPTION",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "20.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "20.00"
+},
+{
+"title": "12oz / Drip",
+"price": "20.00"
+}
+]
+},
+{
+"title": "WUSH WUSH | ETHIOPIA",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"Drip"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "26.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "26.00"
+},
+{
+"title": "12oz / Drip",
+"price": "26.00"
+},
+{
+"title": "2lb / Whole Bean",
+"price": "62.00"
+},
+{
+"title": "2lb / Cold Brew",
+"price": "62.00"
+},
+{
+"title": "2lb / Drip",
+"price": "62.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "121.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "121.00"
+},
+{
+"title": "5lb / Drip",
+"price": "121.00"
+}
+]
+},
+{
+"title": "Stained Glass T-Shirt",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"White",
+"Gray"
+]
+},
+{
+"name": "Size",
+"values": [
+"S",
+"M",
+"L",
+"XL",
+"2XL",
+"3XL"
+]
+}
+],
+"variants": [
+{
+"title": "White / S",
+"price": "30.00"
+},
+{
+"title": "White / M",
+"price": "30.00"
+},
+{
+"title": "White / L",
+"price": "30.00"
+},
+{
+"title": "White / XL",
+"price": "30.00"
+},
+{
+"title": "White / 2XL",
+"price": "30.00"
+},
+{
+"title": "White / 3XL",
+"price": "30.00"
+},
+{
+"title": "Gray / S",
+"price": "30.00"
+},
+{
+"title": "Gray / M",
+"price": "30.00"
+},
+{
+"title": "Gray / L",
+"price": "30.00"
+},
+{
+"title": "Gray / XL",
+"price": "30.00"
+},
+{
+"title": "Gray / 2XL",
+"price": "30.00"
+},
+{
+"title": "Gray / 3XL",
+"price": "30.00"
+}
+]
+},
+{
+"title": "ATUNKA DECAF | COLOMBIA",
+"product_type": "",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2 lb",
+"5 lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"French Press",
+"Chemex",
+"Drip",
+"v60",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "21.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "21.00"
+},
+{
+"title": "12oz / French Press",
+"price": "21.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "21.00"
+},
+{
+"title": "12oz / Drip",
+"price": "21.00"
+},
+{
+"title": "12oz / v60",
+"price": "21.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "21.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "50.00"
+},
+{
+"title": "2 lb / Cold Brew",
+"price": "50.00"
+},
+{
+"title": "2 lb / French Press",
+"price": "50.00"
+},
+{
+"title": "2 lb / Chemex",
+"price": "50.00"
+},
+{
+"title": "2 lb / Drip",
+"price": "50.00"
+},
+{
+"title": "2 lb / v60",
+"price": "50.00"
+},
+{
+"title": "2 lb / Espresso",
+"price": "50.00"
+},
+{
+"title": "5 lb / Whole Bean",
+"price": "97.00"
+},
+{
+"title": "5 lb / Cold Brew",
+"price": "97.00"
+},
+{
+"title": "5 lb / French Press",
+"price": "97.00"
+},
+{
+"title": "5 lb / Chemex",
+"price": "97.00"
+},
+{
+"title": "5 lb / Drip",
+"price": "97.00"
+},
+{
+"title": "5 lb / v60",
+"price": "97.00"
+},
+{
+"title": "5 lb / Espresso",
+"price": "97.00"
+}
+]
+},
+{
+"title": "INSTANT COFFEE - BROWNIE POINTS",
+"product_type": "Beans",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "17.00"
+}
+]
+},
+{
+"title": "ORIGAMI Dripper - Small",
+"product_type": "Coffee Dripper",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Blue",
+"Matte Green",
+"Matte Pink",
+"Matte Beige",
+"Matte Grey",
+"White",
+"Sakura Pink",
+"Scarlet",
+"Monarch",
+"Lime Green",
+"Lemon Curd",
+"Teal",
+"Ube",
+"Matte Navy",
+"Matte Black"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Blue",
+"price": "39.00"
+},
+{
+"title": "Matte Green",
+"price": "39.00"
+},
+{
+"title": "Matte Pink",
+"price": "39.00"
+},
+{
+"title": "Matte Beige",
+"price": "39.00"
+},
+{
+"title": "Matte Grey",
+"price": "39.00"
+},
+{
+"title": "White",
+"price": "39.00"
+},
+{
+"title": "Sakura Pink",
+"price": "35.00"
+},
+{
+"title": "Scarlet",
+"price": "39.00"
+},
+{
+"title": "Monarch",
+"price": "39.00"
+},
+{
+"title": "Lime Green",
+"price": "35.00"
+},
+{
+"title": "Lemon Curd",
+"price": "39.00"
+},
+{
+"title": "Teal",
+"price": "39.00"
+},
+{
+"title": "Ube",
+"price": "39.00"
+},
+{
+"title": "Matte Navy",
+"price": "39.00"
+},
+{
+"title": "Matte Black",
+"price": "39.00"
+}
+]
+},
+{
+"title": "ORIGAMI Air M Dripper",
+"product_type": "Coffee Dripper",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Pink",
+"Peach",
+"Clear",
+"Matte Green",
+"Matte Grey",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Pink",
+"price": "24.75"
+},
+{
+"title": "Peach",
+"price": "24.75"
+},
+{
+"title": "Clear",
+"price": "24.75"
+},
+{
+"title": "Matte Green",
+"price": "24.75"
+},
+{
+"title": "Matte Grey",
+"price": "24.75"
+},
+{
+"title": "Black",
+"price": "24.75"
+}
+]
+},
+{
+"title": "ORIGAMI Dripper - Medium",
+"product_type": "Coffee Dripper",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Pink",
+"Matte Green",
+"Matte Blue",
+"Matte Beige",
+"Matte Grey",
+"Pure White",
+"Scarlet",
+"Monarch",
+"Lemon Curd",
+"Teal",
+"Matte Navy",
+"Matte Black"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Pink",
+"price": "40.75"
+},
+{
+"title": "Matte Green",
+"price": "40.75"
+},
+{
+"title": "Matte Blue",
+"price": "40.75"
+},
+{
+"title": "Matte Beige",
+"price": "40.75"
+},
+{
+"title": "Matte Grey",
+"price": "40.75"
+},
+{
+"title": "Pure White",
+"price": "40.75"
+},
+{
+"title": "Scarlet",
+"price": "40.75"
+},
+{
+"title": "Monarch",
+"price": "40.75"
+},
+{
+"title": "Lemon Curd",
+"price": "40.75"
+},
+{
+"title": "Teal",
+"price": "40.75"
+},
+{
+"title": "Matte Navy",
+"price": "40.75"
+},
+{
+"title": "Matte Black",
+"price": "40.75"
+}
+]
+},
+{
+"title": "ORIGAMI Air S Dripper",
+"product_type": "Coffee Dripper",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Pink",
+"Peach",
+"Clear",
+"Matte Green",
+"Matte Grey",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Pink",
+"price": "22.25"
+},
+{
+"title": "Peach",
+"price": "22.25"
+},
+{
+"title": "Clear",
+"price": "22.25"
+},
+{
+"title": "Matte Green",
+"price": "22.25"
+},
+{
+"title": "Matte Grey",
+"price": "22.25"
+},
+{
+"title": "Black",
+"price": "22.25"
+}
+]
+},
+{
+"title": "ORIGAMI Resin Dripper Holder",
+"product_type": "Coffee Dripper accessories",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "14.50"
+}
+]
+},
+{
+"title": "Classic Light Roast Profile",
+"product_type": "Gear",
+"options": [
+{
+"name": "Container Size",
+"values": [
+"1 Gallon (12ct)",
+"5 Gallon (12ct)",
+"2 Liter (20ct)"
+]
+}
+],
+"variants": [
+{
+"title": "1 Gallon (12ct)",
+"price": "18.00"
+},
+{
+"title": "5 Gallon (12ct)",
+"price": "29.00"
+},
+{
+"title": "2 Liter (20ct)",
+"price": "21.00"
+}
+]
+},
+{
+"title": "*USED* Jute Coffee Bags | PICKUP ONLY",
+"product_type": "Beans",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "5.00"
+}
+]
+},
+{
+"title": "FRIENDS & FAMILY BLEND",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lbs",
+"5lbs"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"French Press",
+"Chemex",
+"Drip",
+"v60",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "18.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "18.00"
+},
+{
+"title": "12oz / French Press",
+"price": "18.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "18.00"
+},
+{
+"title": "12oz / Drip",
+"price": "18.00"
+},
+{
+"title": "12oz / v60",
+"price": "18.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "18.00"
+},
+{
+"title": "2lbs / Whole Bean",
+"price": "44.00"
+},
+{
+"title": "2lbs / Cold Brew",
+"price": "44.00"
+},
+{
+"title": "2lbs / French Press",
+"price": "44.00"
+},
+{
+"title": "2lbs / Chemex",
+"price": "44.00"
+},
+{
+"title": "2lbs / Drip",
+"price": "44.00"
+},
+{
+"title": "2lbs / v60",
+"price": "44.00"
+},
+{
+"title": "2lbs / Espresso",
+"price": "44.00"
+},
+{
+"title": "5lbs / Whole Bean",
+"price": "84.00"
+},
+{
+"title": "5lbs / Cold Brew",
+"price": "84.00"
+},
+{
+"title": "5lbs / French Press",
+"price": "84.00"
+},
+{
+"title": "5lbs / Chemex",
+"price": "84.00"
+},
+{
+"title": "5lbs / Drip",
+"price": "84.00"
+},
+{
+"title": "5lbs / v60",
+"price": "84.00"
+},
+{
+"title": "5lbs / Espresso",
+"price": "84.00"
+}
+]
+},
+{
+"title": "We Ride At Dawn T-Shirt",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"Tan",
+"Rose"
+]
+},
+{
+"name": "Size",
+"values": [
+"S",
+"M",
+"L",
+"XL",
+"2XL"
+]
+}
+],
+"variants": [
+{
+"title": "Tan / S",
+"price": "22.00"
+},
+{
+"title": "Tan / M",
+"price": "22.00"
+},
+{
+"title": "Tan / L",
+"price": "22.00"
+},
+{
+"title": "Tan / XL",
+"price": "22.00"
+},
+{
+"title": "Tan / 2XL",
+"price": "22.00"
+},
+{
+"title": "Rose / S",
+"price": "22.00"
+},
+{
+"title": "Rose / M",
+"price": "22.00"
+},
+{
+"title": "Rose / L",
+"price": "22.00"
+},
+{
+"title": "Rose / XL",
+"price": "22.00"
+},
+{
+"title": "Rose / 2XL",
+"price": "22.00"
+}
+]
+},
+{
+"title": "Cowboy Coffee T-Shirt",
+"product_type": "Merch",
+"options": [
+{
+"name": "Size",
+"values": [
+"Small",
+"Medium",
+"Large",
+"X-Large"
+]
+}
+],
+"variants": [
+{
+"title": "Small",
+"price": "22.00"
+},
+{
+"title": "Medium",
+"price": "22.00"
+},
+{
+"title": "Large",
+"price": "22.00"
+},
+{
+"title": "X-Large",
+"price": "22.00"
+}
+]
+},
+{
+"title": "Polite Beanies",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black",
+"Gold"
+]
+}
+],
+"variants": [
+{
+"title": "Black",
+"price": "26.00"
+},
+{
+"title": "Gold",
+"price": "26.00"
+}
+]
+},
+{
+"title": "Dark Night Brew",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"5lbs",
+"2lbs"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole bean",
+"French press",
+"Chemex",
+"Drip",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole bean",
+"price": "15.00"
+},
+{
+"title": "12oz / French press",
+"price": "15.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "15.00"
+},
+{
+"title": "12oz / Drip",
+"price": "15.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "15.00"
+},
+{
+"title": "5lbs / Whole bean",
+"price": "75.00"
+},
+{
+"title": "5lbs / French press",
+"price": "75.00"
+},
+{
+"title": "5lbs / Chemex",
+"price": "75.00"
+},
+{
+"title": "5lbs / Drip",
+"price": "75.00"
+},
+{
+"title": "5lbs / Espresso",
+"price": "75.00"
+},
+{
+"title": "2lbs / Whole bean",
+"price": "32.00"
+},
+{
+"title": "2lbs / French press",
+"price": "32.00"
+},
+{
+"title": "2lbs / Chemex",
+"price": "32.00"
+},
+{
+"title": "2lbs / Drip",
+"price": "32.00"
+},
+{
+"title": "2lbs / Espresso",
+"price": "32.00"
+}
+]
+},
+{
+"title": "BROWNIE POINTS BLEND",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2 lb",
+"5lb"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"French Press",
+"Chemex",
+"Drip",
+"v60",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "17.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "17.00"
+},
+{
+"title": "12oz / French Press",
+"price": "17.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "17.00"
+},
+{
+"title": "12oz / Drip",
+"price": "17.00"
+},
+{
+"title": "12oz / v60",
+"price": "17.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "17.00"
+},
+{
+"title": "2 lb / Whole Bean",
+"price": "40.00"
+},
+{
+"title": "2 lb / Cold Brew",
+"price": "40.00"
+},
+{
+"title": "2 lb / French Press",
+"price": "40.00"
+},
+{
+"title": "2 lb / Chemex",
+"price": "40.00"
+},
+{
+"title": "2 lb / Drip",
+"price": "40.00"
+},
+{
+"title": "2 lb / v60",
+"price": "40.00"
+},
+{
+"title": "2 lb / Espresso",
+"price": "40.00"
+},
+{
+"title": "5lb / Whole Bean",
+"price": "79.00"
+},
+{
+"title": "5lb / Cold Brew",
+"price": "79.00"
+},
+{
+"title": "5lb / French Press",
+"price": "79.00"
+},
+{
+"title": "5lb / Chemex",
+"price": "79.00"
+},
+{
+"title": "5lb / Drip",
+"price": "79.00"
+},
+{
+"title": "5lb / v60",
+"price": "79.00"
+},
+{
+"title": "5lb / Espresso",
+"price": "79.00"
+}
+]
+},
+{
+"title": "Single Origin Subscription",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lbs",
+"5lbs"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"French Press",
+"Chemex",
+"Drip",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "19.00"
+},
+{
+"title": "12oz / French Press",
+"price": "19.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "19.00"
+},
+{
+"title": "12oz / Drip",
+"price": "19.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "19.00"
+},
+{
+"title": "2lbs / Whole Bean",
+"price": "38.00"
+},
+{
+"title": "2lbs / French Press",
+"price": "38.00"
+},
+{
+"title": "2lbs / Chemex",
+"price": "38.00"
+},
+{
+"title": "2lbs / Drip",
+"price": "38.00"
+},
+{
+"title": "2lbs / Espresso",
+"price": "38.00"
+},
+{
+"title": "5lbs / Whole Bean",
+"price": "95.00"
+},
+{
+"title": "5lbs / French Press",
+"price": "95.00"
+},
+{
+"title": "5lbs / Chemex",
+"price": "95.00"
+},
+{
+"title": "5lbs / Drip",
+"price": "95.00"
+},
+{
+"title": "5lbs / Espresso",
+"price": "95.00"
+}
+]
+},
+{
+"title": "Roaster's Choice",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lbs",
+"5lbs"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"French Press",
+"Chemex",
+"Drip",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "16.00"
+},
+{
+"title": "12oz / French Press",
+"price": "16.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "16.00"
+},
+{
+"title": "12oz / Drip",
+"price": "16.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "16.00"
+},
+{
+"title": "2lbs / Whole Bean",
+"price": "32.00"
+},
+{
+"title": "2lbs / French Press",
+"price": "32.00"
+},
+{
+"title": "2lbs / Chemex",
+"price": "32.00"
+},
+{
+"title": "2lbs / Drip",
+"price": "32.00"
+},
+{
+"title": "2lbs / Espresso",
+"price": "32.00"
+},
+{
+"title": "5lbs / Whole Bean",
+"price": "80.00"
+},
+{
+"title": "5lbs / French Press",
+"price": "80.00"
+},
+{
+"title": "5lbs / Chemex",
+"price": "80.00"
+},
+{
+"title": "5lbs / Drip",
+"price": "80.00"
+},
+{
+"title": "5lbs / Espresso",
+"price": "80.00"
+}
+]
+},
+{
+"title": "Polite Coffee gift card - ONLINE PURCHASES ONLY",
+"product_type": "Gift Card",
+"options": [
+{
+"name": "Denominations",
+"values": [
+"$10.00",
+"$25.00",
+"$50.00",
+"$100.00"
+]
+}
+],
+"variants": [
+{
+"title": "$10.00",
+"price": "10.00"
+},
+{
+"title": "$25.00",
+"price": "25.00"
+},
+{
+"title": "$50.00",
+"price": "50.00"
+},
+{
+"title": "$100.00",
+"price": "100.00"
+}
+]
+},
+{
+"title": "CORNER BOOTH BLEND",
+"product_type": "Beans",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"2lbs",
+"5lbs"
+]
+},
+{
+"name": "Grind",
+"values": [
+"Whole Bean",
+"Cold Brew",
+"French Press",
+"Chemex",
+"Drip",
+"v60",
+"Espresso"
+]
+}
+],
+"variants": [
+{
+"title": "12oz / Whole Bean",
+"price": "16.00"
+},
+{
+"title": "12oz / Cold Brew",
+"price": "16.00"
+},
+{
+"title": "12oz / French Press",
+"price": "16.00"
+},
+{
+"title": "12oz / Chemex",
+"price": "16.00"
+},
+{
+"title": "12oz / Drip",
+"price": "16.00"
+},
+{
+"title": "12oz / v60",
+"price": "16.00"
+},
+{
+"title": "12oz / Espresso",
+"price": "16.00"
+},
+{
+"title": "2lbs / Whole Bean",
+"price": "38.00"
+},
+{
+"title": "2lbs / Cold Brew",
+"price": "38.00"
+},
+{
+"title": "2lbs / French Press",
+"price": "38.00"
+},
+{
+"title": "2lbs / Chemex",
+"price": "38.00"
+},
+{
+"title": "2lbs / Drip",
+"price": "38.00"
+},
+{
+"title": "2lbs / v60",
+"price": "38.00"
+},
+{
+"title": "2lbs / Espresso",
+"price": "38.00"
+},
+{
+"title": "5lbs / Whole Bean",
+"price": "75.00"
+},
+{
+"title": "5lbs / Cold Brew",
+"price": "75.00"
+},
+{
+"title": "5lbs / French Press",
+"price": "75.00"
+},
+{
+"title": "5lbs / Chemex",
+"price": "75.00"
+},
+{
+"title": "5lbs / Drip",
+"price": "75.00"
+},
+{
+"title": "5lbs / v60",
+"price": "75.00"
+},
+{
+"title": "5lbs / Espresso",
+"price": "75.00"
+}
+]
+},
+{
+"title": "Melitta Coffee Filters #4",
+"product_type": "Gear",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "5.00"
+}
+]
+}
+],
+"palace": [
+{
+"title": "PALACE HOLIDAY MUG",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"Red",
+"Blue"
+]
+}
+],
+"variants": [
+{
+"title": "Red",
+"price": "16.00"
+},
+{
+"title": "Blue",
+"price": "16.00"
+}
+]
+},
+{
+"title": "Holiday Blend",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "25.00"
+}
+]
+},
+{
+"title": "Let Palace Pick Sample Box",
+"product_type": "Sample Box",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "40.50"
+}
+]
+},
+{
+"title": "Build Your Own Sample Box",
+"product_type": "Sample Box",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "40.50"
+}
+]
+},
+{
+"title": "HIGHWAYMAN",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz",
+"5 lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "20.00"
+},
+{
+"title": "5 lb",
+"price": "125.00"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "50.00"
+}
+]
+},
+{
+"title": "PALACE \"FORTUNE FAVORS THE KIND\" MILK GLASS",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "25.00"
+}
+]
+},
+{
+"title": "PALACE \"Howdy, Pal\" 12oz Crescent Mug",
+"product_type": "Merch",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "20.00"
+}
+]
+},
+{
+"title": "HOWDY PAL TRUCKER HAT",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black & Gold",
+"Blue & White"
+]
+}
+],
+"variants": [
+{
+"title": "Black & Gold",
+"price": "25.00"
+},
+{
+"title": "Blue & White",
+"price": "25.00"
+}
+]
+},
+{
+"title": "Palace Online Gift Card",
+"product_type": "Gift Card",
+"options": [
+{
+"name": "Denominations",
+"values": [
+"$10.00",
+"$25.00",
+"$50.00",
+"$100.00"
+]
+}
+],
+"variants": [
+{
+"title": "$10.00",
+"price": "10.00"
+},
+{
+"title": "$25.00",
+"price": "25.00"
+},
+{
+"title": "$50.00",
+"price": "50.00"
+},
+{
+"title": "$100.00",
+"price": "100.00"
+}
+]
+},
+{
+"title": "The Charmer Blend | The Toadies x Palace Coffee",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "22.00"
+}
+]
+},
+{
+"title": "LALA",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz",
+"5 lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "21.00"
+},
+{
+"title": "5 lb",
+"price": "129.00"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "53.00"
+}
+]
+},
+{
+"title": "Stagg EKG Pro Electric Kettle | Studio Edition",
+"product_type": "Kettles",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Black + Walnut",
+"Matte Black"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Black + Walnut",
+"price": "229.95"
+},
+{
+"title": "Matte Black",
+"price": "199.95"
+}
+]
+},
+{
+"title": "Stagg EKG Pro Electric Kettle",
+"product_type": "Kettles",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Black",
+"Matte Black + Walnut",
+"Matte White",
+"Smoke Green + Maple",
+"Stone Blue + Walnut",
+"Matte White + Maple",
+"Desert Rose + Maple",
+"Hazy Blue + Maple",
+"Malted Chocolate + Maple"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Black",
+"price": "179.95"
+},
+{
+"title": "Matte Black + Walnut",
+"price": "199.95"
+},
+{
+"title": "Matte White",
+"price": "179.95"
+},
+{
+"title": "Smoke Green + Maple",
+"price": "199.95"
+},
+{
+"title": "Stone Blue + Walnut",
+"price": "199.95"
+},
+{
+"title": "Matte White + Maple",
+"price": "199.95"
+},
+{
+"title": "Desert Rose + Maple",
+"price": "199.95"
+},
+{
+"title": "Hazy Blue + Maple",
+"price": "199.95"
+},
+{
+"title": "Malted Chocolate + Maple",
+"price": "199.95"
+}
+]
+},
+{
+"title": "Electric Atmos Vacuum Canister",
+"product_type": "Storage",
+"options": [
+{
+"name": "Size",
+"values": [
+".7L",
+"1.2L"
+]
+},
+{
+"name": "Color",
+"values": [
+"Clear Glass",
+"Matte Black",
+"Matte White"
+]
+}
+],
+"variants": [
+{
+"title": ".7L / Clear Glass",
+"price": "69.95"
+},
+{
+"title": ".7L / Matte Black",
+"price": "69.95"
+},
+{
+"title": ".7L / Matte White",
+"price": "69.95"
+},
+{
+"title": "1.2L / Clear Glass",
+"price": "79.95"
+},
+{
+"title": "1.2L / Matte Black",
+"price": "79.95"
+},
+{
+"title": "1.2L / Matte White",
+"price": "79.95"
+}
+]
+},
+{
+"title": "Ode Brew Grinder Gen 2",
+"product_type": "Grinders",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Black",
+"Matte White"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Black",
+"price": "399.95"
+},
+{
+"title": "Matte White",
+"price": "399.95"
+}
+]
+},
+{
+"title": "Corvo EKG Pro Electric Kettle",
+"product_type": "Kettles",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Black",
+"Stone Blue + Walnut",
+"Matte White + Maple",
+"Matte Black + Walnut",
+"Hazy Blue + Maple",
+"Woodland + Walnut"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Black",
+"price": "179.95"
+},
+{
+"title": "Stone Blue + Walnut",
+"price": "199.95"
+},
+{
+"title": "Matte White + Maple",
+"price": "199.95"
+},
+{
+"title": "Matte Black + Walnut",
+"price": "199.95"
+},
+{
+"title": "Hazy Blue + Maple",
+"price": "199.95"
+},
+{
+"title": "Woodland + Walnut",
+"price": "199.95"
+}
+]
+},
+{
+"title": "Tally Pro Precision Scale | Studio Edition",
+"product_type": "Scales",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "Black",
+"price": "199.95"
+}
+]
+},
+{
+"title": "Aiden Precision Coffee Maker",
+"product_type": "Brewers",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Black",
+"Matte White",
+"Malted Chocolate",
+"Storm Blue"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Black",
+"price": "399.95"
+},
+{
+"title": "Matte White",
+"price": "399.95"
+},
+{
+"title": "Malted Chocolate",
+"price": "399.95"
+},
+{
+"title": "Storm Blue",
+"price": "399.95"
+}
+]
+},
+{
+"title": "Clyde Electric Kettle",
+"product_type": "Kettles",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Black",
+"Smoke Green",
+"Storm Blue",
+"Malted Chocolate"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Black",
+"price": "99.95"
+},
+{
+"title": "Smoke Green",
+"price": "99.95"
+},
+{
+"title": "Storm Blue",
+"price": "99.95"
+},
+{
+"title": "Malted Chocolate",
+"price": "99.95"
+}
+]
+},
+{
+"title": "Espresso Series 1",
+"product_type": "Espresso Machines",
+"options": [
+{
+"name": "Color",
+"values": [
+"Black",
+"Malted Chocolate + Maple",
+"Cherry Red + Walnut"
+]
+}
+],
+"variants": [
+{
+"title": "Black",
+"price": "1499.95"
+},
+{
+"title": "Malted Chocolate + Maple",
+"price": "1599.95"
+},
+{
+"title": "Cherry Red + Walnut",
+"price": "1599.95"
+}
+]
+},
+{
+"title": "Corvo EKG Pro Electric Kettle | Studio Edition",
+"product_type": "Kettles",
+"options": [
+{
+"name": "Color",
+"values": [
+"Matte Black + Walnut"
+]
+}
+],
+"variants": [
+{
+"title": "Matte Black + Walnut",
+"price": "229.95"
+}
+]
+},
+{
+"title": "PALACE \"DRINK COFFEE, DO THINGS\" CAMP MUG",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"White",
+"Black",
+"Pacific Blue"
+]
+}
+],
+"variants": [
+{
+"title": "White",
+"price": "32.00"
+},
+{
+"title": "Black",
+"price": "32.00"
+},
+{
+"title": "Pacific Blue",
+"price": "32.00"
+}
+]
+},
+{
+"title": "PALACE BANDANA",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"Bluebonnet",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "Bluebonnet",
+"price": "10.00"
+},
+{
+"title": "Black",
+"price": "10.00"
+}
+]
+},
+{
+"title": "PALACE PATCHWORK TUMBLER",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"Terracotta",
+"Pacific Blue",
+"Sage Green"
+]
+}
+],
+"variants": [
+{
+"title": "Terracotta",
+"price": "30.00"
+},
+{
+"title": "Pacific Blue",
+"price": "30.00"
+},
+{
+"title": "Sage Green",
+"price": "30.00"
+}
+]
+},
+{
+"title": "PALACE PATCHWORK CREWNECK",
+"product_type": "Merch",
+"options": [
+{
+"name": "Size",
+"values": [
+"S",
+"M",
+"L",
+"XL",
+"2XL"
+]
+}
+],
+"variants": [
+{
+"title": "S",
+"price": "40.00"
+},
+{
+"title": "M",
+"price": "40.00"
+},
+{
+"title": "L",
+"price": "40.00"
+},
+{
+"title": "XL",
+"price": "40.00"
+},
+{
+"title": "2XL",
+"price": "40.00"
+}
+]
+},
+{
+"title": "HUGO TEA - MATCHA ANSHUN | ceremonial grade",
+"product_type": "Tea",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "40.00"
+}
+]
+},
+{
+"title": "HARIO V60 PAPER FILTERS",
+"product_type": "Filters",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "6.50"
+}
+]
+},
+{
+"title": "AEROPRESS XL",
+"product_type": "AeroPress",
+"options": [
+{
+"name": "Accessories",
+"values": [
+"With Extra Filters",
+"Without Extra Filters"
+]
+}
+],
+"variants": [
+{
+"title": "With Extra Filters",
+"price": "91.45"
+},
+{
+"title": "Without Extra Filters",
+"price": "79.50"
+}
+]
+},
+{
+"title": "AEROPRESS GO",
+"product_type": "AeroPress",
+"options": [
+{
+"name": "Accessories",
+"values": [
+"With Extra Filters",
+"Without Extra Filters"
+]
+}
+],
+"variants": [
+{
+"title": "With Extra Filters",
+"price": "59.95"
+},
+{
+"title": "Without Extra Filters",
+"price": "49.95"
+}
+]
+},
+{
+"title": "AEROPRESS FILTERS",
+"product_type": "Filters",
+"options": [
+{
+"name": "Size",
+"values": [
+"Regular",
+"XL"
+]
+}
+],
+"variants": [
+{
+"title": "Regular",
+"price": "9.95"
+},
+{
+"title": "XL",
+"price": "11.95"
+}
+]
+},
+{
+"title": "AEROPRESS CLASSIC",
+"product_type": "AeroPress",
+"options": [
+{
+"name": "Accessories",
+"values": [
+"With Filters",
+"Without Filters (just the AeroPress)"
+]
+}
+],
+"variants": [
+{
+"title": "With Filters",
+"price": "49.95"
+},
+{
+"title": "Without Filters (just the AeroPress)",
+"price": "40.00"
+}
+]
+},
+{
+"title": "HARIO V60 DRIP SCALE",
+"product_type": "Scales",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "60.00"
+}
+]
+},
+{
+"title": "HARIO V60 DRIP ASSIST",
+"product_type": "Pour Over Accessories",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "16.50"
+}
+]
+},
+{
+"title": "HARIO GLASS SWITCH IMMERSION DRIPPER",
+"product_type": "Pour Over",
+"options": [
+{
+"name": "Accessories",
+"values": [
+"With Filters",
+"Without Filters (just the dripper)"
+]
+}
+],
+"variants": [
+{
+"title": "With Filters",
+"price": "51.50"
+},
+{
+"title": "Without Filters (just the dripper)",
+"price": "45.00"
+}
+]
+},
+{
+"title": "HARIO V60 CLEAR RANGE SERVER",
+"product_type": "Servers",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "27.50"
+}
+]
+},
+{
+"title": "HARIO KA-KU COLD BREW COFFEE BOTTLE",
+"product_type": "Cold Brew",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "42.50"
+}
+]
+},
+{
+"title": "HARIO V60 COFFEE DRIPPER",
+"product_type": "Pour Over",
+"options": [
+{
+"name": "Material",
+"values": [
+"Glass",
+"Plastic"
+]
+},
+{
+"name": "Accessories",
+"values": [
+"With Filters",
+"Without Filters (just the dripper)"
+]
+}
+],
+"variants": [
+{
+"title": "Glass / With Filters",
+"price": "34.00"
+},
+{
+"title": "Glass / Without Filters (just the dripper)",
+"price": "27.50"
+},
+{
+"title": "Plastic / With Filters",
+"price": "19.50"
+},
+{
+"title": "Plastic / Without Filters (just the dripper)",
+"price": "13.00"
+}
+]
+},
+{
+"title": "HARIO CAFE PRESS U",
+"product_type": "French Press",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "37.50"
+}
+]
+},
+{
+"title": "HARIO V60 \"BUONO\" ELECTRIC DRIP KETTLE",
+"product_type": "Kettles",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "92.50"
+}
+]
+},
+{
+"title": "FELLOW ATMOS VACUUM CANISTER",
+"product_type": "Storage",
+"options": [
+{
+"name": "Color",
+"values": [
+"White",
+"Black"
+]
+}
+],
+"variants": [
+{
+"title": "White",
+"price": "40.00"
+},
+{
+"title": "Black",
+"price": "40.00"
+}
+]
+},
+{
+"title": "EMPRESS",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz",
+"5 lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "21.50"
+},
+{
+"title": "5 lb",
+"price": "134.50"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "55.00"
+}
+]
+},
+{
+"title": "HUGO TEA - RAINIER | tisane blend",
+"product_type": "Tea",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "15.00"
+}
+]
+},
+{
+"title": "HUGO TEA - HUGO GREY | black blend",
+"product_type": "Tea",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "15.00"
+}
+]
+},
+{
+"title": "HUGO TEA - MA WEI MOONLIGHT | white",
+"product_type": "Tea",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "15.00"
+}
+]
+},
+{
+"title": "HUGO TEA - SESSION LONGJING | green",
+"product_type": "Tea",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "15.00"
+}
+]
+},
+{
+"title": "QUEEN",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12oz",
+"5lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12oz",
+"price": "22.00"
+},
+{
+"title": "5lb",
+"price": "134.00"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "55.00"
+}
+]
+},
+{
+"title": "FROM TEXAS WITH LOVE HOODIE",
+"product_type": "Merch",
+"options": [
+{
+"name": "Size",
+"values": [
+"S",
+"M",
+"L",
+"XL",
+"2XL"
+]
+}
+],
+"variants": [
+{
+"title": "S",
+"price": "45.00"
+},
+{
+"title": "M",
+"price": "45.00"
+},
+{
+"title": "L",
+"price": "45.00"
+},
+{
+"title": "XL",
+"price": "45.00"
+},
+{
+"title": "2XL",
+"price": "45.00"
+}
+]
+},
+{
+"title": "TEXAS HOSPITALITY TOTE",
+"product_type": "Merch",
+"options": [
+{
+"name": "Color",
+"values": [
+"Beige",
+"Bluebonnet"
+]
+}
+],
+"variants": [
+{
+"title": "Beige",
+"price": "15.00"
+},
+{
+"title": "Bluebonnet",
+"price": "15.00"
+}
+]
+},
+{
+"title": "DUCHESS",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz",
+"5 lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "19.00"
+},
+{
+"title": "5 lb",
+"price": "115.00"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "47.50"
+}
+]
+},
+{
+"title": "DUKE",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz",
+"5 lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "17.00"
+},
+{
+"title": "5 lb",
+"price": "100.00"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "39.00"
+}
+]
+},
+{
+"title": "JESTER",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz",
+"5 lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "17.00"
+},
+{
+"title": "5 lb",
+"price": "100.00"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "39.00"
+}
+]
+},
+{
+"title": "ROASTERS CHOICE SUBSCRIPTION",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Title",
+"values": [
+"Default Title"
+]
+}
+],
+"variants": [
+{
+"title": "Default Title",
+"price": "22.00"
+}
+]
+},
+{
+"title": "Royal Court Sample Box",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Royal Court/Single Origin",
+"values": [
+"Royal Court"
+]
+}
+],
+"variants": [
+{
+"title": "Royal Court",
+"price": "40.00"
+}
+]
+},
+{
+"title": "MONARCH",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz",
+"5 lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "20.00"
+},
+{
+"title": "5 lb",
+"price": "125.00"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "51.50"
+}
+]
+},
+{
+"title": "GOODNIGHT",
+"product_type": "Wholebean",
+"options": [
+{
+"name": "Size",
+"values": [
+"12 oz",
+"5 lb",
+"100 grams (sample before you commit)",
+"2 lb"
+]
+}
+],
+"variants": [
+{
+"title": "12 oz",
+"price": "19.00"
+},
+{
+"title": "5 lb",
+"price": "115.00"
+},
+{
+"title": "100 grams (sample before you commit)",
+"price": "7.50"
+},
+{
+"title": "2 lb",
+"price": "47.00"
+}
+]
+}
+]
+},
+"squarespace": {
+"habitat": [
+{
+"title": "Probando Ideas, Honduras",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Whole Bean"
+},
+"price": 2500
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Espresso (fine)"
+},
+"price": 2500
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "v60 (medium fine)"
+},
+"price": 2500
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Drip (medium)"
+},
+"price": 2500
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 2500
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "French Press (coarse)"
+},
+"price": 2500
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Whole Bean"
+},
+"price": 13300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Espresso (fine)"
+},
+"price": 13300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "v60 (medium fine)"
+},
+"price": 13300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Drip (medium)"
+},
+"price": 13300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 13300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "French Press (coarse)"
+},
+"price": 13300
+}
+]
+}
+},
+{
+"title": "Development Lot",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Grind": "Whole Bean"
+},
+"price": 2000
+},
+{
+"attributes": {
+"Grind": "Espresso (fine)"
+},
+"price": 2000
+},
+{
+"attributes": {
+"Grind": "v60 (medium fine)"
+},
+"price": 2000
+},
+{
+"attributes": {
+"Grind": "Drip (medium)"
+},
+"price": 2000
+},
+{
+"attributes": {
+"Grind": "Chemex (medium coarse)"
+},
+"price": 2000
+},
+{
+"attributes": {
+"Grind": "French Press (coarse)"
+},
+"price": 2000
+}
+]
+}
+},
+{
+"title": "Veracruz, Mexico",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Whole Bean"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Espresso (fine)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "v60 (medium fine)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Drip (medium)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "French Press (coarse)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Whole Bean"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Espresso (fine)"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "v60 (medium fine)"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Drip (medium)"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "French Press (coarse)"
+},
+"price": 9600
+}
+]
+}
+},
+{
+"title": "Decaf Ethiopia, Oromia",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Whole Bean"
+},
+"price": 1900
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Espresso (fine)"
+},
+"price": 1900
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "v60 (medium fine)"
+},
+"price": 1900
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Drip (medium)"
+},
+"price": 1900
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 1900
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "French Press (coarse)"
+},
+"price": 1900
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Whole Bean"
+},
+"price": 8500
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Espresso (fine)"
+},
+"price": 8500
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "v60 (medium fine)"
+},
+"price": 8500
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Drip (medium)"
+},
+"price": 8500
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 8500
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "French Press (coarse)"
+},
+"price": 8500
+}
+]
+}
+},
+{
+"title": "RWACOF, Rwanda",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Whole Bean"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Espresso (fine)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "v60 (medium fine)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Drip (medium)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "French Press (coarse)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Whole Bean"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Espresso (fine)"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "v60 (medium fine)"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Drip (medium)"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 9600
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "French Press (coarse)"
+},
+"price": 9600
+}
+]
+}
+},
+{
+"title": "Luya, Peru",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Whole Bean"
+},
+"price": 2100
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Espresso (fine)"
+},
+"price": 2100
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "v60 (medium fine)"
+},
+"price": 2100
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Drip (medium)"
+},
+"price": 2100
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 2100
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "French Press (coarse)"
+},
+"price": 2100
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Whole Bean"
+},
+"price": 11200
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Espresso (fine)"
+},
+"price": 11200
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "v60 (medium fine)"
+},
+"price": 11200
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Drip (medium)"
+},
+"price": 11200
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 11200
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "French Press (coarse)"
+},
+"price": 11200
+}
+]
+}
+},
+{
+"title": "Ruvuma, Tanzania Peaberry",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Whole Bean"
+},
+"price": 2300
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Espresso (fine)"
+},
+"price": 2300
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "v60 (medium fine)"
+},
+"price": 2300
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Drip (medium)"
+},
+"price": 2300
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 2300
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "French Press (coarse)"
+},
+"price": 2300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Whole Bean"
+},
+"price": 12300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Espresso (fine)"
+},
+"price": 12300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "v60 (medium fine)"
+},
+"price": 12300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Drip (medium)"
+},
+"price": 12300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Chemex (medium coarse)"
+},
+"price": 12300
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "French Press (coarse)"
+},
+"price": 12300
+}
+]
+}
+},
+{
+"title": "The Diner",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Whole Bean"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Espresso (Fine)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "v60 (Medium Fine)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Drip (Medium)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Chemex (Medium Coarse)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "French Press (Coarse)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Whole Bean"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Espresso (Fine)"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "v60 (Medium Fine)"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Drip (Medium)"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Chemex (Medium Coarse)"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "French Press (Coarse)"
+},
+"price": 10000
+}
+]
+}
+},
+{
+"title": "The House",
+"structuredContent": {
+"variants": [
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Whole Bean"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Espresso (Fine)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "v60 (Medium Fine)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Drip (Medium)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "Chemex (Medium Coarse)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "12oz",
+"Grind": "French Press (Coarse)"
+},
+"price": 1800
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Whole Bean"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Espresso (Fine)"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "v60 (Medium Fine)"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Drip (Medium)"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "Chemex (Medium Coarse)"
+},
+"price": 10000
+},
+{
+"attributes": {
+"Size": "5lb",
+"Grind": "French Press (Coarse)"
+},
+"price": 10000
+}
+]
+}
+}
+]
+},
+"html": {
+"coffeecol": [
+"Quick View",
+"Kenya - Africa Limited Edition Price $22.99 Sales Tax Included",
+"COLOMBIA - MI TIERRA Filandia Price $16.99 Sales Tax Included",
+"FAMILY BAG 2.5LB Gourmet Drip Price $39.99 Sales Tax Included",
+"YIRGACHEFFE - Ethiopia Natural Price $19.50 Sales Tax Included",
+"MAMBO ITALIANO ~ Espresso Blend Price $17.99 Sales Tax Included",
+"CORTADITO CUBANO ~ Espresso Blend Price $17.99 Sales Tax Included",
+"CAFE GOURMET -Breakfast Drip Price $16.99 Sales Tax Included",
+"LAS REINAS DEL SUR - Drip Blend Price $14.99 Sales Tax Included",
+"K-CUPS Price $14.95 Sales Tax Included",
+"DECAF Colombia - Sugar Cane Process Price $17.99 Sales Tax Included",
+"Honduras - GEA La Esperanza Price $17.99 Sales Tax Included",
+"First Sip Kit- 4 pk Starter Price $29.99 Sales Tax Included",
+"NAVY BLUE COLD BREW SERIES Price $10.99 Sales Tax Included",
+"ESPRESSO EXTRACT Regular Price $16.00 Sale Price $12.99 Sales Tax Included",
+"UGANDA - Bulambuli Natural Price $18.99 Sales Tax Included",
+"Coffee Explorer - 12 OZ Price $18.99 Sales Tax Included",
+"Coffee Explorer - 1 LB Price $23.95 Sales Tax Included",
+"Coffee Explorer - 2 LB Price $35.99 Sales Tax Included"
+]
+}
+}
