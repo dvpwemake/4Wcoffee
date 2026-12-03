@@ -25,13 +25,13 @@
         { "name": "Scott Rao", "url": "https://www.scottrao.com/blog?format=rss" },
         { "name": "Jim Seven", "url": "https://www.jimseven.com/feed/", "disabled": "times out from here and from GitHub (checked 2026-10-06)" },
         { "name": "World Coffee Research", "url": "https://worldcoffeeresearch.org/news/feed/" },
-        { "name": "Nature", "gnewsQuery": "site:nature.com coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] },
-        { "name": "News-Medical", "gnewsQuery": "site:news-medical.net coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] },
-        { "name": "Medical Xpress", "gnewsQuery": "site:medicalxpress.com coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] },
-        { "name": "Phys.org", "gnewsQuery": "site:phys.org coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] },
-        { "name": "The Conversation", "gnewsQuery": "site:theconversation.com coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] },
-        { "name": "ScienceDaily", "gnewsQuery": "site:sciencedaily.com coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] },
-        { "name": "ScienceAlert", "gnewsQuery": "site:sciencealert.com coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] }
+        { "name": "Nature", "gnewsQuery": "site:nature.com coffee when:21d", "resolveFeeds": ["https://www.nature.com/nature.rss", "https://www.nature.com/srep.rss"], "keywords": ["coffee", "espresso", "caffeine"] },
+        { "name": "News-Medical", "gnewsQuery": "site:news-medical.net coffee when:21d", "resolveFeeds": ["https://www.news-medical.net/syndication.axd?format=rss"], "keywords": ["coffee", "espresso", "caffeine"] },
+        { "name": "Medical Xpress", "url": "https://medicalxpress.com/rss-feed/search/?search=coffee", "keywords": ["coffee", "espresso", "caffeine"] },
+        { "name": "Phys.org", "url": "https://phys.org/rss-feed/search/?search=coffee", "keywords": ["coffee", "espresso", "caffeine"] },
+        { "name": "The Conversation", "gnewsQuery": "site:theconversation.com coffee when:21d", "resolveFeeds": ["https://theconversation.com/us/articles.atom"], "keywords": ["coffee", "espresso", "caffeine"] },
+        { "name": "ScienceDaily", "gnewsQuery": "site:sciencedaily.com coffee when:21d", "resolveFeeds": ["https://www.sciencedaily.com/rss/all.xml", "https://www.sciencedaily.com/rss/health_medicine/nutrition.xml", "https://www.sciencedaily.com/rss/health_medicine/diet_and_weight_loss.xml", "https://www.sciencedaily.com/rss/plants_animals/food.xml", "https://www.sciencedaily.com/rss/plants_animals/agriculture_and_food.xml"], "keywords": ["coffee", "espresso", "caffeine"] },
+        { "name": "ScienceAlert", "gnewsQuery": "site:sciencealert.com coffee when:21d", "resolveFeeds": ["https://www.sciencealert.com/feed"], "keywords": ["coffee", "espresso", "caffeine"] }
       ]
     },
     "reviews": {
@@ -43,7 +43,7 @@
         { "name": "Coffee Chronicler", "url": "https://coffeechronicler.com/feed/" },
         { "name": "Espresso My Espresso", "url": "https://espressomyespresso.com/feed/", "disabled": "403 for every client tried (checked 2026-10-06)" },
         { "name": "Serious Eats", "gnewsQuery": "site:seriouseats.com coffee when:21d", "keywords": ["coffee", "espresso", "grinder", "brewer", "moka", "kettle"], "exclude": ["cake", "chocolate", "cookie", "dessert", "cocktail", "ice cream", "bread", "muffin"] },
-        { "name": "Gear Patrol", "gnewsQuery": "site:gearpatrol.com coffee when:21d", "keywords": ["coffee", "espresso", "grinder", "brewer", "pour-over", "kettle"] }
+        { "name": "Gear Patrol", "gnewsQuery": "site:gearpatrol.com coffee when:21d", "resolveFeeds": ["https://www.gearpatrol.com/feed/"], "keywords": ["coffee", "espresso", "grinder", "brewer", "pour-over", "kettle"] }
       ]
     },
     "origin": {
@@ -55,10 +55,10 @@
         { "name": "Cafe Imports", "url": "https://cafeimports.com/feed/" },
         { "name": "European Coffee Trip", "url": "https://europeancoffeetrip.com/feed/", "gnews": "europeancoffeetrip.com" },
         { "name": "Not a Barista", "url": "https://notabarista.org/feed/" },
-        { "name": "Comunicaffe", "gnewsQuery": "site:comunicaffe.com when:21d", "keywords": ["coffee", "espresso", "caffeine", "cafe", "café", "barista", "roaster"] },
+        { "name": "Comunicaffe", "gnewsQuery": "site:comunicaffe.com when:21d", "resolveFeeds": ["https://www.comunicaffe.com/feed/"], "keywords": ["coffee", "espresso", "caffeine", "cafe", "café", "barista", "roaster"] },
         { "name": "Fairtrade", "gnewsQuery": "site:fairtrade.net coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] },
         { "name": "International Coffee Organization", "gnewsQuery": "site:ico.org coffee when:21d", "keywords": ["coffee", "espresso", "caffeine"] },
-        { "name": "Specialty Coffee Association", "gnewsQuery": "site:sca.coffee when:21d", "keywords": ["coffee", "espresso", "caffeine", "specialty", "sca"] }
+        { "name": "Specialty Coffee Association", "gnewsQuery": "site:sca.coffee when:21d", "resolveFeeds": ["https://sca.coffee/sca-news?format=rss"], "keywords": ["coffee", "espresso", "caffeine", "specialty", "sca"] }
       ]
     }
   }

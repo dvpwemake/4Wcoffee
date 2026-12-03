@@ -14,26 +14,6 @@
     },
   ];
 
-  var LOCAL_PHOTOS = [
-    "image/carosal/cafe-scene-6887.jpg",
-    "image/carosal/cafe-scene-7252.jpg",
-    "image/carosal/cafe-scene-7378.jpg",
-    "image/carosal/cafe-scene-7439.jpg",
-    "image/carosal/cafe-scene-7473.jpg",
-    "image/carosal/cafe-scene-7623.jpg",
-    "image/carosal/cafe-scene-7717.jpg",
-    "image/carosal/cafe-scene-8167.png",
-    "image/carosal/cafe-scene-8168.png",
-    "image/carosal/cafe-scene-8174.png",
-    "image/carosal/cafe-scene-8186.png",
-    "image/carosal/cafe-scene-8187.png",
-    "image/carosal/cafe-scene-8188.png",
-    "image/carosal/cafe-scene-8190.png",
-    "image/carosal/cafe-scene-8192.png",
-    "image/carosal/cafe-scene-8198.png",
-    "image/carosal/cafe-scene-8204.png",
-    "image/carosal/cafe-scene-8205.png",
-  ];
   var Bag = global.BaggedCoffee; // scripts/bagged-coffee.js: which shop SKUs are bagged coffee
 
   class CatalogKey {
@@ -412,7 +392,8 @@
     isAdOrChrome(url, extra) {
       var blob = String(url || "") + " " + String(extra || "");
       blob = blob.toLowerCase();
-      return /adserver|adservice|\/ads\/|advert|banner|sponsor|doubleclick|googlesyndication|1x1|spacer|sprite|favicon|logo[-_/]|[-_/]logo|icon[-_/]|[-_/]icon|avatar|blank\.gif|pixel\.gif|taboola|outbrain|criteo/.test(
+      // lh3.googleusercontent / news.google: the Google News logo a news.google.com link returns, never the article photo.
+      return /lh3\.googleusercontent\.com|news\.google\.com|adserver|adservice|\/ads\/|advert|banner|sponsor|doubleclick|googlesyndication|1x1|spacer|sprite|favicon|logo[-_/]|[-_/]logo|icon[-_/]|[-_/]icon|avatar|blank\.gif|pixel\.gif|taboola|outbrain|criteo/.test(
         blob
       );
     }
@@ -471,42 +452,6 @@
 
     parseCoverFromHtml(html, pageUrl) {
       return this.parseOgImage(html) || (this.parseContentImages(html, pageUrl)[0] || "");
-    }
-
-    photoKey(url) {
-      return String(url || "")
-        .split("?")[0]
-        .replace(/^https?:\/\/(www\.)?fourthwavecoffee\.org\//i, "");
-    }
-
-    takeLocal(used) {
-      used = used || {};
-      var i;
-      for (i = 0; i < LOCAL_PHOTOS.length; i++) {
-        var p = LOCAL_PHOTOS[i];
-        var k = this.photoKey(p);
-        if (!used[k]) {
-          used[k] = true;
-          return p;
-        }
-      }
-      return "";
-    }
-
-    assignUniqueCover(it, used) {
-      var raw = String((it && it.image) || "").trim();
-      var fromSource = raw && /^https?:/i.test(raw) && !this.isAdOrChrome(raw) && raw.indexOf("image/carosal") === -1;
-      var key = this.photoKey(raw);
-      if (fromSource) {
-        if (used[key]) {
-          it.image = this.takeLocal(used);
-          return it.image;
-        }
-        used[key] = true;
-        return raw;
-      }
-      it.image = this.takeLocal(used);
-      return it.image;
     }
 
     async fetchOgImage(url) {

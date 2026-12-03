@@ -20,14 +20,33 @@ CTX = ssl.create_default_context()
 UA = "FourthWaveCoffee/1.0 (+https://fourthwavecoffee.org/)"
 
 
+def unpack(body: bytes, encoding: str) -> bytes:
+    """Some sites (Barista Magazine) send gzip even when it was not asked for; read it as the page, not as noise."""
+    import gzip
+    import zlib
+    enc = encoding.lower()
+    if "gzip" in enc or body[:2] == b"\x1f\x8b":
+        try:
+            return gzip.decompress(body)
+        except Exception:
+            return body
+    if "deflate" in enc:
+        for wbits in (zlib.MAX_WBITS, -zlib.MAX_WBITS):
+            try:
+                return zlib.decompress(body, wbits)
+            except Exception:
+                pass
+    return body
+
+
 def fetch(url: str, timeout: int = 18, tries: int = 3) -> str:
     """Retry rate limits (429), server errors (5xx) and timeouts; other errors (403, 404) fail at once."""
     last = None
     for attempt in range(tries):
-        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
+        req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*", "Accept-Encoding": "gzip, deflate"})
         try:
             with urllib.request.urlopen(req, timeout=timeout, context=CTX) as res:
-                return res.read().decode("utf-8", "replace")
+                return unpack(res.read(), res.headers.get("Content-Encoding") or "").decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             last = e
             if e.code != 429 and e.code < 500:
@@ -158,16 +177,6 @@ def content_images(html: str, page_url: str) -> list[str]:
     return out
 
 
-def pick_cover(html: str, page_url: str, rss_img: str = "") -> str:
-    if rss_img and not is_ad_or_chrome(rss_img):
-        return rss_img
-    og = og_image(html)
-    if og:
-        return og
-    body = content_images(html, page_url)
-    return body[0] if body else ""
-
-
 OVERRIDE_PATH = ROOT / "data" / "image-overrides.json"
 
 
@@ -235,7 +244,7 @@ def locked_cover(item: dict, locked: dict) -> str:
 
 
 def apply_image_overrides(items: list, locked: dict | None = None) -> None:
-    """Admin-designated covers always win over crawl and stock."""
+    """Admin-designated covers always win over the crawl."""
     ov = load_image_overrides()
     if locked is None:
         locked = index_locked_covers([], ov)
@@ -257,7 +266,207 @@ def is_site_stock(url: str) -> bool:
     return "image/carosal" in u or "fourthwavecoffee.org/image/" in u or "encrypted-tbn" in u
 
 
+# A cover is used only when the image itself was fetched this run: an image, at least COVER_MIN_W x COVER_MIN_H,
+# not a logo, ad or placeholder, and not the site's own stock photos (owner 2026-12-03: no stock library).
+COVER_MIN_W, COVER_MIN_H = 400, 200
+PLACEHOLDER_RE = re.compile(r"lh3\.googleusercontent\.com|gstatic\.com|news\.google\.com|bing\.com/th", re.I)
+_cover_cache: dict = {}
+
+
+def image_size(head: bytes):
+    """Width and height from the first bytes of a PNG, GIF, JPEG or WebP; None when unknown."""
+    import struct
+    if head[:8] == b"\x89PNG\r\n\x1a\n" and len(head) >= 24:
+        return struct.unpack(">II", head[16:24])
+    if head[:6] in (b"GIF87a", b"GIF89a") and len(head) >= 10:
+        return struct.unpack("<HH", head[6:10])
+    if head[:4] == b"RIFF" and head[8:12] == b"WEBP" and len(head) >= 30:
+        kind = head[12:16]
+        if kind == b"VP8X":
+            return (int.from_bytes(head[24:27], "little") + 1, int.from_bytes(head[27:30], "little") + 1)
+        if kind == b"VP8 ":
+            w, h = struct.unpack("<HH", head[26:30])
+            return (w & 0x3FFF, h & 0x3FFF)
+        if kind == b"VP8L":
+            bits = int.from_bytes(head[21:25], "little")
+            return ((bits & 0x3FFF) + 1, ((bits >> 14) & 0x3FFF) + 1)
+    if head[:2] == b"\xff\xd8":
+        i = 2
+        while i + 9 < len(head):
+            if head[i] != 0xFF:
+                i += 1
+                continue
+            marker = head[i + 1]
+            if marker in (0xD8, 0x01) or 0xD0 <= marker <= 0xD7:
+                i += 2
+                continue
+            seg = struct.unpack(">H", head[i + 2:i + 4])[0]
+            if 0xC0 <= marker <= 0xCF and marker not in (0xC4, 0xC8, 0xCC):
+                h, w = struct.unpack(">HH", head[i + 5:i + 9])
+                return (w, h)
+            i += 2 + seg
+    return None
+
+
+def tidy_cover(url: str) -> str:
+    """https, and the large size of a publisher thumbnail (Springer Nature w215h120 -> lw1200)."""
+    url = unescape((url or "").strip())
+    if url.startswith("//"):
+        url = "https:" + url
+    if url.startswith("http://"):
+        url = "https://" + url[7:]
+    return re.sub(r"(media\.springernature\.com)/(?:w\d+h\d+|lw\d+|m\d+)/", r"\1/lw1200/", url)
+
+
+def fetch_image_head(url: str, limit: int = 65536):
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "image/avif,image/webp,image/*,*/*;q=0.5"})
+    with urllib.request.urlopen(req, timeout=12, context=CTX) as res:
+        return res.status, (res.headers.get("Content-Type") or "").lower(), res.read(limit)
+
+
+def check_cover(url: str) -> tuple[str, str]:
+    """(usable url, "") or ("", why not)."""
+    url = tidy_cover(url)
+    if not url.startswith("https://"):
+        return "", "no link"
+    if url in _cover_cache:
+        return _cover_cache[url]
+    out = ("", "")
+    if is_site_stock(url):
+        out = ("", "site stock")
+    elif PLACEHOLDER_RE.search(url):
+        out = ("", "placeholder")
+    elif is_ad_or_chrome(url):
+        out = ("", "logo or ad")
+    else:
+        try:
+            status, ctype, head = fetch_image_head(url)
+            size = image_size(head)
+            if status != 200 or not ctype.startswith("image/"):
+                out = ("", f"not an image ({status} {ctype[:20]})")
+            elif ctype.startswith("image/svg") or ctype.startswith("image/x-icon"):
+                out = ("", "icon")
+            elif size and (size[0] < COVER_MIN_W or size[1] < COVER_MIN_H):
+                out = ("", f"too small {size[0]}x{size[1]}")
+            elif not size and len(head) < 15000:
+                out = ("", "too small")
+            else:
+                out = (url, "")
+        except urllib.error.HTTPError as e:
+            out = ("", f"publisher refused ({e.code})")
+        except Exception as e:
+            out = ("", "did not load: " + str(e)[:60])
+    _cover_cache[url] = out
+    return out
+
+
+def cover_candidates(html: str, page_url: str, rss_img: str = "") -> list[str]:
+    out = []
+    for u in [rss_img, og_image(html)] + content_images(html, page_url)[:6]:
+        if u and u not in out:
+            out.append(u)
+    return out
+
+
+def norm_words(t: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", unescape(t or "").lower()).strip()
+
+
+def same_story(a: str, b: str) -> bool:
+    a, b = norm_words(a), norm_words(b)
+    if not a or not b:
+        return False
+    if a == b or a.startswith(b[:60]) or b.startswith(a[:60]):
+        return True
+    wa, wb = set(a.split()), set(b.split())
+    return len(wa) >= 4 and len(wb) >= 4 and len(wa & wb) / min(len(wa), len(wb)) >= 0.8
+
+
+_feed_cache: dict = {}
+
+
+def feed_items(url: str) -> list:
+    if url not in _feed_cache:
+        try:
+            _feed_cache[url] = parse_feed(fetch(url), "")
+        except Exception as e:
+            print("  resolve feed fail", url, str(e)[:80])
+            _feed_cache[url] = []
+    return _feed_cache[url]
+
+
+SCIENCE_X = ("phys.org", "medicalxpress.com", "techxplore.com")
+
+
+def squash(name: str) -> str:
+    return re.sub(r"[^a-z0-9]", "", (name or "").lower())
+
+
+def publisher_hint(item: dict) -> None:
+    """Stored items carry only Google's publisher name ("Comunicaffe International", "Science Daily").
+    Find that source in sources.json and fill in its site and its own feeds."""
+    if item.get("publisherUrl"):
+        return
+    name = squash(item.get("source"))
+    for cat in SRC["categories"].values():
+        for f in cat["feeds"]:
+            site = f.get("gnews") or ""
+            m = re.search(r"site:(\S+)", f.get("gnewsQuery") or "")
+            site = site or (m.group(1) if m else "") or host_of(f.get("url") or "")
+            fname = squash(f["name"])
+            if name and fname and (name.startswith(fname) or fname.startswith(name) or name == squash(site.split(".")[0])):
+                item["publisherUrl"] = "https://" + site if site else ""
+                item.setdefault("resolveFeeds", f.get("resolveFeeds") or ([f["url"]] if f.get("url") else []))
+                return
+
+
+def resolve_gnews(item: dict) -> bool:
+    """Swap a Google News link for the publisher's own article link, found on the publisher's side:
+    its own feeds, its WordPress search, or Crossref for journal articles. Google's own page only ever
+    carries the Google News logo, so an item that stays on news.google.com never gets a cover."""
+    from urllib.parse import quote, urlparse
+    title = item.get("title") or ""
+    publisher_hint(item)
+    for u in item.get("resolveFeeds") or []:
+        for f in feed_items(u):
+            if same_story(f["title"], title):
+                item["sourceUrl"], item["feedImage"] = f["sourceUrl"], f.get("image") or ""
+                return True
+    host = urlparse(item.get("publisherUrl") or "").hostname or ""
+    bare = host.replace("www.", "", 1)
+    searches = []
+    if bare in SCIENCE_X:
+        searches.append(f"https://{bare}/rss-feed/search/?search={quote(title[:90])}")
+    if host:
+        searches.append(f"https://{host}/?s={quote(title[:90])}&feed=rss2")  # WordPress search feed
+    for u in searches:
+        for f in feed_items(u):
+            if same_story(f["title"], title):
+                item["sourceUrl"], item["feedImage"] = f["sourceUrl"], f.get("image") or ""
+                return True
+    if host:
+        try:
+            got = json.loads(fetch(f"https://{host}/wp-json/wp/v2/posts?search={quote(title[:90])}&per_page=5&_fields=link,title,jetpack_featured_media_url", tries=1))
+            for x in got if isinstance(got, list) else []:
+                if same_story((x.get("title") or {}).get("rendered") or "", title) and str(x.get("link", "")).startswith("http"):
+                    item["sourceUrl"], item["feedImage"] = x["link"], x.get("jetpack_featured_media_url") or ""
+                    return True
+        except Exception:
+            pass
+    if host.endswith(("nature.com", "springer.com", "biomedcentral.com")):
+        try:
+            got = json.loads(fetch("https://api.crossref.org/works?rows=5&select=DOI,title&query.bibliographic=" + quote(title[:200]), tries=1))
+            for x in got["message"]["items"]:
+                if same_story((x.get("title") or [""])[0], title):
+                    item["sourceUrl"] = "https://doi.org/" + x["DOI"]
+                    return True
+        except Exception:
+            pass
+    return False
+
+
 def enrich_image(item: dict, locked: dict | None = None) -> dict:
+    """Admin cover first. Otherwise the first image from the article itself that passes check_cover; "" if none."""
     url = item.get("sourceUrl") or ""
     admin = locked_cover(item, locked or {})
     if not admin:
@@ -267,76 +476,50 @@ def enrich_image(item: dict, locked: dict | None = None) -> dict:
         item["image"] = admin
         item["imageLocked"] = True
         return item
-    rss = item.get("image") or ""
-    if rss and (is_site_stock(rss) or is_ad_or_chrome(rss)):
-        rss = ""
-        item["image"] = ""
-    if rss and not is_ad_or_chrome(rss) and not is_site_stock(rss):
-        return item
-    if not url.startswith("http"):
-        if rss and is_ad_or_chrome(rss):
+    title = (item.get("title") or "")[:48]
+    if "news.google.com" in url:
+        if not resolve_gnews(item):
             item["image"] = ""
-        return item
-    try:
-        html = fetch(url, timeout=12)
-        img = pick_cover(html, url, rss)
-        if img:
-            item["image"] = img
-            print("  cover", (item.get("title") or "")[:48])
-        elif rss and is_ad_or_chrome(rss):
-            item["image"] = ""
-            print("  cover skip-ad", (item.get("title") or "")[:48])
-        else:
-            item["image"] = ""
-            print("  cover none", (item.get("title") or "")[:48])
-    except Exception as e:
-        print("  cover fail", url, e)
-        if rss and is_ad_or_chrome(rss):
-            item["image"] = ""
+            item["coverNote"] = "Google News link; the publisher's own page was not found"
+            print("  cover none (unresolved Google News)", title)
+            return item
+        url = item["sourceUrl"]
+        item.pop("viaGoogleNews", None)
+        print("  resolved", title, "->", url[:70])
+    first = [item.pop("feedImage", "") or "", item.get("image") or ""]
+    why = []
+    for cand in [u for u in first if u]:
+        ok, reason = check_cover(cand)
+        if ok:
+            item["image"] = ok
+            item.pop("coverNote", None)
+            return item
+        why.append(reason)
+    html = ""
+    if url.startswith("http"):
+        try:
+            html = fetch(url, timeout=12, tries=2)
+        except Exception as e:
+            why.append("article did not load: " + str(e)[:60])
+    for cand in cover_candidates(html, url):
+        ok, reason = check_cover(abs_url(cand, url))
+        if ok:
+            item["image"] = ok
+            item.pop("coverNote", None)
+            print("  cover", title)
+            return item
+        why.append(reason)
+    item["image"] = ""
+    item["coverNote"] = "; ".join(dict.fromkeys(w for w in why if w))[:200] or "no image on the article"
+    print("  cover none", title, "|", item["coverNote"])
     return item
 
 
-STOCK_POOL = [
-    "image/carosal/cafe-scene-6887.jpg",
-    "image/carosal/cafe-scene-7252.jpg",
-    "image/carosal/cafe-scene-7378.jpg",
-    "image/carosal/cafe-scene-7439.jpg",
-    "image/carosal/cafe-scene-7473.jpg",
-    "image/carosal/cafe-scene-7623.jpg",
-    "image/carosal/cafe-scene-7717.jpg",
-    "image/carosal/cafe-scene-8167.png",
-    "image/carosal/cafe-scene-8168.png",
-    "image/carosal/cafe-scene-8174.png",
-    "image/carosal/cafe-scene-8186.png",
-    "image/carosal/cafe-scene-8187.png",
-    "image/carosal/cafe-scene-8188.png",
-    "image/carosal/cafe-scene-8190.png",
-    "image/carosal/cafe-scene-8192.png",
-    "image/carosal/cafe-scene-8198.png",
-    "image/carosal/cafe-scene-8204.png",
-    "image/carosal/cafe-scene-8205.png",
-]
+INTERNAL_KEYS = ("resolveFeeds", "publisherUrl", "feedImage", "_ts")
 
 
-def assign_stock_if_empty(items: list) -> None:
-    """Last resort only: unique local stills when the source has no photo at all."""
-    used = set()
-    for it in items:
-        img = it.get("image") or ""
-        if img.startswith("image/carosal"):
-            used.add(img)
-    stock_i = 0
-    for it in items:
-        if it.get("image"):
-            continue
-        while stock_i < len(STOCK_POOL) and STOCK_POOL[stock_i] in used:
-            stock_i += 1
-        if stock_i >= len(STOCK_POOL):
-            break
-        it["image"] = STOCK_POOL[stock_i]
-        used.add(STOCK_POOL[stock_i])
-        print("  stock", STOCK_POOL[stock_i], (it.get("title") or "")[:40])
-        stock_i += 1
+def has_cover(item: dict) -> bool:
+    return bool(item.get("image"))
 
 
 def parse_date(raw: str) -> datetime:
@@ -426,7 +609,7 @@ def fetch_gnews(query: str, fallback_source: str) -> list[dict]:
         return []
     out = []
     for node in root.iter("item"):
-        title = link = date_raw = pub = ""
+        title = link = date_raw = pub = pub_url = ""
         for child in list(node):
             t = local(child.tag)
             if t == "title" and not title:
@@ -437,6 +620,7 @@ def fetch_gnews(query: str, fallback_source: str) -> list[dict]:
                 date_raw = text(child)
             elif t == "source" and not pub:
                 pub = text(child)
+                pub_url = child.attrib.get("url") or ""
         pub = pub or fallback_source
         if pub and title.endswith(" - " + pub):
             title = title[: -len(pub) - 3]
@@ -453,6 +637,7 @@ def fetch_gnews(query: str, fallback_source: str) -> list[dict]:
                 "publishedAt": parse_date(date_raw).isoformat(),
                 "_ts": parse_date(date_raw).timestamp(),
                 "viaGoogleNews": True,
+                "publisherUrl": pub_url,
             }
         )
     return out
@@ -594,6 +779,8 @@ def crawl(deleted: list | None = None) -> dict:
             try:
                 if feed.get("gnewsQuery"):
                     got = fetch_gnews(feed["gnewsQuery"], name)
+                    for g in got:
+                        g["resolveFeeds"] = feed.get("resolveFeeds") or []
                     log.append({"ok": True, "source": name, "n": len(got), "url": "google-news", "via": "google-news"})
                     print(f"GNEWS {name:21} {len(got):3}")
                 else:
@@ -615,6 +802,7 @@ def crawl(deleted: list | None = None) -> dict:
                         got = fetch_gnews("site:" + site + " when:7d", name)
                         for g in got:
                             g["source"] = name
+                            g["resolveFeeds"] = [url] + (feed.get("resolveFeeds") or [])
                         pool.extend(got)
                         log.append({"ok": True, "source": name, "n": len(got), "url": url, "via": "google-news", "directError": err})
                         print(f"GNEWS {name:21} {len(got):3}  (direct failed: {err})")
@@ -651,15 +839,22 @@ def crawl(deleted: list | None = None) -> dict:
             item["categoryLabel"] = cat["label"]
             item["_ts"] = it["_ts"]
             unused.append(item)
-            if len(unused) >= pick_n + 6:
+            if len(unused) >= pick_n + 10:
                 break
         top = []
-        for item in unused[:pick_n]:
+        rest = []
+        for item in unused:
+            if len(top) >= pick_n:
+                rest.append(item)
+                continue
+            enrich_image(item, locked)
+            if not has_cover(item):
+                continue  # better the next story with its own photo than a card without one
             item.pop("_ts", None)
             item["id"] = f"{cat_id}-{len(top)+1}"
-            top.append(enrich_image(item, locked))
+            top.append(item)
         picked[cat_id] = top
-        spare.extend(unused[pick_n:])
+        spare.extend(rest)
     # A category with too few fresh articles hands its empty slots to the freshest spare articles from any category,
     # so the day still has up to pickCount x categories cards, none older than maxAgeDays.
     want = pick_n * len(SRC["categories"]) - sum(len(v) for v in picked.values())
@@ -674,21 +869,23 @@ def crawl(deleted: list | None = None) -> dict:
             break
         if per_source.get(item.get("source"), 0) >= pick_n:  # one outlet never fills the whole day
             continue
+        enrich_image(item, locked)
+        if not has_cover(item):
+            continue
         per_source[item.get("source")] = per_source.get(item.get("source"), 0) + 1
         chosen.append(item)
     for item in chosen:
         item.pop("_ts", None)
         cat_id = item["category"]
         item["id"] = f"{cat_id}-{len(picked[cat_id]) + 1}"
-        picked[cat_id].append(enrich_image(item, locked))
+        picked[cat_id].append(item)
     items = [
-        dict(it, rank=i)
+        dict({k: v for k, v in it.items() if k not in INTERNAL_KEYS}, rank=i)
         for i, it in enumerate(
             (it for cat in SRC["categories"] for it in picked.get(cat, [])),
             start=1,
         )
     ]
-    assign_stock_if_empty(items)
     apply_image_overrides(items, locked)
     by = {cat: [] for cat in SRC["categories"]}
     for it in items:
@@ -933,12 +1130,56 @@ def write_editorial_draft(draft: dict) -> None:
     (ROOT / "editorial.draft.js").write_text(js)
 
 
+def is_own_editorial(item: dict) -> bool:
+    return item.get("category") == "editorial" or "Fourth Wave Coffee" in str(item.get("source") or "")
+
+
+def repair_covers(items: list) -> dict:
+    """Re-check every stored cover; a failing one is replaced from the article itself or cleared.
+    Admin-locked covers and our own editorials are left as they are."""
+    n = {"kept": 0, "fixed": 0, "none": 0, "admin": 0}
+    for it in items:
+        if it.get("imageLocked") or is_own_editorial(it):
+            n["admin"] += 1
+            continue
+        ok, _ = check_cover(it.get("image") or "") if it.get("image") else ("", "")
+        if ok and "news.google.com" not in (it.get("sourceUrl") or ""):
+            it["image"] = ok
+            it.pop("coverNote", None)
+            n["kept"] += 1
+            continue
+        it["image"] = ""
+        enrich_image(it)
+        for k in INTERNAL_KEYS:
+            it.pop(k, None)
+        n["fixed" if it.get("image") else "none"] += 1
+    return n
+
+
+def repair_stored_covers() -> None:
+    sig_path, arc_path = ROOT / "data" / "signals.json", ROOT / "data" / "archive.json"
+    sig = json.loads(sig_path.read_text())
+    arc = json.loads(arc_path.read_text())
+    print("signals:", repair_covers(sig.get("items") or []))
+    for lst in (sig.get("byCategory") or {}).values():
+        by_id = {it.get("id"): it for it in sig.get("items") or []}
+        lst[:] = [by_id.get(it.get("id"), it) for it in lst]
+    print("archive:", repair_covers([it for b in arc.get("batches") or [] for it in b.get("items") or []]))
+    sig_path.write_text(json.dumps(sig, indent=2, ensure_ascii=False) + "\n")
+    (ROOT / "signals.data.js").write_text("window.SIGNALS = " + json.dumps(sig, ensure_ascii=False) + ";\n")
+    arc_path.write_text(json.dumps(arc, indent=2, ensure_ascii=False) + "\n")
+
+
 def main() -> None:
     import argparse
     ap = argparse.ArgumentParser()
     ap.add_argument("--once-a-day", action="store_true", help="Skip if already scanned today in Pacific time")
     ap.add_argument("--force", action="store_true")
+    ap.add_argument("--repair-covers", action="store_true", help="Re-check stored covers in signals and archive")
     args = ap.parse_args()
+    if args.repair_covers:
+        repair_stored_covers()
+        return
     out_json = ROOT / "data" / "signals.json"
     if args.once_a_day and not args.force and already_scanned_today(out_json):
         print("already scanned today (America/Los_Angeles); skip")
