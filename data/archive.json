@@ -56,13 +56,14 @@
           "id": "science-1",
           "title": "Genetic diversity of Conilon coffee ( Coffea canephora ) in southern Espírito Santo, Brazil, and comparison with commercial clones",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xWnNHSHk2a09uWkNxNlhKT2JPWlBqOEhHTDFVcG1wZk0zYXJzSnFWQWRRRkdwYlVFM1dTVjJjZ2RISlVoYlo5dVBUZ1p6Y0ZaaW1nRXNneFBCQ0NzT2R3",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83168-0",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-12-03T07:55:41+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "no image on the article"
         },
         {
           "id": "reviews-1",
@@ -92,9 +93,9 @@
           "id": "origin-2",
           "title": "Maurizio Cimbali receives Lifetime Achievement Award at the European Coffee & Hospitality Awards in Berlin",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZm1PZVFvR2d0a1hkcHlQVGZYbWlMUHZOaEY4UjBMaF9qLXNlVGpSRFpNNXh2RHZKVnNkdEdGaDItUFd3OVRUUktvMkF1eTZGQlllM1BGZDZwZ0I3UzBJUXVYS3pLbkl6bGpERGd2c1JBbkR6WjhhYS10U01qckxpUktNZW9QeU4xZzUyZ2g4anFOc3hRTDJaSm1IbHN4TE52Y3VIRklNRDF2d0ZlZDZ2REp5bzU4VzlrdXdCeDU0LXg",
+          "sourceUrl": "https://www.comunicaffe.com/maurizio-cimbali-receives-lifetime-achievement-award-at-the-european-coffee-hospitality-awards/",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-02-131303.png",
           "imageLocked": false,
           "publishedAt": "2026-12-02T23:59:00+00:00",
           "category": "origin",
@@ -149,7 +150,7 @@
           "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vdDJGSkVUZUFzSnJVV0wtT3FXVmlFbE1BOWxibEdLc1BJLXVsZDZKX3RuZm8yUEc5RU8xVk50SnJIbFFfOTBDMXk3WUU1ZlgzUXQzbnhoZi1CTnhwNUlhcWZjb3FmQ3ZVWkE",
           "summary": "",
           "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/cup-of-coffee-1.jpg",
-          "imageLocked": false,
+          "imageLocked": true,
           "publishedAt": "2026-12-02T05:00:01+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
@@ -173,7 +174,7 @@
           "sourceUrl": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPSDFYUkxZU09LQUU5SU40MGYtX3gzMGkzUmZ1SF9INGVxUWEweXlkQjJjdjNxMFpxMEMzblg1VWx5dUZCZm5iN3czVUpoOGhzQmxPMWhSSVF6X3RKcV9nNE12cFE0ZGpxUm9QODM4T09DYjhEUzVMR3pOZGNtbUp4YzZmV1l2bGtsS1VycFg5Y0ZzQzRZT2E2SXphZUlzeWpJa3kwUmdKY2JIZ1hQTnJuOFJrbEFWekoyLTZYblFyeUJJMXFjeWItT1hnQQ",
           "summary": "",
           "image": "https://www.comunicaffe.com/wp-content/uploads/2024/04/WithMe_Logo_RGB.jpg",
-          "imageLocked": false,
+          "imageLocked": true,
           "publishedAt": "2026-12-02T11:42:14+00:00",
           "category": "origin",
           "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
@@ -185,7 +186,7 @@
           "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaTVjVjBsOFpRUVplQnF4cWFwaHdmVjhRSUdReVVRMFNnbEd5T1lTbXBZVzBYS1pQSVNqTWtuUFN4UGQ0YWVnTzh6YWJUOWxHYzRKRFBLZHJ4NWR6UnVhcm50Tk9EQUdPMTRzam9sbGxGYWc3Z0V0R1EzdU1fSlIweGI4aGRsbUt4SGxWX1JxcDhlNld3dGI1MkQ3N2cxM0VIZURURm9RdDlrTTRWV3BBWDE2NzJfUQ",
           "summary": "",
           "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/unnamed-43.png",
-          "imageLocked": false,
+          "imageLocked": true,
           "publishedAt": "2026-12-01T23:45:23+00:00",
           "category": "origin",
           "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
@@ -197,7 +198,7 @@
           "sourceUrl": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0VGhNWC1Pa0RmWVdIOFFMZEFvVm1VUUhkOW9RWEU3WDNldHBaeWU2ajk0UnZvUjh4Uk11RjJ5Vnk3YWthZ0xtNmNWZjJpejJuaVJPUzExVDNLa0ZRX2xaSWl4TVduWlV6UlVQWg",
           "summary": "",
           "image": "https://europeancoffeetrip.com/wp-content/uploads/city-guides/cafes/36883/img_4703.jpeg",
-          "imageLocked": false,
+          "imageLocked": true,
           "publishedAt": "2026-12-01T22:02:25+00:00",
           "category": "origin",
           "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
@@ -292,9 +293,9 @@
           "id": "science-1",
           "title": "Harnessing solid lipid nanoparticles to amplify the antioxidant and In vitro cytotoxic activity of green coffee bean extract",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04MkdXWVIxUnlfR181ZW1LTDdDQUQ2cFZBS0dEdWpidFFwOU4tQ1Y0OGNhZmZqSWVFSXhOY1M1am16NDNwb3ZSQ2dQNDN6dTZ3ck1nYW9GNDFhTHNXWkJV",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-75818-0",
           "summary": "",
-          "image": "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-026-70575-6/MediaObjects/41598_2026_70575_Fig1_HTML.png",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-75818-0/MediaObjects/41598_2026_75818_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-11-30T05:15:35+00:00",
           "category": "science",
@@ -304,9 +305,9 @@
           "id": "origin-1",
           "title": "RFINE launches KAFFIKA, a gluten-free cocoa extender from brewed coffee grounds",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNWDFWRnJaMXZjLThTUE9JUTJXd2NHQ0dXdFBLcHZ6WlQ2ZnRtS2p6Z1lBUW5Ec2RUbWF4ZGZrSXJwc181bDFPUnFoTThCbFVROVd0SjRpcHhPSFhaeV90aFNfSlU5ZHBhV3VKc3cwRjV4OXdCcmZ4cjBTOEcybGRESDNaQTZtNHphazdJRlgwQXh4SVA4WldvRXNQSVIyb3NZVFA4bC15amQzck9TNi0yZUFhNFpyUE5WaGw1OThZdG03MmZRRkZZRW1vRVF1NU9zLU80cnIwNXZPdzBlcFVEb0pZLTJVdjZTa3h0MWQxdVNmS3R1a1E",
+          "sourceUrl": "https://www.comunicaffe.com/atlantic-canadas-rfine-launches-kaffika-a-gluten-free-cocoa-extender-from-brewed-coffee-grounds-that-replaces-up-to-60-of-cocoa-powder/",
           "summary": "",
-          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/11/KAFFIKA%C2%AE-Scoop-Product-Image-w_o-Branding.jpg",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-30T09:16:09+00:00",
           "category": "origin",
@@ -316,7 +317,7 @@
           "id": "origin-2",
           "title": "Coffee futures rebound as real strengthens, Mexican growers protest against Nestlé with Claudia Sheinbaum's backing",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQTU5tcnljc21kdnFhU0lNTjFETFFNMHpNT3FCenlLd0RTeXk0dnNJQUFZSWFoZ21yWjZtb1RGRG9Fbk5fVXFzZ3ZkcERmTEVNVnJwSmd0RDc0X0paa3BrdV8wM0pQaG50MEgyQ1h0OVk5Rmhnei1VUFBSQzAxMVZyZ1FrNUtUdUJOdUtnVHFhX0w5ZU5sMmtobmNHa1V2dmcxeFRCMG9iWEZvVHNKNEp1YU9Cb1hfWDFNcGZiOWlwN080NXF2YXdPWWN0b043eWY4RG1kOW5lMHJva0Rk",
+          "sourceUrl": "https://www.comunicaffe.com/coffee-futures-rebound-as-real-strengthens-mexican-growers-protest-against-nestle-with-president-sheinbaums-backing/",
           "summary": "",
           "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
           "imageLocked": false,
@@ -384,11 +385,12 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS2FNcmVLSktNQUEzNm5Yb2QzeEg0TFJDTnhTYnZxZ0ZaOGUtV25IREd6VmpSR2NjZjd0Z20zc2ktX0ZGMFdqXzAzY1JEOVZocU5ubERsZ1NqOHpEcTBSbGpvRDItb1hDTlRfOUpmMkR1WVltREw0eWZ0RzdYSXU1QkhJc2NnMVQ0Ym5hLTR6X281Ylc0TmVKWHktNnczQzhfd3N0cWVMZmFZTzFhTWRYYzVXRDloelUwMUtxRUhPclFwWEhUNmhRd0o1SVdBSHhTRkE",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-12-01T00:16:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "science-2",
@@ -396,11 +398,12 @@
           "source": "Nature",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE00QUJGWUlESENnMnlRWXNlbTZ5MkZtcTY4NzhpSC01WHNnYXJsejB1VnJJUWVNajFOR0FYaTFxWmFJRmhpSDU4ZnhZVEtyQ1g0ZExNVWxLZzFqUQ",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-30T06:09:26+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "origin-1",
@@ -408,19 +411,20 @@
           "source": "European Coffee Trip",
           "sourceUrl": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9EZFBZb1psU2taOWdGY3I1ZDVMRmpUUGhjUEpVMGhNNE4zdjBIaENNOW9sVmtRVVZVeElodVJNdDU2SnVQTjE0X3NEdUVuemxCcllqTVQyc1Q2NWppSFJyX2RlY2xXVmJ4OGxfZWRSTWtOTG1mMzctU3MzS19SNjQ",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-30T06:25:08+00:00",
           "category": "origin",
-          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "origin-2",
           "title": "Hollywood Studios Café announces global franchise initiative",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTWFlZnB4UFpFeVVGQkZwZk5qTlNsam82U0FQNEdpUTE5c0tQZzF5SXRQZDlScUt4WkVXaVdmYktuVExlNjkxenRnTHRha19Lb1I3M3VWUWRYdXlzNlN0X3IzVlpYeG9ycjVUYkh1SThsT1JCblVXRVM3UmZ5Rmt5YXF4VkQwbENuVUVPMWRHREt2RDRqeC1aeXQtT2ZGN0lwZFdfVDE4RTlfTnZMSlZhTy1HenVXdk5PUHFvRTdNUVBIMjI2UFJjUXdIdGk2MEtHWkNZSkhoVjhuWVg0OGY2bWFn",
+          "sourceUrl": "https://www.comunicaffe.com/hollywood-studios-cafe-announces-global-franchise-initiative-bringing-hollywood-ai-and-premium-hospitality-to-the-world/",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/11/Hollywood-Studios-e1795779160661.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-26T23:32:07+00:00",
           "category": "origin",
@@ -496,9 +500,9 @@
           "id": "origin-1",
           "title": "Arabica coffee futures recover on Brazilian rain concerns, Robusta sinks to new three-year lows",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQeXRfem1yb3hTSFRzNkxUcTNpZ2UtQTRDQnh3bXR0NzhDSS1wbU1BQ0Z0VW02emFJUDBtWW5vdjNfczJYQXMxSDJJOHM0TThvZUcwWUF4ZEhYenRxQUtpNmhfRndzLWl6Mm9WTDcwS25EcHl0aHpKNVZteVhpYWhxd294RWdzSm5Gc0M5bGlpRExJU0NoMnBDQTQtYmd6X1M2RDBSb0cyek1rT3JHUnhHd1ZoTlNldWhYVGV0QVpEOFk",
+          "sourceUrl": "https://www.comunicaffe.com/arabica-coffee-futures-recover-on-brazilian-rain-concerns-robusta-sinks-to-new-three-year-lows/",
           "summary": "",
-          "image": "https://www.comunicaffe.com/wp-content/uploads/2021/10/Ice-Futures-logo-new-e1657147478325.jpg",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-26T13:02:09+00:00",
           "category": "origin",
@@ -508,7 +512,7 @@
           "id": "origin-2",
           "title": "Javvy Coffee expands functional lineup with new Girl Scout Cookie inspired protein coffee and creamer",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQLXp1S1RJUFVrX202bGVmMVdNblltUnBVN09YMVRFN3d2LUdLMzJqLVBLVGU5UXhtZVIxRXhNWDNrVy1DRDlMSWdTeDBXZV96UWtnMFBnTERKODBJRTlzZEtwUGVmY1FYVGtuOV9TRzVGTldCUmpjYXhfMzZ2YWQxRldhRWIyRzJCSW9SUkd1a1ZmWTM5Q1MyYnh1VUJCV1VPM1hHNnV3Vm9HNGk2RFVGMjJFdzdSUHF6TGRGTG9xNTZ3NEtZVW9aejVn",
+          "sourceUrl": "https://www.comunicaffe.com/javvy-coffee-expands-functional-lineup-with-new-girl-scout-cookie-inspired-protein-coffee-and-creamer/",
           "summary": "",
           "image": "https://www.comunicaffe.com/wp-content/uploads/2025/05/Javvy.jpg",
           "imageLocked": false,
@@ -522,11 +526,12 @@
           "source": "European Coffee Trip",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mX2xEeVJUajZHLXJFeklUdl9HYnl4RFdSdHZ4aDBYcDBwVHBmSW1xbVRyX2FHcWw2by1MNlFkMFpjUkl5LUE5b0xzejlmWHZ4S2NMWG1fUWhsUmxUR3ZqMQ",
           "summary": "",
-          "image": "https://europeancoffeetrip.com/wp-content/uploads/city-guides/cafes/36706/img_8130.jpeg",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-24T16:50:34+00:00",
           "category": "origin",
-          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -552,7 +557,7 @@
           "source": "Standart",
           "sourceUrl": "https://standartmag.com/blogs/journal/boquinha",
           "summary": "From surviving three wars in the Vidigal Favela of Rio de Janeiro, Brazil during the 1990s to becoming a ‘coffee celebrity’ among professional surfers like Pedro Scooby, Gabriel Medina, Marcos Sifu, and Marcelo Trekinho in 2025, coffee has opened doors for Daniel Martins that he ",
-          "image": "http://standartmag.com/cdn/shop/articles/BVE25_454_Thumb-web_9232583f-f26f-4f58-94ca-c6bafdd8ceb6.webp?v=1786967583&width=2048",
+          "image": "https://standartmag.com/cdn/shop/articles/BVE25_454_Thumb-web_9232583f-f26f-4f58-94ca-c6bafdd8ceb6.webp?v=1786967583&width=2048",
           "imageLocked": false,
           "publishedAt": "2026-11-28T10:58:36+00:00",
           "category": "industry",
@@ -562,9 +567,9 @@
           "id": "science-1",
           "title": "Your daily coffee may be changing your gut in surprising ways",
           "source": "Science Daily",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9IaTlTcy1PQlIwWnVLOTZodGJnU1hjU3lvS21qdFN2YkV4ZFlfbkZiTUZ0UzhuYnd6dFNtaHNBdmlRTDN6RThmNXRwZXNSQUFuZWttdnVGWlluQzFRSTJOOWkxWm5UVkdNWWJiNXh1RQ",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
           "imageLocked": false,
           "publishedAt": "2026-11-28T00:30:43+00:00",
           "category": "science",
@@ -586,9 +591,9 @@
           "id": "origin-1",
           "title": "Tokyo’s TurretCOFFEE brings an Earl Grey espresso latte to London for four days",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdG1CSUFaSGJaQ093Y3luN3kzaGpfWUM4RXc5enUzVFNKOFgyMXFLaWZCa2I1WTJ3UWZaa1R2VFRFXzJxUVRmY0xpc2RjRGRvb1VwUkFwV1RhNlhTWmhvVS1SaDN0SXB0R05ndU5LcW9UUEZqVjkzMUJNenVqdndwYWtCTW5vMHhFSy1uRHN3aTBXU21fRDhDSU5WYzd0TktZazlJWGhXNERhTUE",
+          "sourceUrl": "https://www.comunicaffe.com/tokyos-turretcoffee-brings-an-earl-grey-espresso-latte-to-london-for-four-days/",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/11/unnamed-87-1068x707.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-26T23:40:25+00:00",
           "category": "origin",
@@ -600,19 +605,20 @@
           "source": "European Coffee Trip",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5Ua2JqRlRwQWE0bzNJMVNVa0tJUFZ6WWRxMDJTbV82N2JhR0lESVIzNy1WMGZBamkxX1dqNzBNOXpSVWFnV255czd5cjhnWW1kOEFOX2FMTTlJTmthU1QtSg",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-26T19:50:28+00:00",
           "category": "origin",
-          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "origin-3",
           "title": "Julius Meinl enters Italy’s horeca coffee top 5 with its largest buying, now is looking at regional roasters with turnover €5 million to 50",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPazNwLVNGLWVCazBWWVRqUVRWaUVtY29MRVZyVW1QT0ctendWQmpHLWhkRGhjbENteXljUVNEandUejFrdlNvb2xoRDFSV3ZQOWpiaTNGTExDNnZ1OVVpOVA5VVFHMWxZQzFDSm5SZHJDLVZNbEVwM3JYR01WYzBnQmNFZk5LNlZJRlpZYWR6RWt4RVpKTHdzbzBub296dmFjSUNMMGQxbUJWZEt3VGNqdG9EaWpsdHE2akRHSHRvUQ",
+          "sourceUrl": "https://www.comunicaffe.com/julius-meinl-enters-italys-horeca-coffee-top-five-with-the-largest-acquisition-in-its-history/",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-26T15:50:39+00:00",
           "category": "origin",
@@ -624,11 +630,12 @@
           "source": "European Coffee Trip",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRU0l5Vnk3NndOUG81b3R5NTZlUk5yZkJEekZUM25FSHIxUGJNaXhCTkRvRDVEWHA0OHpFUnpBUW5GTkp4ekJtZ2FMOGxRWUFyVEZjUGRKTnFvTUNFb2h4ZElubEtXalho",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-26T13:19:33+00:00",
           "category": "origin",
-          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -842,11 +849,12 @@
           "source": "Serious Eats",
           "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BSFVKMFFjU21lZ1NfeVloRk9wTVlVN0Q1RFVCUkgtZWJrbzE2WFRpWDBya3lXb2ZIRzFydUhRMTVBamRBdHN3d1p0bFZ6U2M5OHBwemFQaXNDdmRMQnkya0JMNFEzOFIzbk5OZ3ljMFNKQTNSNGpMZHFhR1M5UQ",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-25T15:00:00+00:00",
           "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "reviews-2",
@@ -908,11 +916,12 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdkJ0QmZ4cG9GZWZGNHZ2Nkp4c19nVUdvUU1QRFk2WFd3SndvWHFPU1dZS0I1ZTVqaGU5b0dldEp6NEFPUG0wOXFHcExvTG0wZ1c5QUtDUklhZUpkUk16bUZVX0luQ09MUENRU01iWG1Ialo3QUJHbnFfRHJiVDBqUW93Vkg5TVNVQ2pPdG0zNzlLaXdrcUZxNGczbkdOd09rY2t3WFVndnhXdw",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-24T11:45:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "reviews-1",
@@ -920,23 +929,25 @@
           "source": "Gear Patrol",
           "sourceUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWlZvSExyaEMzNHRZWUdUbGpLTTEwUElVMUJ6aWlFZmlyY0t5NE53UVNuZkV0b1pHWHVHZm9Ub0lMR3hlcXdWc2RiRnVXMFlHYS1BN0NrS0UyZm9DZ19kdFNSLXNia2VLQWxhVGxoT2wwUk95RmpUNExnR0pBUG9GUTF5N3I",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-24T20:58:33+00:00",
           "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "reviews-2",
           "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
           "source": "Gear Patrol",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9JWmF5SUZHZXZwdkVaV0p2OGdfZWI2N1VKRnliNlJxWW1kNG5jeXFYQmJSSmVLbUpHRldPa2dyVkJYYlhvdVVoRzVjSzZPQ1lUWnVoMVdKZWRSSW45aEtVXzVBUHFMa0V4a1pLM0lfR3pSaElsVV9Ec2lCRUdmUQ",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-24T18:09:29+00:00",
           "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+          "coverNote": "article did not load: HTTP Error 403: Forbidden"
         }
       ]
     },
@@ -1144,9 +1155,9 @@
           "id": "science-1",
           "title": "Functional changes of testicular Sertoli cells induced by prenatal caffeine exposure and their mechanisms",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBJbjh6bW9ZNXJXbVNfbnFTSGhlbjhMZVQ0dnZnM3hwV3IyLUFETnZZNzF2azlONjNzT091UDFuSjdFSmJ3b2ZGZlhvcmQ4QjdtVktDdWEtRC1vNU5QZWRTeGlhWkhaOWpyRk5IV01lcGlGUQ",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-80744-2",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-65196-y/MediaObjects/41598_2026_65196_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-11-11T08:00:00+00:00",
           "category": "science",
@@ -1212,19 +1223,20 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdDNzSkdMOEpxMVQ1VDF0X3dLSFZkZk9sYV9kVUphVWxFTzh1Vm5TMUFnSWx3SEhfbVJBWXNoMnBObHUxWGtMUDIyOEpOb1RLRC1sVHNwTWlVclV3aGUxdjZRNFJpRUd2NzA4R2haNVA0WU1aV0lQdy1oV3hwMFJtMDRnclhQakpQT00wdlI0a3BSSzJZS2MwUXJlSEJwd094OW5VcnRNdjRaSXBrbFIxSUFrVnhNRS1zQ21QQXdFcTJVbU0",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-20T00:39:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "science-2",
           "title": "Bicarbonates extracted from coffee silverskin biochars remediate bacteria from contaminated water",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4wOWhLMmpfRzlFQk5ycUVDR2lkQmdYdjJTcTU0eVNyb0FaaTZuYXRQWE55OGVZVEZkOEJEc29hckFhRkxuMkFRVTVqTXhETTF6UTJfZS1Qd0h4aks0XzRmeXlfNno",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-74224-w",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-49165-z/MediaObjects/41598_2026_49165_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-11-19T13:14:09+00:00",
           "category": "science",
@@ -1266,7 +1278,7 @@
           "source": "Barista Magazine",
           "sourceUrl": "https://www.baristamagazine.com/frozen-hot-chocolate-is-having-its-moment/",
           "summary": "Sometimes, the most comforting drink is the coolest. BY DELILAH L. MORRIS FOR BARISTA MAGAZINE Featured photo by Patrick Fore What to know: In areas experiencing warmer autumns and winters, cafés are seeing customers looking [...] The post Frozen Hot Chocolate Is Having Its Momen",
-          "image": "image/carosal/cafe-scene-6887.jpg",
+          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/11/frozen-hot-choclolate-photo-1-11.19.2026.png",
           "imageLocked": false,
           "publishedAt": "2026-11-19T15:00:00+00:00",
           "category": "industry",
@@ -1276,9 +1288,9 @@
           "id": "science-1",
           "title": "Bicarbonates extracted from coffee silverskin biochars remediate bacteria from contaminated water",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA2alBqYWVVTWFzdG9WUTFNX1BBcTFzNmVBVU9XVXZ1ZG42Ny1iblZXd2h5Q000YjFGYTg2dFYxUnp6X2JhWi0tRkVtQ18ta2tTa0FCZHN0U2hSUFRsM0VJ",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-74224-w",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-49165-z/MediaObjects/41598_2026_49165_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-11-19T13:14:09+00:00",
           "category": "science",
@@ -1290,11 +1302,12 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQcEk3ZVktbTZtcVNoT211OHVGX1psSlJVWDJBaEltVEFJdVk3MEpwQ2lOX1NPc2Q4UXBYZXltanZLZlhTRVZUWmljS3B1RXlFUzZmTS16NWVYLWF1Y2pqLTlRdWhRV0YzQWlneDhTY1dCN2V4b3JEa21uWnV2aGdJMml4bFF1NVk4RFFsUVlpMHZMOXFFTEZTMHA0eXk5SWJPSDBOZGMzaG5sQnpxVW5hQndWQ2JfZw",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-18T18:17:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "reviews-1",
@@ -1302,11 +1315,12 @@
           "source": "Serious Eats",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xMjdja3V5d0ZBbEp0dWZIaHR3dDAxT0ZqeXFDODJ6Y0k2RDNPUGxMYnhmM0pCWlFZbjRDMnl1T0hnVG81cVQyM3hoYXJSNjhaeUJPYk8xcFU1ZThpSElOWlFaSExPWFZRMTRJVkFUSlk1Q0tFTUxvSkdR",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-19T16:00:00+00:00",
           "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "reviews-2",
@@ -1314,11 +1328,12 @@
           "source": "Serious Eats",
           "sourceUrl": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41YXNmY3hDUFg0eHlzTGdTQVFBWG5LNElCdWFTbktBLWxTbElVWnJGbFN1OWU3OFljUTltdFVhMlBQaURzQUVIdEc3NUFWemVYeU5sVnlVdDdvbnZuWUU5b2hxVVZQT1IwMUdoRFpsUE5INXo1VlE",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-17T08:00:00+00:00",
           "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -1368,7 +1383,7 @@
           "source": "Sprudge",
           "sourceUrl": "https://sprudge.com/rotterdams-a-matter-of-concrete-just-released-their-own-hi-fi-speaker-1626371.html",
           "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The AMOC-FFF-01 is limited to an initial run of just 10.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/a.m.o.c.-×-fff-5.jpg",
+          "image": "https://sprudge.com/wp-content/uploads/2026/11/sourceos_website_sourceos-coffee-copy-527x703.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-18T16:00:22+00:00",
           "category": "industry",
@@ -1378,9 +1393,9 @@
           "id": "science-1",
           "title": "Coffee saucer grading system: a novel method for stratifying corneal trauma in the International Globe and Adnexal Trauma Epidemiology Study (IGATES) registry",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBaOHJFXzRFN2I1b2hJUGw5TzFZTEVkNXJLWGp1UF9lQzNiX3B6TVNCVWRUTUtvYjF4RDZ1OTVtc3IwaFVtYUc4dDlSTk9GTWlTdUNSMTBrQVE5YXBZcWRz",
+          "sourceUrl": "https://doi.org/10.1038/s41433-026-05010-1",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41433-026-05010-1/MediaObjects/41433_2026_5010_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-11-18T16:30:45+00:00",
           "category": "science",
@@ -1392,11 +1407,12 @@
           "source": "Serious Eats",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9hcGZad0s3VmU2YzZmUGJQTzNJQ0FsTS03TDk2SXY5M29DcDlzMmRIV0F0U01FY1MyYmFIcUQxQWlmZWRiWkdLZkFqUEg3clJyVnplc1o3WEQzT0l0MWRwMFB2cW9FdlVKNXc",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-18T17:00:00+00:00",
           "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -1478,11 +1494,12 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVk9CbjhLMEZKeEc4Nnh3Wl9hSzVOMTV2UmVvdk5YYXlsZ19OQ2ozZ1BfQkxZYjRkUkYyYVNqcTBVX1h3bmJlaF9pWk1VeXZoZ0J5eGdEUzY1ZTlDQjltYTJvX1drbXh3alk1MWVHOUhlOTZkd2FVbVphaWx4R2NhV0psaE1naTdOdWxjT2JiNmZrTnFlLWFJUTFaVFFGaUktV01qZEtaVVlHX1BPWFhFSHpUNDNJZlpqbzZwc01B",
           "summary": "",
-          "image": "https://www.news-medical.net/image-handler/ts/20261116072451/ri/1350/src/images/news/ImageForNews_851785_17948750887881066.jpg",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-17T00:37:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "science-2",
@@ -1532,7 +1549,7 @@
           "source": "Barista Magazine",
           "sourceUrl": "https://www.baristamagazine.com/bean-less-in-berlin-lupine-coffee-gets-its-second-win/",
           "summary": "A German coffee substitute with roots reaching back to 1897 is brewing a comeback, and a U.S. brand is carrying it across the Atlantic. BY BHAVI PATEL BARISTA MAGAZINE ONLINE Featured photo courtesy of Kein [...] The post Bean-less in Berlin: Lupine Coffee Gets Its Second Win app",
-          "image": "image/carosal/cafe-scene-6887.jpg",
+          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/11/Lupine-coffee-featured-image-11.16.2026.webp",
           "imageLocked": false,
           "publishedAt": "2026-11-16T15:00:00+00:00",
           "category": "industry",
@@ -1618,11 +1635,12 @@
           "source": "Coffee Talk",
           "sourceUrl": "https://coffeetalk.com/daily-dose/announcements/11-2026/111322/",
           "summary": "Verena Street Coffee Co. launches its longest holiday sale, offering up to 40% off online coffee purchases from November 10 to 30, 2026. The post Verena Street Coffee Launches Its Longest Black Friday Sale Yet With “Buy More, Save More” Savings Up to 40% Off appeared first on Cof",
-          "image": "https://coffeetalk.com/wp-content/plugins/add-as-preferred-source/public/images/light/google-preferred-source-button.png",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-12T20:02:11+00:00",
           "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
+          "categoryLabel": "Coffee Industry News & Trade Journals",
+          "coverNote": "too small 338x107"
         },
         {
           "id": "industry-3",
@@ -1640,9 +1658,9 @@
           "id": "science-1",
           "title": "Tunable surface functionalities in coffee-waste–derived carbon enable high-capacity antibiotic adsorption",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8ybFFYc0ZTSWJ5cEppVndWek1Ob1lKUmVUVHZldTNIN1p5S25fdS1JVE5HVUY5M1ZQNXJ2bEdxeXpoNk84cUhZcGp1UlJSY09vS1JXVEh4UjVEeVprOFI4",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-80476-3",
           "summary": "",
-          "image": "https://ars.els-cdn.com/content/image/1-s2.0-S2772416625003778-ga1.jpg",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-51191-w/MediaObjects/41598_2026_51191_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-11-15T16:10:42+00:00",
           "category": "science",
@@ -1652,9 +1670,9 @@
           "id": "science-2",
           "title": "Coffee Doesn't Just Help You Poop. It May Change The Physiology in Your Gut.",
           "source": "ScienceAlert",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNVmhtd2p0bWxYZ2wtV3ZkMm9xQ0pMUlRvSVBBMjFvX3pVTl9oM1dJTTY4dDNZbXlWUXU3Y1hqVE00X1l5azVINVhlWkNuV1EtZGR4Q3NHYkdONW4zdnVhdWdWb2g5RkVJeUJ5R2dIQTNWTGZCUTR6NUZSNFB4QnM2YlhwTjNSSUFiZ01jTFFrRmFzSXllcmtLWHRSczMtYWhDbndnZw",
+          "sourceUrl": "https://www.sciencealert.com/coffee-doesnt-just-help-you-poop-it-may-change-the-physiology-in-your-gut",
           "summary": "",
-          "image": "https://www.sciencealert.com/images/2026/11/GettyImages-540712457-2560x1440-1-1536x864.jpg",
+          "image": "https://www.sciencealert.com/images/2026/11/GettyImages-540712457-2560x1440-1-1200x675.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-15T02:02:20+00:00",
           "category": "science",
@@ -1740,11 +1758,12 @@
           "source": "Science Daily",
           "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YMnVWX21MTVpXMkFoM0RFVHpuenBrazVyUjMtVklxRTFJNU9Wd3BmbFFwSDhFWE1hSjhqbUhsbVZtTlZtcWEwWmRCT1FCQmZwZ2xKUktMSklNNldDOHp3WjhPRXMycHZGdEJMallB",
           "summary": "",
-          "image": "https://www.sciencedaily.com/images/1920/used-cone-coffee-filter.webp",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-14T11:44:21+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -1818,11 +1837,12 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc05iVjJ0YW5MMWlkN1JzazhFeU5IRzZUSjhKclE1QzVXdHVVM042anNFX1M0V3VSWUNDZm9hNlN4VVBPeTNKSUQtUDFtcTVvZV9Cc1ItOV9vVEk4aEZZU01yYU8tNGEyaE5aaUZrNklLWFZLNVVjRklWcEp3bHRRMnc1VWVxdW5oRHB4SWFyZlBWRWY5V0ZVU2p6d3lZbmpJbkdqZldPNkdJcGc4ckpYODhPM3ZsenRVck1Fbw",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-08T23:59:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -1882,13 +1902,14 @@
           "id": "science-1",
           "title": "Pumpkin seed protein puts a twist on nondairy coffee creamer",
           "source": "Phys.org",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9OUXBJUzkwMlFWM01pMWhGemhpTDVVOU0zQ1BtSUNjdmY4MVlPV3JMRWczTi14dWpYekE3LVQ3R1NXMkxvT3drajNOX0VwbWx1VWpyQVFRejdJOFQwRjN5SURUYllFWGdRWUljOWtmNThvZXdzeDBVSFlnNA",
+          "sourceUrl": "https://phys.org/news/2026-11-pumpkin-seed-protein-nondairy-coffee.html",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-12T17:20:10+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "publisher refused (404); too small 320x320"
         },
         {
           "id": "science-2",
@@ -1896,11 +1917,12 @@
           "source": "ScienceAlert",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaU84RUhfNnFla3FodUV3TUhRWVc5RjczUWM5dk41aG5LWURnem1BMG1VX0pndldYYVdDTVltZWs0QTB3R0QyamM3Rjc5R1J1VlhPRlZjSVlwbmhpWndzYWpqRlczTHJRMWNqZ0JpNHI4NG4tVnFDNGxZeG5Ra0k0c0pKOE15NHlXZ09JUVRhZXdZcU1sTnplSFRkQklMMzZGMXhmUkd2WnVwMXRpaTdQazBmYw",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-12T16:04:36+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -1958,7 +1980,7 @@
           "source": "Fresh Cup",
           "sourceUrl": "https://freshcup.com/specialty-robusta-and-mastering-seasonal-launches-w-gabriel-shohet-of-black-sheep-coffee/",
           "summary": "Black Sheep Coffee’s co-founder on believing in robusta, launching seasonal drinks with conviction, and why opening-day influencer hype is a waste of money. The post Specialty Robusta and Mastering Seasonal Launches w/ Gabriel Shohet of Black Sheep Coffee appeared first on Fresh ",
-          "image": "https://freshcup.com/wp-content/uploads/2026/11/Website-header-·-1P-text-behind@1x-1024x637.png",
+          "image": "https://freshcup.com/wp-content/uploads/2026/08/Coffee-Think-Tank-Website-Graphic-7-1-1-584x344.png",
           "imageLocked": false,
           "publishedAt": "2026-11-11T13:10:00+00:00",
           "category": "industry",
@@ -1982,11 +2004,12 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeTNsZFBpNndNbzgzTXlFOXVnaG1ZQWl5ZXdwRzh2aFdldWJPQmZvcEZBWmR6LTdITDFMWTNvNHAtWGdGeUVqU3N4aFFPckhhVnRmY05QWEgzYW5FWkZBczJxU2VxaWFJNTlXdll1TmJ6SUVDdVhPTWNLSXJyV0RiaUZocHRuZE4zMHFrOE9OMjB5b2szMThaLUlUYndrRjhpa2d2R3Vkc1RUMTVCT2h3ckt1Z2JnZkFNTlBQbDRBOU5RWU51d0ZUU0M0eHFHTlR6NFo0",
           "summary": "",
-          "image": "https://www.news-medical.net/image-handler/ts/20261109105226/ri/1350/src/images/news/ImageForNews_851109_17942827401173897.jpg",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-10T03:53:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "science-2",
@@ -1994,11 +2017,12 @@
           "source": "Science Daily",
           "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EcTNBeHRZcFlpS3k0amlXTmVVRWpUeFh3TlpvdFZDcWJNV0IzWjNCS3gwQXFvd0JIaFR6U0J1WmdBc3pFZDFLUGRNM18tRWdSUWgxbDJMSVBRQ05aRklwdVNZMWlGSkxKdEpuSDlISQ",
           "summary": "",
-          "image": "https://www.sciencedaily.com/images/1920/boy-tasting-bitter-coffee.webp",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-09T23:21:03+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -2080,19 +2104,20 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1FhdkhsTjR3YVhyR29VSU9GU1M1NlI1MmsyS2hSNDlmU3V1ZEdwN3Fpc2Z4VVF1U2RxWFExREcyeDFuQkFMODU3enNuZVBXb2hiUXBlNGNES19PaVpieFdoOFlLYWpfaVRlWTZtZVhFNDY4dUZJaHUtemZiSTdlcUEyM0NvNHZpcEdQYkpXd0JOOWl5bzZjbVhfWTVXLWhrNmRlNll4T1M4eDcwcjB4NFdSeUVVY3lBT0w4",
           "summary": "",
-          "image": "https://www.news-medical.net/images/tags/TagImage-3350-45296020985300933406-125x110.jpg",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-10T16:11:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "science-2",
           "title": "Coffee appears to change how the gut functions",
           "source": "Medical Xpress",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE9LQldtUmJaSHVvWm9Wa1J2MkZ6NGUtUUFYN3J4X1VpeVpVVEtlOExQeXZpUU1yVlhDVmpJczU1R3pjd3dNd2pUZDZjejdfS21MRjJHdm91YkJ0VFBtOWl4NU1KdDZGcTh4OHRVYXlyY280QQ",
+          "sourceUrl": "https://medicalxpress.com/news/2026-11-coffee-gut-functions.html",
           "summary": "",
-          "image": "https://scx1.b-cdn.net/csz/news/800a/2026/drink-coffee.jpg",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/drink-coffee.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-10T14:00:02+00:00",
           "category": "science",
@@ -2158,19 +2183,20 @@
           "source": "Science Daily",
           "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEcy1UMkNvN1RNY05iRVVHQ1AxT1U2eGRFMkVVVVhjRnRsak04bUpVWnFjZXVmNlBXeTRyZFhWVTdxVUlYTzlONGFIV0pjcVpLeDRtY25kMFVZTmRiM1RneHJObkhZNVNFTTFkY3d3",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-09T23:21:03+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         },
         {
           "id": "science-2",
           "title": "Probabilistic health risk assessment of caffeine intake from milk tea among college students in Wuhan, China by Monte Carlo simulation",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdldYZnEwTk9JeGxNZGRfMF9qam5xT1NwamkxSlEyX0dZMFktZzF5NFRnem4tVnV4RnlYVk9EOUFwdk00U0kwVzBtR2hzcnBZWExQaEU4SmdJN00wNWVZ",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-75010-4",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-75010-4/MediaObjects/41598_2026_75010_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-11-09T15:32:28+00:00",
           "category": "science",
@@ -2236,11 +2262,12 @@
           "source": "Serious Eats",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5IRl8yeFdLQVVOTzRMS0tzZGlLOTY4eUZBVWQ1VEhqQkhIUEwwd2JaX2JFWC1qRlA4c0tURVlEbVRLVkxMdzI4dGY2RnNqM1VRdTRoazVodTRIcXpEc3dkNXZLSjhnenNGTEE",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-05T08:00:00+00:00",
           "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -2288,9 +2315,9 @@
           "id": "science-1",
           "title": "Drinking 2–3 cups of coffee a day linked to dramatically lower dementia risk",
           "source": "Science Daily",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ZSW9neWwwRFlrOXlydDR4YlhtLVdNdVVBMjMzV1B5MU55TTFFTjhUTUFWXzJfckJQYXFuemVyTFpDM2pYcEY5UkF3LXpEeGh5RjNreExkNUZmMmU0aW8xTGpVM1lQWFppUTZNVzdpMA",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261105224550.htm",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://www.sciencedaily.com/images/1920/happy-elderly-man-coffee.webp",
           "imageLocked": false,
           "publishedAt": "2026-11-07T10:17:08+00:00",
           "category": "science",
@@ -2446,11 +2473,12 @@
           "source": "News-Medical",
           "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcUhGdXd0NnB5NWpyamVicFJpQ0R3SDRZS2pyRWFpUmItOFd3Rjg5QXpMcVFZMFpvMS1LeFAxM1hva08zLXpUa2JpMDQtWS1VeGNDTGNEbVpWUzFqX1J2TmRsbThEbExRbUNNSkxmaVlpSWY3V04yQWxFX1hSVmJfY1F2ems1RHoyNk9RUjNURm5zR282dkZITi0tcjFST094eEgxaHlIR29lZXh5MnRHbEpJV2RmQlktNkMw",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-05T00:43:00+00:00",
           "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
+          "categoryLabel": "Coffee Science & Technical",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -2498,9 +2526,9 @@
           "id": "science-1",
           "title": "How your brain learned to love coffee, chocolate, fat and sugar",
           "source": "Medical Xpress",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVXZ0VGlFckRDaGxWaUxKUE0xTXRidXVfd0NueWhKOXVzVm9EOEY4YjJqRnR6Q0RORWctTjlMQk42R2M5UFNPRmpHa1dxWXVuUlRjY2FfcVBsbThmRkhqZFU3SEZRVXB0c29faXlqR2dYb3BzcWpzNHlFQ0V3bWJ2akp3",
+          "sourceUrl": "https://medicalxpress.com/news/2026-11-brain-coffee-chocolate-fat-sugar.html",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2023/coffee.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-04T18:00:13+00:00",
           "category": "science",
@@ -2524,11 +2552,12 @@
           "source": "Serious Eats",
           "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTUc3SG9FcmN0djgzRXJTQ2NVQ3RFT3R4MkRZZjhiZXhWQ1o2UVl3cTFCRkdVcHdUT1FwWlp6S1FPSDFtZmR1ZVk5V1EtU05kSHlqR0FDQ0VPd1ROWlZhRzB5OFZOa2VQMzN2RGl0UXdNY1BDV1ZrME5NRFl0U0Jpdm1aMFVyX0dlN0JGcVFR",
           "summary": "",
-          "image": "https://lh3.googleusercontent.com/J6_coFbogxhRI9iM864NL_liGXvsQp2AupsKei7z0cNNfDvGUmWUy20nuUhkREQyrpY4bEeIBuc=s0-w300",
+          "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-04T12:00:00+00:00",
           "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     },
@@ -2608,9 +2637,9 @@
           "id": "science-1",
           "title": "Integrated coffee husk biochar and NPSB fertilizer improve bread wheat productivity in acidic soils",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFAyVEMyTF9tVEVEU1h2cGIyZGlrVUtHaEJrQWh1THlnSVlNVGxmZUsyX2hTRGdJZ3M1QVRVTDZ3Z3FJbWJXalp3N21WNmVpQWJKSndRQ1hGN0dDQmp5ZnpCbFc0M18",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-78281-z",
           "summary": "",
-          "image": "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-026-59590-9/MediaObjects/41598_2026_59590_Fig1_HTML.png",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-67517-7/MediaObjects/41598_2026_67517_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-11-02T23:29:20+00:00",
           "category": "science",
@@ -2620,9 +2649,9 @@
           "id": "science-2",
           "title": "Caffeine-related exposure and dry eye disease: a systematic review and meta-analysis of epidemiological associations and tear-related outcomes",
           "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE05bnJpREtHQ241TURyMndNbTlQN244MXcybWJFQ05hQURhcTVjX2o1NVBNZmN4cFU3YUV5OWpveTNpRkRPMHZFMTlqSVd6V0pzSHZvTTgzZzhHRk1EcTJjZjFkRjA",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-76859-1",
           "summary": "",
-          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKv_TV6ml16lq71H0gWK0nMZq5PrAeDFluN9ujcyMSKTiCwChI0PGfOIwG&s=10",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41398-025-03668-x/MediaObjects/41398_2025_3668_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-10-30T20:15:51+00:00",
           "category": "science",

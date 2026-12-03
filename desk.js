@@ -5,33 +5,9 @@
 
   var SITE = "https://fourthwavecoffee.org";
   var PAGE_SIZE = 12;
-  var LOCAL_PHOTOS = [
-    "image/carosal/cafe-scene-6887.jpg",
-    "image/carosal/cafe-scene-7252.jpg",
-    "image/carosal/cafe-scene-7378.jpg",
-    "image/carosal/cafe-scene-7439.jpg",
-    "image/carosal/cafe-scene-7473.jpg",
-    "image/carosal/cafe-scene-7623.jpg",
-    "image/carosal/cafe-scene-7717.jpg",
-    "image/carosal/cafe-scene-8167.png",
-    "image/carosal/cafe-scene-8168.png",
-    "image/carosal/cafe-scene-8174.png",
-    "image/carosal/cafe-scene-8186.png",
-    "image/carosal/cafe-scene-8187.png",
-    "image/carosal/cafe-scene-8188.png",
-    "image/carosal/cafe-scene-8190.png",
-    "image/carosal/cafe-scene-8192.png",
-    "image/carosal/cafe-scene-8198.png",
-    "image/carosal/cafe-scene-8204.png",
-    "image/carosal/cafe-scene-8205.png",
-  ];
-  var FALLBACK = {
-    industry: LOCAL_PHOTOS[0],
-    science: LOCAL_PHOTOS[1],
-    reviews: LOCAL_PHOTOS[3],
-    origin: LOCAL_PHOTOS[2],
-    editorial: LOCAL_PHOTOS[7],
-  };
+  // Article cards never borrow the site's stock photos (owner 2026-12-03): no photo shows the category text.
+  // Only our own editorial keeps one house photo when it has no hero.
+  var EDITORIAL_FALLBACK = "image/carosal/cafe-scene-8167.png";
   var CATS = [
     { id: "all", label: "All" },
     { id: "editorial", label: "Editorial" },
@@ -165,34 +141,10 @@
       .replace(/^\.\.\//, "");
   }
 
-  function takeLocal(used) {
-    used = used || {};
-    var i;
-    for (i = 0; i < LOCAL_PHOTOS.length; i++) {
-      var p = LOCAL_PHOTOS[i];
-      var k = photoKey(p);
-      if (!used[k]) {
-        used[k] = true;
-        return prefix() + p;
-      }
-    }
-    return "";
-  }
-
-  function imgSrc(url, cat, used) {
+  function imgSrc(url) {
     var raw = String(url || "");
-    if (raw.indexOf("image/") === 0) {
-      var loc = prefix() + raw;
-      if (used) used[photoKey(raw)] = true;
-      return loc;
-    }
-    if (raw) {
-      if (used) used[photoKey(raw)] = true;
-      return raw;
-    }
-    if (used) return takeLocal(used) || prefix() + (FALLBACK[cat] || FALLBACK.editorial);
-    var fb = FALLBACK[cat] || FALLBACK.editorial;
-    return prefix() + fb;
+    if (raw.indexOf("image/") === 0) return prefix() + raw;
+    return raw || prefix() + EDITORIAL_FALLBACK;
   }
 
   var Desk = {
@@ -464,7 +416,7 @@
       if (slides.length) {
         var slidesHtml = slides
           .map(function (s, n) {
-            var src = imgSrc(s.url, "editorial");
+            var src = imgSrc(s.url);
             return (
               '<div class="ed-hero-slide' +
               (n === 0 ? " is-on" : "") +
@@ -678,14 +630,6 @@
         img.src = img.dataset.proxy;
         return;
       }
-      var used = Desk.usedPhotos || {};
-      var next = takeLocal(used);
-      Desk.usedPhotos = used;
-      if (next && String(img.src).indexOf(next) === -1) {
-        img.src = next;
-        img.removeAttribute("data-proxy");
-        return;
-      }
       var wrap = img.parentElement;
       img.remove();
       var f = document.createElement("div");
@@ -713,7 +657,7 @@
           src = prefix() + raw;
         }
       }
-      if (!src) src = takeLocal(usedImages);
+      if (!src && internal) src = prefix() + EDITORIAL_FALLBACK;
       var proxy = proxyUrl(src && /^https?:/i.test(src) ? src : "");
       var href = it.sourceUrl || "#";
       if (internal && it.publishDate) href = prefix() + permalinkPath(it.publishDate);
@@ -779,7 +723,6 @@
         var hk = photoKey(heroImg.getAttribute("src") || "");
         if (hk) used[hk] = true;
       }
-      Desk.usedPhotos = used;
       grid.innerHTML = slice.map(function (it) {
         return Desk.cardHtml(it, used);
       }).join("");
