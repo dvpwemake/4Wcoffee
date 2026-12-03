@@ -60,13 +60,14 @@
       "source": "Nature",
       "sourceUrl": "https://doi.org/10.1038/s41598-026-83168-0",
       "summary": "",
-      "image": "",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3U9I0vw1O2BbH7nWqAr0Id2545fuFO8lgT_U_89SnMtEVt94ZpMHC4N8&s=10",
       "publishedAt": "2026-12-03T07:55:41+00:00",
       "category": "science",
       "categoryLabel": "Coffee Science & Technical",
       "id": "science-1",
       "rank": 5,
-      "coverNote": "no image on the article"
+      "coverNote": "no image on the article",
+      "imageLocked": true
     },
     {
       "title": "Best Espresso Gifts Under $50 for 2026",
@@ -162,13 +163,14 @@
         "source": "Nature",
         "sourceUrl": "https://doi.org/10.1038/s41598-026-83168-0",
         "summary": "",
-        "image": "",
+        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3U9I0vw1O2BbH7nWqAr0Id2545fuFO8lgT_U_89SnMtEVt94ZpMHC4N8&s=10",
         "publishedAt": "2026-12-03T07:55:41+00:00",
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
         "id": "science-1",
         "rank": 5,
-        "coverNote": "no image on the article"
+        "coverNote": "no image on the article",
+        "imageLocked": true
       }
     ],
     "reviews": [
@@ -252,245 +254,6 @@
       "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQM0pTT1lxNlcwS29Uc1dTekNURlZoQS1HUHpJdjBfaFdyVEN1T2pFRmFjc1Rid21XYVFCcHJQZzhCdzN0bDlCeHA0a3BncllyMEd5bXEtZ1k1V2NqQWl0Q2VYSVZ6TE9WSEN0YUJwSHdpYTZ3QXZlUWltb2Vab1BxWEo2REFJZkNmR1gtSXJIdXpCUGxibkZ5b3hJMi01VklyM2xPbXRMOUN6dGxNRG5fMWc5M3JGU29IcGl4NnplTGhhQ2ZDMGNJb21WS3V6Q3MxdVotVmk3NVI",
       "title": "Sydney Store - Vevey, Switzerland",
       "deletedAt": "2026-11-27T23:56:17.458Z"
-    }
-  ],
-  "log": [
-    {
-      "ok": true,
-      "source": "Sprudge",
-      "n": 30,
-      "url": "https://sprudge.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Daily Coffee News",
-      "n": 30,
-      "url": "https://dailycoffeenews.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Perfect Daily Grind",
-      "n": 30,
-      "url": "https://perfectdailygrind.com/feed"
-    },
-    {
-      "ok": false,
-      "source": "Roast Magazine",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://roastmagazine.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Standart",
-      "n": 2,
-      "url": "https://standartmag.com/blogs/journal.atom"
-    },
-    {
-      "ok": false,
-      "source": "Barista Magazine",
-      "error": "<urlopen error timed out>",
-      "url": "https://www.baristamagazine.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Fresh Cup",
-      "n": 30,
-      "url": "https://freshcup.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Talk",
-      "n": 30,
-      "url": "https://www.coffeetalk.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Barista Hustle",
-      "n": 30,
-      "url": "https://www.baristahustle.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Ad Astra",
-      "n": 30,
-      "url": "https://coffeeadastra.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Scott Rao",
-      "n": 0,
-      "url": "https://www.scottrao.com/blog?format=rss"
-    },
-    {
-      "ok": false,
-      "source": "Jim Seven",
-      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
-      "url": "https://www.jimseven.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "World Coffee Research",
-      "n": 0,
-      "url": "https://worldcoffeeresearch.org/news/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Nature",
-      "n": 42,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "News-Medical",
-      "n": 56,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Medical Xpress",
-      "n": 11,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Phys.org",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "The Conversation",
-      "n": 34,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "ScienceDaily",
-      "n": 12,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "ScienceAlert",
-      "n": 9,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Review",
-      "n": 30,
-      "url": "https://www.coffeereview.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "CoffeeGeek",
-      "n": 30,
-      "url": "https://coffeegeek.com/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Home-Barista",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://www.home-barista.com/rss.xml"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Chronicler",
-      "n": 30,
-      "url": "https://coffeechronicler.com/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Espresso My Espresso",
-      "error": "disabled: 403 for every client tried (checked 2026-10-06)",
-      "url": "https://espressomyespresso.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Serious Eats",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Gear Patrol",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": false,
-      "source": "SCA News",
-      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
-      "url": "https://scanews.coffee/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Sweet Maria's",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://www.sweetmarias.com/blog/feed"
-    },
-    {
-      "ok": true,
-      "source": "Perfect Daily Grind Origins",
-      "n": 30,
-      "url": "https://perfectdailygrind.com/category/origins/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Cafe Imports",
-      "n": 0,
-      "url": "https://cafeimports.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "European Coffee Trip",
-      "n": 6,
-      "url": "https://europeancoffeetrip.com/feed/",
-      "via": "google-news",
-      "directError": "HTTP Error 403: Forbidden"
-    },
-    {
-      "ok": true,
-      "source": "Not a Barista",
-      "n": 30,
-      "url": "https://notabarista.org/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Comunicaffe",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Fairtrade",
-      "n": 10,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "International Coffee Organization",
-      "n": 16,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Specialty Coffee Association",
-      "n": 3,
-      "url": "google-news",
-      "via": "google-news"
     }
   ]
 }
