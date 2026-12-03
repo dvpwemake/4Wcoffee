@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-01",
+      "scannedAt": "2026-12-03T22:22:05.972Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-01",
+          "rank": 0,
+          "title": "Beyond the Cup, Beneath the Margin",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "From Chiapas to nanoparticle labs, coffee stretches past the café.",
+          "image": "https://coffeetalk.com/wp-content/uploads/createasea-PR3vCkCpJIg-unsplash-scaled.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-01.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-01"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-03T17-19-49",
       "scannedAt": "2026-12-03T17:19:49.351203+00:00",
       "items": [
@@ -2774,84 +2794,6 @@
           "publishedAt": "2026-11-02T04:55:31+00:00",
           "category": "reviews",
           "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-01T19-43-06",
-      "scannedAt": "2026-11-01T19:43:06.963976+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "What Coffee Pairs Well With Leftover Halloween Candy?",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/what-coffee-pairs-well-with-leftover-halloween-candy-1535407.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/equator-concepcion-huista-sprudge-roasters-village-copy.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-01T13:00:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Coffee Warehouse Stockpiles Are Low, Keeping Futures High",
-          "source": "Fresh Cup",
-          "sourceUrl": "https://freshcup.com/need-a-headline/",
-          "summary": "Brazil’s bumper coffee harvest was forecast to ease global prices, which hit record highs last year. However, futures prices remain elevated. As Cole Martin reports for Bloomberg, this can partly be put down to low stockpiles at warehouses monitored by the Intercontinental Exchan",
-          "image": "https://freshcup.com/wp-content/uploads/2026/10/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-22.png",
-          "imageLocked": false,
-          "publishedAt": "2026-10-29T12:08:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "You Can Have Exactly One Cigarette With Your Espresso Martini (It’s Fine)",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/you-can-have-exactly-one-cigarette-with-your-espresso-martini-its-fine-1527696.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A bar in Washington DC lets you order one cigarette with your espresso martini.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/smoking-espresso-martini.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-29T12:00:07+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Why temperature tracking is now important for baristas",
-          "source": "Perfect Daily Grind",
-          "sourceUrl": "https://perfectdailygrind.com/2026/10/coffee-temperature-tracking-baristas/",
-          "summary": "As more baristas treat temperature as a variable worth managing, tools built to support that shift will likely keep multiplying. What began as a competition habit is becoming a broader service standard, where understanding a coffee's full temperature arc, not just its first sip, ",
-          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/10/08_09_Article__PDG-EN-FB-post.png",
-          "imageLocked": false,
-          "publishedAt": "2026-10-29T06:46:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-5",
-          "title": "Family-Owned Business Brings $400 Million Antitrust Lawsuit Against Keurig, Alleging Stifled Competition in the Single-Serve Coffee Pod Market",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/10-2026/111237/",
-          "summary": "Rogers Family Company has filed a $400 million antitrust lawsuit against Keurig, alleging anti-competitive practices related to single-serve coffee pods. The post Family-Owned Business Brings $400 Million Antitrust Lawsuit Against Keurig, Alleging Stifled Competition in the Singl",
-          "image": "https://coffeetalk.com/wp-content/uploads/cabri-caldwell-1LMMDLlSpHg-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-28T19:52:47+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-6",
-          "title": "A Lower Brazilian Real and Increased Exports Continue to Push Coffee Prices Down",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/10-2026/111235/",
-          "summary": "Coffee prices drop as Brazilian exports surge and weather conditions improve, raising concerns over future supply and market stability. The post A Lower Brazilian Real and Increased Exports Continue to Push Coffee Prices Down appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/diego-catto-9LqctKiRP5c-unsplash.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-10-28T19:46:48+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
         }
       ]
     }
