@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-04T22-22-51",
+      "scannedAt": "2026-12-04T22:22:51.060036+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Palatti Announces the Official Retail Launch Of Its Gooseneck Electric Kettle",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/palatti-announces-the-official-retail-launch-of-its-gooseneck-electric-kettle-1733701.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Three years in development, the Palatti Kettle is a complete rethinking of the conventional pour-over kettle.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/kettle-2500-x-2500.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-04T19:56:25+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "The 18th Annual Sprudgie Awards: Nominations Period Extended!",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/the-18th-annual-sprudgie-awards-nominations-period-extended-1728134.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Open nominations close Thursday, December 10th at 11:59 PM PST.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-04T15:00:06+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/",
+          "summary": "Coffee cherries may hold untapped potential as a source of probiotic ingredients, according to a new study from Ecuador. In laboratory tests, naturally occurring yeasts from fermented coffee cherries survived...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-cherry.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-04T14:42:33+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Caffeine comeback: Teens turn again to energy drinks",
+          "source": "Medical Xpress",
+          "sourceUrl": "https://medicalxpress.com/news/2026-12-caffeine-comeback-teens-energy.html",
+          "summary": "Consumption of energy drinks by U.S. adolescents has increased after a decline in previous years, especially among teen athletes, a new University of Michigan study found.",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/caffeine-comeback-teen.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-04T04:20:04+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Genetic diversity of Conilon coffee ( Coffea canephora ) in southern Espírito Santo, Brazil, and comparison with commercial clones",
+          "source": "Nature",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xWnNHSHk2a09uWkNxNlhKT2JPWlBqOEhHTDFVcG1wZk0zYXJzSnFWQWRRRkdwYlVFM1dTVjJjZ2RISlVoYlo5dVBUZ1p6Y0ZaaW1nRXNneFBCQ0NzT2R3",
+          "summary": "",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3U9I0vw1O2BbH7nWqAr0Id2545fuFO8lgT_U_89SnMtEVt94ZpMHC4N8&s=10",
+          "imageLocked": true,
+          "publishedAt": "2026-12-03T13:03:15+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "Climate change threatens not only coffee output but also the quality of our morning brew",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/climate-change-threatens-not-only-coffee-production-volumes-but-also-cup-quality/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2020/01/Arabica-berries-bush.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-03T23:59:09+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Coffee futures mixed as Vietnam exports surge, Colombia promotes new Arabica variety",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-03T23:55:33+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-01",
       "scannedAt": "2026-12-03T22:22:05.972Z",
       "kind": "editorial_archive",
@@ -2716,84 +2818,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-10-29.html",
           "isEditorialArchive": true,
           "publishDate": "2026-10-29"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-02T23-08-47",
-      "scannedAt": "2026-11-02T23:08:47.423706+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Researchers Discover Thermotolerant Yeast Strains Produced During Coffee Fermentation that May Benefit Specialty Production",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/11-2026/111273/",
-          "summary": "Researchers at Maestra Chela Farm in Panama discovered diverse thermotolerant yeast strains during coffee fermentation, potentially enhancing specialty coffee production methods. The post Researchers Discover Thermotolerant Yeast Strains Produced During Coffee Fermentation that M",
-          "image": "https://coffeetalk.com/wp-content/uploads/jacques-dillies-QvxtKYg0rZo-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-02T21:51:57+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Starbucks’ Secret Ingredient to its Seasonal Strategy",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/11-2026/111267/",
-          "summary": "Starbucks unveils its Black Cat Frappuccino and plans a surprise Bearista cup collection, as rivals mimic its seasonal marketing strategy. The post Starbucks’ Secret Ingredient to its Seasonal Strategy appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/aleksander-vlad-sI2TQQlL3Zo-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-02T21:45:10+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Elliott Lau Of Nice Coffee: The Sprudge Twenty Interview",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/elliott-lau-of-nice-coffee-the-sprudge-twenty-interview-1278651.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. An interview with Sprudge 2026 inductee Elliott Lau of Nice Coffee in Los Angeles, California.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/05/illustration_elliotlau.webp",
-          "imageLocked": false,
-          "publishedAt": "2026-11-02T18:49:38+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Wilfa Establishes US Operations, Introduces New Home Coffee Equipment",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/02/wilfa-establishes-us-operations-introduces-new-home-coffee-equipment/",
-          "summary": "Norwegian home appliance brand Wilfa is reintroducing itself to the United States, establishing Wilfa USA operations and rolling out new products as part of a broader U.S. expansion. Wilfa presented...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Wilfa-brewer-grinder-620x413.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-02T18:18:38+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-5",
-          "title": "Here Is Everyone Moving On From The First 2027 US Barista Championship Qualifier",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/here-is-everyone-moving-on-from-the-first-2027-us-barista-championship-qualifier-1541721.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Nine competitors have punched their ticket to Nashville.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/usbc-2027-regional-2-copy.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-02T16:30:33+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "reviews-1",
-          "title": "The 6 Best Single Serve Coffee Makers of 2026",
-          "source": "Coffee Chronicler",
-          "sourceUrl": "https://coffeechronicler.com/best-single-serve-coffee-makers/",
-          "summary": "A capsule machine beats a bad barista. But two extra minutes in the morning gets you a much better cup. The post The 6 Best Single Serve Coffee Makers of 2026 appeared first on The Coffee Chronicler .",
-          "image": "https://coffeechronicler.b-cdn.net/wp-content/uploads/2024/03/mugen-switch-test-set-up.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-02T04:55:31+00:00",
-          "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
         }
       ]
     }
