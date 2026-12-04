@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-03",
+      "scannedAt": "2026-12-04T22:26:19.893Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-03",
+          "rank": 0,
+          "title": "Resetting the Floor",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Pricing floors rise as craft crosses borders and generations.",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/candes-j-we5u09a0AxA-unsplash.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-03.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-03"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-04T22-22-51",
       "scannedAt": "2026-12-04T22:22:51.060036+00:00",
       "items": [
@@ -2798,26 +2818,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-01.html",
           "isEditorialArchive": true,
           "publishDate": "2026-11-01"
-        }
-      ]
-    },
-    {
-      "batchId": "editorial_2026-10-29",
-      "scannedAt": "2026-11-02T23:32:37.448Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-10-29",
-          "rank": 0,
-          "title": "Regulatory Realities and the Evolution of the Daily Grind",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "",
-          "image": "https://coffeetalk.com/wp-content/uploads/diego-catto-1JRQNpbakjM-unsplash.jpg",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-10-29.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-10-29"
         }
       ]
     }
