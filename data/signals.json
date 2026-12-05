@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-04T22:22:51.060036+00:00",
+  "scannedAt": "2026-12-05T22:21:15.550073+00:00",
   "categories": {
     "industry": "Coffee Industry News & Trade Journals",
     "science": "Coffee Science & Technical",
@@ -8,65 +8,63 @@
   },
   "items": [
     {
-      "title": "Palatti Announces the Official Retail Launch Of Its Gooseneck Electric Kettle",
+      "title": "Checking In On The Supply Chain In The Sprudge Green Room",
       "source": "Sprudge",
-      "sourceUrl": "https://sprudge.com/palatti-announces-the-official-retail-launch-of-its-gooseneck-electric-kettle-1733701.html",
-      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Three years in development, the Palatti Kettle is a complete rethinking of the conventional pour-over kettle.",
-      "image": "https://sprudge.com/wp-content/uploads/2026/12/kettle-2500-x-2500.jpg",
-      "publishedAt": "2026-12-04T19:56:25+00:00",
+      "sourceUrl": "https://sprudge.com/checking-in-on-the-supply-chain-in-the-sprudge-green-room-1733258.html",
+      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. An all-access pass to the inner workings of the coffee supply chain.",
+      "image": "https://sprudge.com/wp-content/uploads/2026/05/green-room-sprudge-lede.jpg",
+      "publishedAt": "2026-12-05T13:00:26+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-1",
       "rank": 1
     },
     {
-      "title": "The 18th Annual Sprudgie Awards: Nominations Period Extended!",
-      "source": "Sprudge",
-      "sourceUrl": "https://sprudge.com/the-18th-annual-sprudgie-awards-nominations-period-extended-1728134.html",
-      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Open nominations close Thursday, December 10th at 11:59 PM PST.",
-      "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
-      "publishedAt": "2026-12-04T15:00:06+00:00",
+      "title": "Weekly Coffee News: New from Weber Workshops + Fairtrade’s Fairer Futures",
+      "source": "Daily Coffee News",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/",
+      "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Weber Workshops Launches Specialized Matcha Tool...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Weber-Ren-matcha-tool-620x413.jpg",
+      "publishedAt": "2026-12-04T13:30:23+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-2",
       "rank": 2
     },
     {
-      "title": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
-      "source": "Daily Coffee News",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/",
-      "summary": "Coffee cherries may hold untapped potential as a source of probiotic ingredients, according to a new study from Ecuador. In laboratory tests, naturally occurring yeasts from fermented coffee cherries survived...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-cherry.jpg",
-      "publishedAt": "2026-12-04T14:42:33+00:00",
-      "category": "industry",
-      "categoryLabel": "Coffee Industry News & Trade Journals",
-      "id": "industry-3",
-      "rank": 3
-    },
-    {
-      "title": "Caffeine comeback: Teens turn again to energy drinks",
-      "source": "Medical Xpress",
-      "sourceUrl": "https://medicalxpress.com/news/2026-12-caffeine-comeback-teens-energy.html",
-      "summary": "Consumption of energy drinks by U.S. adolescents has increased after a decline in previous years, especially among teen athletes, a new University of Michigan study found.",
-      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/caffeine-comeback-teen.jpg",
-      "publishedAt": "2026-12-04T04:20:04+00:00",
+      "title": "A neural 'volume control' may help the brain tell similar smells apart",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-neural-volume-brain-similar.html",
+      "summary": "Whether it is the aroma of coffee in the morning, the scent of freshly cut grass or the smell of smoke in the air, our noses detect countless odorous substances. However, many odors are chemically similar and therefore initially trigger similar patterns of brain activity. How doe",
+      "image": "https://scx2.b-cdn.net/gfx/news/2026/how-the-brain-distingu.jpg",
+      "publishedAt": "2026-12-02T22:40:08+00:00",
       "category": "science",
       "categoryLabel": "Coffee Science & Technical",
       "id": "science-1",
+      "rank": 3
+    },
+    {
+      "title": "Climate change could make your cup of coffee taste less good",
+      "source": "Phys.org",
+      "sourceUrl": "https://phys.org/news/2026-12-climate-cup-coffee-good.html",
+      "summary": "The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of ",
+      "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/cup-of-coffee-1.jpg",
+      "publishedAt": "2026-12-02T05:00:01+00:00",
+      "category": "science",
+      "categoryLabel": "Coffee Science & Technical",
+      "id": "science-2",
       "rank": 4
     },
     {
-      "title": "Genetic diversity of Conilon coffee ( Coffea canephora ) in southern Espírito Santo, Brazil, and comparison with commercial clones",
-      "source": "Nature",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xWnNHSHk2a09uWkNxNlhKT2JPWlBqOEhHTDFVcG1wZk0zYXJzSnFWQWRRRkdwYlVFM1dTVjJjZ2RISlVoYlo5dVBUZ1p6Y0ZaaW1nRXNneFBCQ0NzT2R3",
-      "summary": "",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3U9I0vw1O2BbH7nWqAr0Id2545fuFO8lgT_U_89SnMtEVt94ZpMHC4N8&s=10",
-      "publishedAt": "2026-12-03T13:03:15+00:00",
-      "viaGoogleNews": true,
-      "category": "science",
-      "categoryLabel": "Coffee Science & Technical",
-      "imageLocked": true,
-      "id": "science-2",
+      "title": "Best Coffee + Espresso Gifts Under $100 for 2026",
+      "source": "CoffeeGeek",
+      "sourceUrl": "https://coffeegeek.com/blog/new-products/best-coffee-espresso-gift-suggestions-under-100-for-2026/",
+      "summary": "We're happy to present our fully curated list of great coffee and espresso gear and gadgets under $100, guaranteed to make a coffee nerd happy! The post Best Coffee + Espresso Gifts Under $100 for 2026 appeared first on CoffeeGeek .",
+      "image": "https://coffeegeek.com/wp-content/uploads/2026/12/Under-100-Gift-Guide-Hero-Image-for-Coffee-and-Espresso-Coffeegeek-800x533.jpg",
+      "publishedAt": "2026-12-04T21:52:00+00:00",
+      "category": "reviews",
+      "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+      "id": "reviews-1",
       "rank": 5
     },
     {
@@ -78,7 +76,7 @@
       "publishedAt": "2026-11-24T08:00:00+00:00",
       "category": "reviews",
       "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
-      "id": "reviews-1",
+      "id": "reviews-2",
       "rank": 6
     },
     {
@@ -109,71 +107,69 @@
   "byCategory": {
     "industry": [
       {
-        "title": "Palatti Announces the Official Retail Launch Of Its Gooseneck Electric Kettle",
+        "title": "Checking In On The Supply Chain In The Sprudge Green Room",
         "source": "Sprudge",
-        "sourceUrl": "https://sprudge.com/palatti-announces-the-official-retail-launch-of-its-gooseneck-electric-kettle-1733701.html",
-        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Three years in development, the Palatti Kettle is a complete rethinking of the conventional pour-over kettle.",
-        "image": "https://sprudge.com/wp-content/uploads/2026/12/kettle-2500-x-2500.jpg",
-        "publishedAt": "2026-12-04T19:56:25+00:00",
+        "sourceUrl": "https://sprudge.com/checking-in-on-the-supply-chain-in-the-sprudge-green-room-1733258.html",
+        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. An all-access pass to the inner workings of the coffee supply chain.",
+        "image": "https://sprudge.com/wp-content/uploads/2026/05/green-room-sprudge-lede.jpg",
+        "publishedAt": "2026-12-05T13:00:26+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-1",
         "rank": 1
       },
       {
-        "title": "The 18th Annual Sprudgie Awards: Nominations Period Extended!",
-        "source": "Sprudge",
-        "sourceUrl": "https://sprudge.com/the-18th-annual-sprudgie-awards-nominations-period-extended-1728134.html",
-        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Open nominations close Thursday, December 10th at 11:59 PM PST.",
-        "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
-        "publishedAt": "2026-12-04T15:00:06+00:00",
+        "title": "Weekly Coffee News: New from Weber Workshops + Fairtrade’s Fairer Futures",
+        "source": "Daily Coffee News",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/",
+        "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Weber Workshops Launches Specialized Matcha Tool...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Weber-Ren-matcha-tool-620x413.jpg",
+        "publishedAt": "2026-12-04T13:30:23+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-2",
         "rank": 2
-      },
-      {
-        "title": "Researchers Explore Coffee Cherry Yeasts for Probiotic Applications",
-        "source": "Daily Coffee News",
-        "sourceUrl": "https://dailycoffeenews.com/2026/12/04/researchers-explore-coffee-cherry-yeasts-for-probiotic-applications/",
-        "summary": "Coffee cherries may hold untapped potential as a source of probiotic ingredients, according to a new study from Ecuador. In laboratory tests, naturally occurring yeasts from fermented coffee cherries survived...",
-        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-cherry.jpg",
-        "publishedAt": "2026-12-04T14:42:33+00:00",
-        "category": "industry",
-        "categoryLabel": "Coffee Industry News & Trade Journals",
-        "id": "industry-3",
-        "rank": 3
       }
     ],
     "science": [
       {
-        "title": "Caffeine comeback: Teens turn again to energy drinks",
-        "source": "Medical Xpress",
-        "sourceUrl": "https://medicalxpress.com/news/2026-12-caffeine-comeback-teens-energy.html",
-        "summary": "Consumption of energy drinks by U.S. adolescents has increased after a decline in previous years, especially among teen athletes, a new University of Michigan study found.",
-        "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/caffeine-comeback-teen.jpg",
-        "publishedAt": "2026-12-04T04:20:04+00:00",
+        "title": "A neural 'volume control' may help the brain tell similar smells apart",
+        "source": "Phys.org",
+        "sourceUrl": "https://phys.org/news/2026-12-neural-volume-brain-similar.html",
+        "summary": "Whether it is the aroma of coffee in the morning, the scent of freshly cut grass or the smell of smoke in the air, our noses detect countless odorous substances. However, many odors are chemically similar and therefore initially trigger similar patterns of brain activity. How doe",
+        "image": "https://scx2.b-cdn.net/gfx/news/2026/how-the-brain-distingu.jpg",
+        "publishedAt": "2026-12-02T22:40:08+00:00",
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
         "id": "science-1",
-        "rank": 4
+        "rank": 3
       },
       {
-        "title": "Genetic diversity of Conilon coffee ( Coffea canephora ) in southern Espírito Santo, Brazil, and comparison with commercial clones",
-        "source": "Nature",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xWnNHSHk2a09uWkNxNlhKT2JPWlBqOEhHTDFVcG1wZk0zYXJzSnFWQWRRRkdwYlVFM1dTVjJjZ2RISlVoYlo5dVBUZ1p6Y0ZaaW1nRXNneFBCQ0NzT2R3",
-        "summary": "",
-        "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3U9I0vw1O2BbH7nWqAr0Id2545fuFO8lgT_U_89SnMtEVt94ZpMHC4N8&s=10",
-        "publishedAt": "2026-12-03T13:03:15+00:00",
-        "viaGoogleNews": true,
+        "title": "Climate change could make your cup of coffee taste less good",
+        "source": "Phys.org",
+        "sourceUrl": "https://phys.org/news/2026-12-climate-cup-coffee-good.html",
+        "summary": "The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of ",
+        "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/cup-of-coffee-1.jpg",
+        "publishedAt": "2026-12-02T05:00:01+00:00",
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
-        "imageLocked": true,
         "id": "science-2",
-        "rank": 5
+        "rank": 4
       }
     ],
     "reviews": [
+      {
+        "title": "Best Coffee + Espresso Gifts Under $100 for 2026",
+        "source": "CoffeeGeek",
+        "sourceUrl": "https://coffeegeek.com/blog/new-products/best-coffee-espresso-gift-suggestions-under-100-for-2026/",
+        "summary": "We're happy to present our fully curated list of great coffee and espresso gear and gadgets under $100, guaranteed to make a coffee nerd happy! The post Best Coffee + Espresso Gifts Under $100 for 2026 appeared first on CoffeeGeek .",
+        "image": "https://coffeegeek.com/wp-content/uploads/2026/12/Under-100-Gift-Guide-Hero-Image-for-Coffee-and-Espresso-Coffeegeek-800x533.jpg",
+        "publishedAt": "2026-12-04T21:52:00+00:00",
+        "category": "reviews",
+        "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+        "id": "reviews-1",
+        "rank": 5
+      },
       {
         "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
         "source": "Gear Patrol",
@@ -183,7 +179,7 @@
         "publishedAt": "2026-11-24T08:00:00+00:00",
         "category": "reviews",
         "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
-        "id": "reviews-1",
+        "id": "reviews-2",
         "rank": 6
       }
     ],
@@ -272,7 +268,7 @@
     {
       "ok": true,
       "source": "Perfect Daily Grind",
-      "n": 0,
+      "n": 30,
       "url": "https://perfectdailygrind.com/feed"
     },
     {
@@ -302,13 +298,13 @@
     {
       "ok": true,
       "source": "Coffee Talk",
-      "n": 0,
+      "n": 30,
       "url": "https://www.coffeetalk.com/feed/"
     },
     {
       "ok": true,
       "source": "Barista Hustle",
-      "n": 0,
+      "n": 30,
       "url": "https://www.baristahustle.com/feed/"
     },
     {
@@ -338,14 +334,14 @@
     {
       "ok": true,
       "source": "Nature",
-      "n": 34,
+      "n": 33,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "News-Medical",
-      "n": 53,
+      "n": 54,
       "url": "google-news",
       "via": "google-news"
     },
@@ -364,14 +360,14 @@
     {
       "ok": true,
       "source": "The Conversation",
-      "n": 33,
+      "n": 32,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "ScienceDaily",
-      "n": 16,
+      "n": 18,
       "url": "google-news",
       "via": "google-news"
     },
@@ -441,7 +437,7 @@
     {
       "ok": true,
       "source": "Perfect Daily Grind Origins",
-      "n": 0,
+      "n": 30,
       "url": "https://perfectdailygrind.com/category/origins/feed/"
     },
     {
@@ -453,7 +449,7 @@
     {
       "ok": true,
       "source": "European Coffee Trip",
-      "n": 3,
+      "n": 6,
       "url": "https://europeancoffeetrip.com/feed/",
       "via": "google-news",
       "directError": "HTTP Error 403: Forbidden"
@@ -467,14 +463,14 @@
     {
       "ok": true,
       "source": "Comunicaffe",
-      "n": 98,
+      "n": 95,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "Fairtrade",
-      "n": 10,
+      "n": 9,
       "url": "google-news",
       "via": "google-news"
     },

@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-05T22-21-15",
+      "scannedAt": "2026-12-05T22:21:15.550073+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Checking In On The Supply Chain In The Sprudge Green Room",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/checking-in-on-the-supply-chain-in-the-sprudge-green-room-1733258.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. An all-access pass to the inner workings of the coffee supply chain.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/05/green-room-sprudge-lede.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-05T13:00:26+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Weekly Coffee News: New from Weber Workshops + Fairtrade’s Fairer Futures",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/04/weekly-coffee-news-new-from-weber-workshops-fairtrades-fairer-futures/",
+          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Weber Workshops Launches Specialized Matcha Tool...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Weber-Ren-matcha-tool-620x413.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-04T13:30:23+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "A neural 'volume control' may help the brain tell similar smells apart",
+          "source": "Phys.org",
+          "sourceUrl": "https://phys.org/news/2026-12-neural-volume-brain-similar.html",
+          "summary": "Whether it is the aroma of coffee in the morning, the scent of freshly cut grass or the smell of smoke in the air, our noses detect countless odorous substances. However, many odors are chemically similar and therefore initially trigger similar patterns of brain activity. How doe",
+          "image": "https://scx2.b-cdn.net/gfx/news/2026/how-the-brain-distingu.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-02T22:40:08+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Climate change could make your cup of coffee taste less good",
+          "source": "Phys.org",
+          "sourceUrl": "https://phys.org/news/2026-12-climate-cup-coffee-good.html",
+          "summary": "The consensus among climate scientists is that limiting human-caused global warming to 1.5°C is no longer feasible, at least in the short term. Climate change is slated to affect many aspects of our daily lives, even the most unexpected. For example, it could worsen the taste of ",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/cup-of-coffee-1.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-02T05:00:01+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "Best Coffee + Espresso Gifts Under $100 for 2026",
+          "source": "CoffeeGeek",
+          "sourceUrl": "https://coffeegeek.com/blog/new-products/best-coffee-espresso-gift-suggestions-under-100-for-2026/",
+          "summary": "We're happy to present our fully curated list of great coffee and espresso gear and gadgets under $100, guaranteed to make a coffee nerd happy! The post Best Coffee + Espresso Gifts Under $100 for 2026 appeared first on CoffeeGeek .",
+          "image": "https://coffeegeek.com/wp-content/uploads/2026/12/Under-100-Gift-Guide-Hero-Image-for-Coffee-and-Espresso-Coffeegeek-800x533.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-04T21:52:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "reviews-2",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "Climate change threatens not only coffee output but also the quality of our morning brew",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/climate-change-threatens-not-only-coffee-production-volumes-but-also-cup-quality/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2020/01/Arabica-berries-bush.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-03T23:59:09+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Coffee futures mixed as Vietnam exports surge, Colombia promotes new Arabica variety",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-03T23:55:33+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-03",
       "scannedAt": "2026-12-04T22:26:19.893Z",
       "kind": "editorial_archive",
@@ -2798,26 +2900,6 @@
           "publishedAt": "2026-10-30T20:15:51+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
-        }
-      ]
-    },
-    {
-      "batchId": "editorial_2026-11-01",
-      "scannedAt": "2026-11-02T23:57:29.280Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-11-01",
-          "rank": 0,
-          "title": "High Futures, High Drama, and a Single Cigarette",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "Balancing meticulous café precision with unapologetic indulgence.",
-          "image": "https://freshcup.com/wp-content/uploads/2026/10/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-22.png",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-01.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-11-01"
         }
       ]
     }
