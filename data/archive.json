@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-04",
+      "scannedAt": "2026-12-06T01:21:46.897Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-04",
+          "rank": 0,
+          "title": "Rethinking the Branch and the Kettle",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Coffee adapts from field genetics to home-brewing craft.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/kettle-2500-x-2500.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-04.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-04"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-05T22-21-15",
       "scannedAt": "2026-12-05T22:21:15.550073+00:00",
       "items": [
@@ -2822,84 +2842,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-02.html",
           "isEditorialArchive": true,
           "publishDate": "2026-11-02"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-03T21-02-09",
-      "scannedAt": "2026-11-03T21:02:09.796985+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Keurig and Luckin Report Growth Amid Coffee Market Shifts",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/03/keurig-and-luckin-report-growth-amid-coffee-market-shifts/",
-          "summary": "Two of the world’s largest coffee companies, Keurig Dr Pepper and Luckin Coffee, reported quarterly financial results today, Nov. 3, revealing strong overall growth alongside noticeable challenges in key parts...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/coffee-beans-620x414.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-03T20:26:12+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Podium Coffee Club Launches The Podium Index, The First Leaderboard To Rank America’s Coffee Roasters By Competition Results Alone",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/podium-coffee-club-launches-the-podium-index-the-first-leaderboard-to-rank-americas-coffee-roasters-by-competition-results-alone-1527933.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Podium Index aggregates blind-judged results from five major coffee competitions into a single, continuously updated ranking.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/podium-index-coffee-rankings-copy.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-03T17:30:50+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Design Details: The Performance of Pastry and Coffee at Moden Café in Athens",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/03/design-details-the-performance-of-pastry-and-coffee-at-moden-cafe-in-athens/",
-          "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/09/Moden-Cafe-Athens-Greece-1-620x465.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-03T14:20:13+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Meet The Pivotte, A Cool New Hybrid Immersion Coffee Brewer",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/meet-the-pivotte-a-cool-new-hybrid-immersion-coffee-brewer-1530432.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A flat bottom hybrid immersion brewer is hitting the market.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/pivotte.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-03T13:00:16+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Integrated coffee husk biochar and NPSB fertilizer improve bread wheat productivity in acidic soils",
-          "source": "Nature",
-          "sourceUrl": "https://doi.org/10.1038/s41598-026-78281-z",
-          "summary": "",
-          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-67517-7/MediaObjects/41598_2026_67517_Fig1_HTML.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-02T23:29:20+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "science-2",
-          "title": "Caffeine-related exposure and dry eye disease: a systematic review and meta-analysis of epidemiological associations and tear-related outcomes",
-          "source": "Nature",
-          "sourceUrl": "https://doi.org/10.1038/s41598-026-76859-1",
-          "summary": "",
-          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41398-025-03668-x/MediaObjects/41398_2025_3668_Fig1_HTML.png",
-          "imageLocked": false,
-          "publishedAt": "2026-10-30T20:15:51+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
         }
       ]
     }
