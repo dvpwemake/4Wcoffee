@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-06T22-25-12",
+      "scannedAt": "2026-12-06T22:25:12.389050+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "I Have A Coffee Recommendation For You Pa Rum Pum Pum Pum",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/i-have-a-coffee-recommendation-for-you-pa-rum-pum-pum-pum-1733243.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/image_1_miracle-copy.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-06T13:00:37+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Coffee News Recap, 4 Dec: Lavazza to acquire Europe’s second-largest vending operator, World AeroPress Championship heads to Mexico City on 6 Dec & other stories",
+          "source": "Perfect Daily Grind",
+          "sourceUrl": "https://perfectdailygrind.com/2026/12/coffee-news-recap-4-december-2026/",
+          "summary": "World AeroPress Championship heading to Mexico City on 6 Dec, Lavazza to takeover vending group, top lot at 2026 Best of Canephora Brazil sells for US$700/kg & more. The post Coffee News Recap, 4 Dec: Lavazza to acquire Europe’s second-largest vending operator, World AeroPress Ch",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/04_12_FridayRecap__FB-THUMBNAIL.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-04T13:23:58+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "New Study Finds Moderate Coffee Intake Decreases Stroke Risk",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/new-study-finds-moderate-coffee-intake-decreases-stroke-risk-1720099.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A new study corroborates findings from prior ones.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/brain-stroke-coffee.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-04T13:00:10+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "When ironic brand names backfire",
+          "source": "Phys.org",
+          "sourceUrl": "https://phys.org/news/2026-12-ironic-brand-backfire.html",
+          "summary": "Brands have found success selling water with a name that evokes death and coffee that sounds downright dangerous. Those ironic names may turn heads, but new research suggests they may also leave consumers questioning how healthy the products really are.",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/liquid-death.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-02T01:30:02+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Harnessing solid lipid nanoparticles to amplify the antioxidant and In vitro cytotoxic activity of green coffee bean extract",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-75818-0",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-75818-0/MediaObjects/41598_2026_75818_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-11-30T05:15:35+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "Climate change threatens not only coffee output but also the quality of our morning brew",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/climate-change-threatens-not-only-coffee-production-volumes-but-also-cup-quality/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2020/01/Arabica-berries-bush.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-03T23:59:09+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Coffee futures mixed as Vietnam exports surge, Colombia promotes new Arabica variety",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/coffee-futures-mixed-as-vietnam-exports-surge-colombia-promotes-new-arabica-variety/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-03T23:55:33+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-04",
       "scannedAt": "2026-12-06T01:21:46.897Z",
       "kind": "editorial_archive",
@@ -2822,26 +2924,6 @@
           "category": "reviews",
           "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
           "coverNote": "Google News link; the publisher's own page was not found"
-        }
-      ]
-    },
-    {
-      "batchId": "editorial_2026-11-02",
-      "scannedAt": "2026-11-04T19:31:51.870Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-11-02",
-          "rank": 0,
-          "title": "High Futures, High Drama, and a Single Cigarette",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "Balancing meticulous café precision with unapologetic indulgence.",
-          "image": "https://coffeetalk.com/wp-content/uploads/jacques-dillies-QvxtKYg0rZo-unsplash-scaled.jpg",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-02.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-11-02"
         }
       ]
     }
