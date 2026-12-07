@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-05",
+      "scannedAt": "2026-12-07T00:16:58.185Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-05",
+          "rank": 0,
+          "title": "Tasting Through the Shift",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Sensory science meets shifting origins and daily ritual",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/cup-of-coffee-1.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-05.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-05"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-06T22-25-12",
       "scannedAt": "2026-12-06T22:25:12.389050+00:00",
       "items": [
@@ -2844,85 +2864,6 @@
           "publishedAt": "2026-11-05T00:43:00+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-04T21-22-21",
-      "scannedAt": "2026-11-04T21:22:21.833191+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Kraft Heinz Announces Divestment of North American Coffee Business, Including Maxwell House and Gevalia",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/11-2026/111286/",
-          "summary": "Kraft Heinz plans to divest its North American coffee business for $650 million, focusing on core products amid rising costs and shifting consumer preferences. The post Kraft Heinz Announces Divestment of North American Coffee Business, Including Maxwell House and Gevalia appeare",
-          "image": "https://coffeetalk.com/wp-content/uploads/tina-guina-obV_LM0KjxY-unsplash.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-04T20:48:09+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Survey Shows Consumers Prioritize Recyclability in Coffee Capsule Choices, but Still Want Quality and Convenience",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/11-2026/111283/",
-          "summary": "A survey reveals 34% of coffee capsule buyers prioritize recyclability, but quality and convenience also significantly influence their choices across Europe. The post Survey Shows Consumers Prioritize Recyclability in Coffee Capsule Choices, but Still Want Quality and Convenience",
-          "image": "https://coffeetalk.com/wp-content/uploads/jisu-han-LQJ7fB9amY-unsplash.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-04T20:41:16+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Hundreds of Cuppers to Help Build a Kenya Coffee Flavor Atlas",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/04/hundreds-of-cuppers-to-help-build-a-kenya-coffee-flavor-atlas/",
-          "summary": "A new initiative in Kenya plans to document the country’s diverse coffee flavors through a coordinated tasting effort involving more than 500 samples from 34 counties. The Kenya Coffee Flavor...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Kenya-Coffee-Flavor-Map-2-620x346.jpeg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-04T15:52:43+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "How your brain learned to love coffee, chocolate, fat and sugar",
-          "source": "Medical Xpress",
-          "sourceUrl": "https://medicalxpress.com/news/2026-11-brain-coffee-chocolate-fat-sugar.html",
-          "summary": "",
-          "image": "https://scx2.b-cdn.net/gfx/news/hires/2023/coffee.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-04T18:00:13+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "science-2",
-          "title": "Integrated coffee husk biochar and NPSB fertilizer improve bread wheat productivity in acidic soils",
-          "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTE5yeG1OdFAxOXRWak1qaFIxaDVaOWdWM3lMVE1KOTdWeFpjd2dmYWx6bXAzYU5fQVI5M0ZkODdGY2VNX1FKcU9wLWluMHJKa3c2dXdkQ2lVMndMekdPbm81X3JkTnlfdFR2RmgyNC03X1BRUQ",
-          "summary": "",
-          "image": "https://media.springernature.com/w215h120/springer-static/image/art%3A10.1038%2Fs41598-026-59590-9/MediaObjects/41598_2026_59590_Fig1_HTML.png",
-          "imageLocked": true,
-          "publishedAt": "2026-10-26T07:00:00+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "reviews-1",
-          "title": "Ratio Makes the Best Drip Coffee Maker We’ve Ever Tested—and We Have an Exclusive Discount",
-          "source": "Serious Eats",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTUc3SG9FcmN0djgzRXJTQ2NVQ3RFT3R4MkRZZjhiZXhWQ1o2UVl3cTFCRkdVcHdUT1FwWlp6S1FPSDFtZmR1ZVk5V1EtU05kSHlqR0FDQ0VPd1ROWlZhRzB5OFZOa2VQMzN2RGl0UXdNY1BDV1ZrME5NRFl0U0Jpdm1aMFVyX0dlN0JGcVFR",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-04T12:00:00+00:00",
-          "category": "reviews",
-          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
           "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
