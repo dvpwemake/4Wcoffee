@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-08T04-26-24",
+      "scannedAt": "2026-12-08T04:26:24.058333+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Edenesque Relaunches Pistachio Barista Blend: Chef-Crafted Pistachio Milk With No Cane Sugar Or Gums",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/edenesque-relaunches-pistachio-barista-blend-chef-crafted-pistachio-milk-with-no-cane-sugar-or-gums-1757609.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The fan-favorite returns in December.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/edenesque_thaisaquinophotography-27-1-copy.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-07T21:04:19+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Schedules For Two More 2027 US Coffee Championship Events Have Been Announced",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/schedules-for-two-more-2027-us-coffee-championship-events-have-been-announced-1756934.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The schedules for Brewers Cup and Cup Tasters are set.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/brewers-cup-2027.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-07T17:34:30+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Q&A: How will 23-hour trading affect the US stock market?",
+          "source": "Phys.org",
+          "sourceUrl": "https://phys.org/news/2026-12-qa-hour-affect-stock.html",
+          "summary": "Desk traders and retail investors alike may want to brew up a fresh pot of coffee, because the markets are staying open late. On Dec. 6, several of the largest U.S. stock exchanges, including the New York Stock Exchange (NYSE) and the Nasdaq, extended their workweek hours to allo",
+          "image": "https://scx2.b-cdn.net/gfx/news/hires/2025/stock-market.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-07T23:30:01+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Genetic diversity of Conilon coffee ( Coffea canephora ) in southern Espírito Santo, Brazil, and comparison with commercial clones",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83168-0",
+          "summary": "",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3U9I0vw1O2BbH7nWqAr0Id2545fuFO8lgT_U_89SnMtEVt94ZpMHC4N8&s=10",
+          "imageLocked": true,
+          "publishedAt": "2026-12-03T13:03:15+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "Best Espresso and Coffee Gifts Under $250 for 2026",
+          "source": "CoffeeGeek",
+          "sourceUrl": "https://coffeegeek.com/blog/deals/best-holiday-espresso-coffee-gifts-under-250-for-2026/",
+          "summary": "Looking for a \"hit it out of the park\" gift for the coffee and espresso enthusiast in your life? Check out our curated Under $250 holiday gift list! The post Best Espresso and Coffee Gifts Under $250 for 2026 appeared first on CoffeeGeek .",
+          "image": "https://coffeegeek.com/wp-content/uploads/2026/12/HGL-2026-Gifts-Under-250-Coffee-and-Espresso-800x533.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-06T21:30:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "reviews-2",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "La Cabra opens its fourth New York City café and bakery beneath Chelsea’s High Line",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/la-cabra-opens-its-fourth-new-york-city-cafe-and-bakery-beneath-chelseas-high-line/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-05-103628.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-07T10:41:33+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Brazil's 2027/28 coffee output forecast at 71.3 million bags, StoneX says; Arabica down 7.6%, Robusta at record high",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/brazils-2027-28-coffee-crop-seen-at-71-3-million-bags-stonex-says-arabica-down-7-6-robusta-at-record-high/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2025/04/Pivot-Brazil.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-06T23:59:17+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-05",
       "scannedAt": "2026-12-07T00:16:58.185Z",
       "kind": "editorial_archive",
@@ -2786,85 +2888,6 @@
           "publishedAt": "2026-11-05T20:46:32+00:00",
           "category": "industry",
           "categoryLabel": "Coffee Industry News & Trade Journals"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-05T21-29-57",
-      "scannedAt": "2026-11-05T21:29:57.563904+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Bodum Recalls Nearly Six Million French Presses",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/bodum-recalls-nearly-six-million-french-presses-1550177.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Bodum French presses created as far back as 1974 are included in the recall.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/bodum-recall.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T18:28:09+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Researchers Challenge the Climate-Resilient Robusta Narrative",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/05/researchers-challenge-the-climate-resilient-robusta-narrative/",
-          "summary": "A major new literature review challenges the popular assumption that robusta offers a climate-resilient solution for sustaining global coffee production as climate change continues to disrupt the arabica landscape. Led...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/09/robusta-farm-620x425.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T15:24:30+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Le Mil’s Connects San Francisco to a Five-Generation Indian Coffee Farm",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/05/le-mils-connects-san-francisco-to-a-five-generation-indian-coffee-farm/",
-          "summary": "A new cafe called Le Mil’s Coffee is now open in San Francisco’s bustling Lower Nob Hill neighborhood, showcasing coffees from the owner’s family farm and neighboring producers in India....",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Le-Mill-San-Francisco-Coffee-cafe2-1-620x433.jpeg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T14:16:24+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "George Howell Cafes Near Closed Starbucks Stores See Specialty Drink Sales Jump 30% to 35%",
-          "source": "Fresh Cup",
-          "sourceUrl": "https://freshcup.com/george-howell-cafes-near-closed-starbucks-stores-see-specialty-drink-sales-jump-30-to-35/",
-          "summary": "Starbucks has closed nearly 20 Boston-area stores in the past year, leaving one downtown. Other cafes see more traffic but can’t link it to the closures. The post George Howell Cafes Near Closed Starbucks Stores See Specialty Drink Sales Jump 30% to 35% appeared first on Fresh Cu",
-          "image": "https://freshcup.com/wp-content/uploads/2026/11/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-24-1024x637.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T12:55:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-5",
-          "title": "Seven Great Independent Cafes In Washington, DC For 2026",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/seven-great-independent-cafes-in-washington-dc-for-2026-959773.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Where to drink coffee in Washington, DC.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/05/guide_dc_header_benson.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-04T15:00:28+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Caffeine intake rises among Korean adults as brewed coffee gains ground",
-          "source": "News-Medical",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcUhGdXd0NnB5NWpyamVicFJpQ0R3SDRZS2pyRWFpUmItOFd3Rjg5QXpMcVFZMFpvMS1LeFAxM1hva08zLXpUa2JpMDQtWS1VeGNDTGNEbVpWUzFqX1J2TmRsbThEbExRbUNNSkxmaVlpSWY3V04yQWxFX1hSVmJfY1F2ems1RHoyNk9RUjNURm5zR282dkZITi0tcjFST094eEgxaHlIR29lZXh5MnRHbEpJV2RmQlktNkMw",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T00:43:00+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     }
