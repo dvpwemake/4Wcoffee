@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-06",
+      "scannedAt": "2026-12-08T22:17:30.467Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-06",
+          "rank": 0,
+          "title": "What’s Really in the Cup",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Origin pressures, shifting markets, and the science behind coffee.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/brain-stroke-coffee.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-06.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-06"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-08T04-26-24",
       "scannedAt": "2026-12-08T04:26:24.058333+00:00",
       "items": [
@@ -2810,84 +2830,6 @@
           "publishedAt": "2026-11-07T10:17:08+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-06T21-03-34",
-      "scannedAt": "2026-11-06T21:03:34.985649+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Weekly Coffee News: Costa Rica Harvest Concerns + Restoring Iconic Coffee Sign",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/06/weekly-coffee-news-costa-rica-harvest-concerns-restoring-iconic-coffee-sign/",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. El Niño Prompts Lower Harvest Estimates...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Costa-Rica-coffee-620x414.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-06T13:10:22+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Harry Styles Thinks Your Cappuccino Costs Too Much",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/harry-styles-thinks-your-cappuccino-costs-too-much-1557656.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. What even is a Harry Styles?",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/harry-styles-cappuccino.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-06T13:00:10+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Coffee News Recap, 6 Nov: Icafe predicts 9.7 million-bag global surplus in 2026/27, Luckin edges closer to Starbucks’ global store count & other stories",
-          "source": "Perfect Daily Grind",
-          "sourceUrl": "https://perfectdailygrind.com/2026/11/coffee-news-recap-6-november-2026/",
-          "summary": "Coffee Institute of Costa Rica predicts 9.7 million-bag global surplus in 2026/27, Luckin edges closer to Starbucks’ global store count, Nuova Simonelli announces Science-Driven Coffee Cup programme & more The post Coffee News Recap, 6 Nov: Icafe predicts 9.7 million-bag global s",
-          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/11/06_11_FridayRecap__FB-THUMBNAIL.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-06T12:57:53+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Nepal’s Ilam Tea Is Ready To Tell Its Own Story",
-          "source": "Fresh Cup",
-          "sourceUrl": "https://freshcup.com/nepals-ilam-tea-is-ready-to-tell-its-own-story/",
-          "summary": "Without Darjeeling’s name recognition, smallholders in Nepal’s Ilam district and abroad are building a reputation. The post Nepal’s Ilam Tea Is Ready To Tell Its Own Story appeared first on Fresh Cup .",
-          "image": "https://freshcup.com/wp-content/uploads/2026/11/Copy-of-Template-Featured-Image-1800-x-1120-px-6-1024x637.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-06T12:45:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-5",
-          "title": "The Consumer Shift Towards Sustainability and Perception of Plastic-Free Coffee Pods as a Status Symbol",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/11-2026/111299/",
-          "summary": "Consumers are shifting towards sustainable coffee solutions, prompting brands like Keurig and Lavazza to launch plastic-free pods and machines amid rising health concerns. The post The Consumer Shift Towards Sustainability and Perception of Plastic-Free Coffee Pods as a Status Sy",
-          "image": "https://coffeetalk.com/wp-content/uploads/alta.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T20:49:47+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-6",
-          "title": "The Coffee Syrup Culture War and the Rise of Craft Syrups",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/11-2026/111295/",
-          "summary": "A viral TikTok highlights backlash against mass-market coffee syrups, prompting small shops to create house-made alternatives to meet consumer demand for quality. The post The Coffee Syrup Culture War and the Rise of Craft Syrups appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/tudor-adrian-N0qKzNAC7Go-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T20:46:32+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
         }
       ]
     }
