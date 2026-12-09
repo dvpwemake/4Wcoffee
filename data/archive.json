@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-09T01-20-23",
+      "scannedAt": "2026-12-09T01:20:23.434230+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "The Ultimate Sprudge Holiday Coffee Gift Guide For 2026",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/the-ultimate-sprudge-holiday-coffee-gift-guide-for-2026-1639941.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Holiday gift ideas for coffee lovers of all stripe.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/gift-guide-lede-sprudge-2026.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T19:30:34+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Remembering Larry Thomas Challain (1951–2026): Co-Founder of Dancing Goats Coffee and Specialty Coffee Pioneer",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/12-2026/111517/",
+          "summary": "Larry Thomas Challain, co-founder of Dancing Goats Coffee, has passed away at 75, leaving a legacy of quality and community in the coffee industry. The post Remembering Larry Thomas Challain (1951–2026): Co-Founder of Dancing Goats Coffee and Specialty Coffee Pioneer appeared fir",
+          "image": "https://coffeetalk.com/wp-content/uploads/2013fall-coffee2.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T19:27:52+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Seoul Partners With Coffee Businesses to Expand Coffee Grounds Recycling Programs",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111514/",
+          "summary": "Seoul partners with coffee businesses to recycle used grounds, aiming to reduce waste and promote environmental sustainability in the city's thriving café culture. The post Seoul Partners With Coffee Businesses to Expand Coffee Grounds Recycling Programs appeared first on CoffeeT",
+          "image": "https://coffeetalk.com/wp-content/uploads/tamas-pap-RJPrJQXlmng-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T19:06:29+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "The Stumptown Music Hall Opens In Portland Next Year",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/the-stumptown-music-hall-opens-in-portland-next-year-1757109.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Stumptown Music Hall opens April 27th with back-to-back performances by Jack White.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/stumptown-music-hall.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T19:02:54+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Genetic diversity of Conilon coffee ( Coffea canephora ) in southern Espírito Santo, Brazil, and comparison with commercial clones",
+          "source": "Nature",
+          "sourceUrl": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1YZkFNMEJUU3VfQXlxNW1pVkYwcXB0UU5mcE5MX29DeG9XZTlhaTRrUFk4M2ZTU2xoSjBmWWZPRVZJZmhrMHBTX0tIRkktUkQza25sUlFEMFd2NS1XbUlnLUFoOEU",
+          "summary": "",
+          "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3U9I0vw1O2BbH7nWqAr0Id2545fuFO8lgT_U_89SnMtEVt94ZpMHC4N8&s=10",
+          "imageLocked": true,
+          "publishedAt": "2026-12-03T13:03:15+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Your daily coffee may be changing your gut in surprising ways",
+          "source": "Science Daily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+          "summary": "",
+          "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-27T08:00:00+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "origin-1",
+          "title": "Smile Tiger Coffee Roasters signs binding agreement for 15 franchise units",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/happy-belly-food-groups-smile-tiger-coffee-roasters-signs-binding-agreement-for-15-franchise-units-in-the-province-of-alberta/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Smile-Tiger-Coffee-Roasters.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T11:21:43+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "RYZE expands beyond the morning cup with launch of its first-ever ready-to-drink mushroom coffee lattes",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/ryze-expands-beyond-the-morning-cup-with-launch-of-its-first-ever-ready-to-drink-mushroom-coffee-lattes/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/RYZE.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T11:21:43+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-06",
       "scannedAt": "2026-12-08T22:17:30.467Z",
       "kind": "editorial_archive",
@@ -2776,60 +2878,6 @@
           "category": "reviews",
           "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
           "coverNote": "Google News link; the publisher's own page was not found"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-07T19-28-12",
-      "scannedAt": "2026-11-07T19:28:12.254143+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Give It Some Wrist! Brewing With The Comandante Hand Grinders On The Coffee Sprudgecast",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/give-it-some-wrist-brewing-with-the-comandante-hand-grinders-on-the-coffee-sprudgecast-1574318.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A new coffee podcast episode featuring Happy Coffee, Dona, Supremo Coffee, and Comandante hand grinders.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/coffee-sprudgecast-november-2026.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-06T21:05:05+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Starbucks Contemplates Potential Shift That May Bring it Beyond Just Coffee",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/11-2026/111292/",
-          "summary": "Starbucks CEO hints at potential expansion beyond coffee, considering a multi-brand model, though current focus remains on core business growth. The post Starbucks Contemplates Potential Shift That May Bring it Beyond Just Coffee appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/dat-tran-tuP1QBHj_ok-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T20:41:55+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Vietnam’s Work to Digitize Coffee Farms and Production Data for EUDR Compliance & Traceability",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111289/",
-          "summary": "Son La province is digitizing coffee production data to enhance traceability and meet export regulations, covering over 61,000 hectares across multiple communes. The post Vietnam’s Work to Digitize Coffee Farms and Production Data for EUDR Compliance & Traceability appeared first",
-          "image": "https://coffeetalk.com/wp-content/uploads/sara-hobbs-YpLkgbXjirI-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-05T20:35:02+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Drinking 2–3 cups of coffee a day linked to dramatically lower dementia risk",
-          "source": "Science Daily",
-          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261105224550.htm",
-          "summary": "",
-          "image": "https://www.sciencedaily.com/images/1920/happy-elderly-man-coffee.webp",
-          "imageLocked": false,
-          "publishedAt": "2026-11-07T10:17:08+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
         }
       ]
     }
