@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-10T05-44-28",
+      "scannedAt": "2026-12-10T05:44:28.679308+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Mr. Espresso Expands Ambassador Program With TCHO Chocolate’s Chief Chocolate Maker Brad Kintzer",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/mr-espresso-expands-ambassador-program-with-tcho-chocolates-chief-chocolate-maker-brad-kintzer-1765138.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Partnership of wood-roasted coffee company and bean-to-bar chocolate maker unites two iconic Bay Area craft purveyors.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/unnamed-copy.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T19:12:14+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Post-Brew Decaffeination Startup Caffree Lands $6 Million",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/09/post-brew-decaffeination-startup-caffree-lands-6-million/",
+          "summary": "Biotechnology startup Caffree has raised $6 million in Series A funding to commercialize an enzyme-based technology designed to allow manufacturers to adjust caffeine levels in coffee after brewing. The funding...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Caffree-620x400.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T17:10:54+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "The Hidden Costs of Experimental Processing: Who Pays When Innovation Fails?",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/09/the-hidden-costs-of-experimental-processing-who-pays-when-innovation-fails/",
+          "summary": "The specialty coffee industry has developed quite a taste for experimentation. Anaerobic fermentation, extended ferments and carbonic maceration are part of the industry’s search for new flavors. The market loves...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-drying-patio-620x414.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T14:14:03+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Effect of lactic acid bacteria-associated fermentation on the volatile, non-volatile, and sensory characteristics of Robusta coffee",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83630-z",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-44864-z/MediaObjects/41598_2026_44864_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T17:01:45+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Your daily coffee may be changing your gut in surprising ways",
+          "source": "Science Daily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+          "summary": "",
+          "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-27T08:00:00+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "Robusta futures fall to new lows, Arabica edges higher; Colombian exports slip, in Mexico Nestlé reaches deal with Chiapas coffee growers",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T23:59:12+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Austria’s coffee bean stamp smells like the real thing. It’s made from used grounds",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/austrias-coffee-bean-stamp-smells-like-the-real-thing-its-made-from-used-grounds/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Busta-al-caffe-su-marmo-viennese-1068x601.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T23:45:34+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-07",
       "scannedAt": "2026-12-09T19:05:38.011Z",
       "kind": "editorial_archive",
@@ -2750,85 +2852,6 @@
           "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/drink-coffee.jpg",
           "imageLocked": false,
           "publishedAt": "2026-11-10T14:00:02+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-09T23-48-51",
-      "scannedAt": "2026-11-09T23:48:51.013170+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Researchers Develop Plant-Based Coating as Alternative to Plastic Liners in Disposable Coffee Cups",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/11-2026/111310/",
-          "summary": "University of Waterloo researchers unveil a renewable cellulose coating for coffee cups, offering a sustainable alternative to plastic liners and enhancing recycling efforts. The post Researchers Develop Plant-Based Coating as Alternative to Plastic Liners in Disposable Coffee Cu",
-          "image": "https://coffeetalk.com/wp-content/uploads/archer-fu-jubCL2DZA9g-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-09T21:14:38+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Starbucks Plans Major UK Expansion Plan with 7,500 New Barista Hires Anticipated Over the Next 5 Years",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/11-2026/111308/",
-          "summary": "Starbucks plans to hire 7,500 baristas over five years, focusing on northern UK regions amid rising youth unemployment and economic uncertainty. The post Starbucks Plans Major UK Expansion Plan with 7,500 New Barista Hires Anticipated Over the Next 5 Years appeared first on Coffe",
-          "image": "https://coffeetalk.com/wp-content/uploads/asael-pena-n-HtQS7IgU4-unsplash.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-09T21:04:58+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Cáphê Roasters In Philadelphia Looking Towards Huge Expansion",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/caphe-roasters-in-philadelphia-looking-towards-huge-expansion-1586084.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Càphê Roasters South to open in Spring 2027.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/caphe-roasters.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-09T21:01:45+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "At Gloom Coffee In Seattle, A Cocktail Menu With Espresso And Cold Brew (Hold The Booze)",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/at-gloom-coffee-in-seattle-a-cocktail-menu-with-espresso-and-cold-brew-hold-the-booze-1535386.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Side Quest at Gloom in Seattle, Washington.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/gloom_menu_harry-cheadle.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-09T18:24:58+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Scientists finally discover why we learn to love bitter coffee",
-          "source": "Science Daily",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBEcy1UMkNvN1RNY05iRVVHQ1AxT1U2eGRFMkVVVVhjRnRsak04bUpVWnFjZXVmNlBXeTRyZFhWVTdxVUlYTzlONGFIV0pjcVpLeDRtY25kMFVZTmRiM1RneHJObkhZNVNFTTFkY3d3",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-09T23:21:03+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
-        },
-        {
-          "id": "science-2",
-          "title": "Probabilistic health risk assessment of caffeine intake from milk tea among college students in Wuhan, China by Monte Carlo simulation",
-          "source": "Nature",
-          "sourceUrl": "https://doi.org/10.1038/s41598-026-75010-4",
-          "summary": "",
-          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-75010-4/MediaObjects/41598_2026_75010_Fig1_HTML.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-09T15:32:28+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
         }
