@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-10T08-41-16",
+      "scannedAt": "2026-12-10T08:41:16.837961+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "PRF Mexico announces first speakers for biggest edition yet",
+          "source": "Perfect Daily Grind",
+          "sourceUrl": "https://perfectdailygrind.com/2026/12/prf-mexico-announces-first-speakers/",
+          "summary": "Alongside the PRF Voices programme, PRF Mexico will host competitions, networking, cuppings, workshops, and the 2026 Global Coffee Awards World Championship. The post PRF Mexico announces first speakers for biggest edition yet appeared first on Perfect Daily Grind .",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/10_12_Article__PDG-EN-FB-post.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T06:42:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Rainforest Alliance Tops Coffee Sustainability Scorecard, Leading 25 Certification Initiatives",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/12-2026/111516/",
+          "summary": "The Rainforest Alliance tops a new Coffee Watch assessment of sustainability schemes, scoring 83.7% for its environmental and social standards. The post Rainforest Alliance Tops Coffee Sustainability Scorecard, Leading 25 Certification Initiatives appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/projeto-cafe-gato-mourisco-vJhPgzIuriM-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T21:54:30+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Cxffeeblack Revives the Community Coffeehouse with Its Anti-Gentrification Coffee Club in Memphis",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111528/",
+          "summary": "Cxffeeblack aims to revive community spirit in Memphis through its Anti Gentrification Coffee Club, blending culture, creativity, and coffee heritage. The post Cxffeeblack Revives the Community Coffeehouse with Its Anti-Gentrification Coffee Club in Memphis appeared first on Coff",
+          "image": "https://coffeetalk.com/wp-content/uploads/di-bella-coffee-s1-VmA26BIc-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T21:51:55+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Effect of lactic acid bacteria-associated fermentation on the volatile, non-volatile, and sensory characteristics of Robusta coffee",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83630-z",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-44864-z/MediaObjects/41598_2026_44864_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T17:01:45+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Your daily coffee may be changing your gut in surprising ways",
+          "source": "Science Daily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+          "summary": "",
+          "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-27T08:00:00+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "Robusta futures fall to new lows, Arabica edges higher; Colombian exports slip, in Mexico Nestlé reaches deal with Chiapas coffee growers",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/robusta-falls-to-new-lows-arabica-edges-higher-colombian-exports-slip-nestle-reaches-deal-with-mexican-growers/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T23:59:12+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Austria’s coffee bean stamp smells like the real thing. It’s made from used grounds",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/austrias-coffee-bean-stamp-smells-like-the-real-thing-its-made-from-used-grounds/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Busta-al-caffe-su-marmo-viennese-1068x601.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-08T23:45:34+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-10T05-44-28",
       "scannedAt": "2026-12-10T05:44:28.679308+00:00",
       "items": [
@@ -2775,85 +2877,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-03.html",
           "isEditorialArchive": true,
           "publishDate": "2026-11-03"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-10T21-20-09",
-      "scannedAt": "2026-11-10T21:20:09.018234+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Dutch Bros Puts CEO and C-Suite Through Barista Bootcamp",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/11-2026/111315/",
-          "summary": "Dutch Bros CEO Christine Barone undergoes hands-on training as a \"broista,\" emphasizing company culture and customer connection in the $7.5 billion coffee chain. The post Dutch Bros Puts CEO and C-Suite Through Barista Bootcamp appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/nicolas-nieves-quiroz-0nEh3mnnDo8-unsplash.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-10T21:18:24+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Vietnam’s Coffee Crossroads: EU Green Rules Threaten “Cheap Coffee” Era",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111313/",
-          "summary": "Vietnam's coffee exports face challenges as EU tightens sustainability rules, prompting calls for higher quality production to maintain competitiveness, warns Nestlé Vietnam's CEO. The post Vietnam’s Coffee Crossroads: EU Green Rules Threaten “Cheap Coffee” Era appeared first on ",
-          "image": "https://coffeetalk.com/wp-content/uploads/dang-cong-7K64kQrcsxU-unsplash-1.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-10T21:11:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "GCP Reports Drop in Sustainable Purchasing Among Large Green Coffee Buyers",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/10/gcp-reports-drop-in-sustainable-purchasing-among-large-green-coffee-buyers/",
-          "summary": "Approximately 69% of green coffee purchased by 14 major coffee roasters and retailers in 2025 met a recognized baseline sustainability standard, down from 75% the previous year, according to the...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/coffee-sacks-620x349.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-10T17:00:09+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Neon Works SF: Inside The Neon Studio Keeping Vintage Signs Alive",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/neon-works-sf-inside-the-neon-studio-keeping-vintage-signs-alive-1399555.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Neon Works studio in San Francisco, California.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/10/neon_works_jim_rizzo_tour_jenn_chen_08.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-10T15:00:02+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Regular coffee consumption alters gut bacteria and digestive physiology",
-          "source": "News-Medical",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQX1FhdkhsTjR3YVhyR29VSU9GU1M1NlI1MmsyS2hSNDlmU3V1ZEdwN3Fpc2Z4VVF1U2RxWFExREcyeDFuQkFMODU3enNuZVBXb2hiUXBlNGNES19PaVpieFdoOFlLYWpfaVRlWTZtZVhFNDY4dUZJaHUtemZiSTdlcUEyM0NvNHZpcEdQYkpXd0JOOWl5bzZjbVhfWTVXLWhrNmRlNll4T1M4eDcwcjB4NFdSeUVVY3lBT0w4",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-10T16:11:00+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
-        },
-        {
-          "id": "science-2",
-          "title": "Coffee appears to change how the gut functions",
-          "source": "Medical Xpress",
-          "sourceUrl": "https://medicalxpress.com/news/2026-11-coffee-gut-functions.html",
-          "summary": "",
-          "image": "https://scx2.b-cdn.net/gfx/news/hires/2026/drink-coffee.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-10T14:00:02+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
         }
       ]
     }
