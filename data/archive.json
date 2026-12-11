@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-11T08-03-18",
+      "scannedAt": "2026-12-11T08:03:18.007585+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Caffree Raises $6 Million to Develop Enzyme-Based Technology to Decaffeinate Coffee After Brewing",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/12-2026/111548/",
+          "summary": "Startup Caffree secures $6 million to develop an enzyme that converts caffeine into a milder compound, aiming to enhance coffee enjoyment without disrupting sleep. The post Caffree Raises $6 Million to Develop Enzyme-Based Technology to Decaffeinate Coffee After Brewing appeared ",
+          "image": "https://coffeetalk.com/wp-content/uploads/2021/01/robert-shunev-OmOvMdiaZZ0-unsplash-scaled-1.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T21:13:45+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Notpla Develops Seaweed-Based Alternative to Single-Use Coffee Cups, Targeting 2028 Launch",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111544/",
+          "summary": "Notpla, a sustainable packaging startup, aims to revolutionize single-use coffee cups with biodegradable materials, backed by £3.4m in Horizon Europe funding. The post Notpla Develops Seaweed-Based Alternative to Single-Use Coffee Cups, Targeting 2028 Launch appeared first on Cof",
+          "image": "https://coffeetalk.com/wp-content/uploads/jas-min-DR2jtLy8Fe4-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T21:02:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Acaia Introduces Onyx, A Precision Coffee Scale For Every Stage Of The Brew",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/acaia-introduces-onyx-a-precision-coffee-scale-for-every-stage-of-the-brew-1768874.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. From live brew-ratio calculations and on-device brew history to real-time water-retention measurement with Umbra, Onyx turns every brew into a record you can review and refine.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/onyx_v23_display_1204-copy.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T20:24:23+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "Seoul Is Collecting Used Coffee Grounds From Local Coffee Shops",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/seoul-is-collecting-used-coffee-grounds-from-local-coffee-shops-1762335.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The program collects 27 metric tons of coffee grounds a day.",
+          "image": "https://sprudge.com/wp-content/uploads/2018/01/Seoul-Mapo-Guide-Michelle-Hwang-conquer-4.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T20:13:52+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-5",
+          "title": "Raihaan Esat on His Journey from Barista to Consultant",
+          "source": "Barista Magazine",
+          "sourceUrl": "https://www.baristamagazine.com/from-barista-to-consultant-raihaan-esat-on-navigating-a-career-in-coffee/",
+          "summary": "A barista who once hated coffee became head of production, a green trader, and now, a consultant. Raihaan Esat shares the lessons he learned along the way. BY VASILEIA FANARIOTI SENIOR ONLINE CORRESPONDENT Photos courtesy [...] The post Raihaan Esat on His Journey from Barista to",
+          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/Raihaan-Esat-speaking-event-11.10.2026.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T15:00:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Glomming",
+          "source": "Barista Hustle",
+          "sourceUrl": "https://www.baristahustle.com/glomming/",
+          "summary": "The brew method was engineered around the concept of hitting maximal aroma capture in as little time as possible. After Prof Abbott started working on the Aroma Project... The post Glomming appeared first on Barista Hustle .",
+          "image": "https://www.baristahustle.com/wp-content/uploads/2026/12/Blog-Post-Cotton-Filter-Post-Header.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T11:47:34+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Effect of lactic acid bacteria-associated fermentation on the volatile, non-volatile, and sensory characteristics of Robusta coffee",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83630-z",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-44864-z/MediaObjects/41598_2026_44864_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T17:01:45+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-08",
       "scannedAt": "2026-12-11T02:22:20.217Z",
       "kind": "editorial_archive",
@@ -2797,86 +2899,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-10.html",
           "isEditorialArchive": true,
           "publishDate": "2026-11-10"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-11T22-00-08",
-      "scannedAt": "2026-11-11T22:00:08.674392+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Researchers Make Membrane That Decaffeinates Liquid Coffee",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/11/researchers-make-membrane-that-decaffeinates-liquid-coffee/",
-          "summary": "Researchers in Australia have developed an experimental filter that removes nearly half the caffeine from coffee after it has been prepared, potentially opening a new path for decaffeination after brewing...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-decaf-620x414.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-11T14:34:21+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Seven of the Weirdest Things Coffee Does to Your Body",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/11/seven-of-the-weirdest-things-coffee-does-to-your-body/",
-          "summary": "Coffee is best known, and perhaps most valued, for its caffeine and its ability to make us feel more awake and alert. But coffee is much more than caffeine dissolved...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/09/pexels-tima-miroshnichenko-6612350-620x441.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-11T14:30:47+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Specialty Robusta and Mastering Seasonal Launches w/ Gabriel Shohet of Black Sheep Coffee",
-          "source": "Fresh Cup",
-          "sourceUrl": "https://freshcup.com/specialty-robusta-and-mastering-seasonal-launches-w-gabriel-shohet-of-black-sheep-coffee/",
-          "summary": "Black Sheep Coffee’s co-founder on believing in robusta, launching seasonal drinks with conviction, and why opening-day influencer hype is a waste of money. The post Specialty Robusta and Mastering Seasonal Launches w/ Gabriel Shohet of Black Sheep Coffee appeared first on Fresh ",
-          "image": "https://freshcup.com/wp-content/uploads/2026/08/Coffee-Think-Tank-Website-Graphic-7-1-1-584x344.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-11T13:10:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "96 to 740 hours: The push for longer coffee fermentation",
-          "source": "Perfect Daily Grind",
-          "sourceUrl": "https://perfectdailygrind.com/2026/11/the-push-for-longer-coffee-fermentation/",
-          "summary": "Whether long fermentation creates lasting value will depend on whether producers can repeat a quality result safely and profitably, harvest after harvest. The post 96 to 740 hours: The push for longer coffee fermentation appeared first on Perfect Daily Grind .",
-          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/11/BUP_11_Article__PDG-EN-FB-post.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-11T13:06:29+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Drinking 2–3 cups of coffee a day? A study of 495,000 adults links it to lower AF risk",
-          "source": "News-Medical",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNeTNsZFBpNndNbzgzTXlFOXVnaG1ZQWl5ZXdwRzh2aFdldWJPQmZvcEZBWmR6LTdITDFMWTNvNHAtWGdGeUVqU3N4aFFPckhhVnRmY05QWEgzYW5FWkZBczJxU2VxaWFJNTlXdll1TmJ6SUVDdVhPTWNLSXJyV0RiaUZocHRuZE4zMHFrOE9OMjB5b2szMThaLUlUYndrRjhpa2d2R3Vkc1RUMTVCT2h3ckt1Z2JnZkFNTlBQbDRBOU5RWU51d0ZUU0M0eHFHTlR6NFo0",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-10T03:53:00+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
-        },
-        {
-          "id": "science-2",
-          "title": "Scientists finally discover why we learn to love bitter coffee",
-          "source": "Science Daily",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1EcTNBeHRZcFlpS3k0amlXTmVVRWpUeFh3TlpvdFZDcWJNV0IzWjNCS3gwQXFvd0JIaFR6U0J1WmdBc3pFZDFLUGRNM18tRWdSUWgxbDJMSVBRQ05aRklwdVNZMWlGSkxKdEpuSDlISQ",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-09T23:21:03+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     }
