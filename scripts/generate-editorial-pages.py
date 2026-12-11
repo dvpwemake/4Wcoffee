@@ -10,6 +10,8 @@ from urllib.parse import quote
 ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://fourthwavecoffee.org"
 CSS_V = "20260908b"
+# Cloudflare Web Analytics (free); the token is public by design and also in every static page.
+CF_BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"525161a261e44d6d907f1a9dea2acf6c\"}'></script><!-- End Cloudflare Web Analytics -->"
 FALLBACK_HERO = f"{SITE}/image/carosal/cafe-scene-6887.jpg"
 
 
@@ -176,6 +178,7 @@ def page_html(ed: dict, date: str) -> str:
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../site.css?v={CSS_V}">
+  {CF_BEACON}
 </head>
 <body>
   <div data-nav></div>
@@ -275,6 +278,7 @@ def index_html(by_date: dict[str, dict]) -> str:
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../site.css?v={CSS_V}">
+  {CF_BEACON}
 </head>
 <body>
   <div data-nav></div>
