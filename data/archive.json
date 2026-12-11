@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-08",
+      "scannedAt": "2026-12-11T02:22:20.217Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-08",
+          "rank": 0,
+          "title": "From Seed to Stage, Coffee’s Next Act Takes Shape",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Honoring pioneers while science, sustainability, and culture redefine the cup.",
+          "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-08.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-08"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-10T08-41-16",
       "scannedAt": "2026-12-10T08:41:16.837961+00:00",
       "items": [
@@ -2857,26 +2877,6 @@
           "category": "science",
           "categoryLabel": "Coffee Science & Technical",
           "coverNote": "Google News link; the publisher's own page was not found"
-        }
-      ]
-    },
-    {
-      "batchId": "editorial_2026-11-03",
-      "scannedAt": "2026-11-11T08:05:17.105Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-11-03",
-          "rank": 0,
-          "title": "Scoring the Roast and Sowing the Husks",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "From cutthroat competition metrics to circular agriculture, coffee gets analytical.",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/coffee-beans-620x414.jpg",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-03.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-11-03"
         }
       ]
     }
