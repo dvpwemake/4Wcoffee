@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-11T08:03:18.007585+00:00",
+  "scannedAt": "2026-12-12T08:12:58.065135+00:00",
   "categories": {
     "industry": "Coffee Industry News & Trade Journals",
     "science": "Coffee Science & Technical",
@@ -8,76 +8,52 @@
   },
   "items": [
     {
-      "title": "Caffree Raises $6 Million to Develop Enzyme-Based Technology to Decaffeinate Coffee After Brewing",
-      "source": "Coffee Talk",
-      "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/12-2026/111548/",
-      "summary": "Startup Caffree secures $6 million to develop an enzyme that converts caffeine into a milder compound, aiming to enhance coffee enjoyment without disrupting sleep. The post Caffree Raises $6 Million to Develop Enzyme-Based Technology to Decaffeinate Coffee After Brewing appeared ",
-      "image": "https://coffeetalk.com/wp-content/uploads/2021/01/robert-shunev-OmOvMdiaZZ0-unsplash-scaled-1.jpg",
-      "publishedAt": "2026-12-10T21:13:45+00:00",
+      "title": "No One Should Cup 60 Holiday Coffees (But We Did) On The Coffee Sprudgecast",
+      "source": "Sprudge",
+      "sourceUrl": "https://sprudge.com/no-one-should-cup-60-holiday-coffees-but-we-did-on-the-coffee-sprudgecast-1768496.html",
+      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Cupping our way through 60 holiday blends on the Coffee Sprudgecast.",
+      "image": "https://sprudge.com/wp-content/uploads/2026/12/holiday-cupping-podcast-2026.jpg",
+      "publishedAt": "2026-12-11T15:00:08+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-1",
       "rank": 1
     },
     {
-      "title": "Notpla Develops Seaweed-Based Alternative to Single-Use Coffee Cups, Targeting 2028 Launch",
-      "source": "Coffee Talk",
-      "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111544/",
-      "summary": "Notpla, a sustainable packaging startup, aims to revolutionize single-use coffee cups with biodegradable materials, backed by £3.4m in Horizon Europe funding. The post Notpla Develops Seaweed-Based Alternative to Single-Use Coffee Cups, Targeting 2028 Launch appeared first on Cof",
-      "image": "https://coffeetalk.com/wp-content/uploads/jas-min-DR2jtLy8Fe4-unsplash-scaled.jpg",
-      "publishedAt": "2026-12-10T21:02:00+00:00",
+      "title": "The Insider: Headlines from the Coffee Industry",
+      "source": "Barista Magazine",
+      "sourceUrl": "https://www.baristamagazine.com/the-insider-headlines-from-the-coffee-industry-50/",
+      "summary": "Our recurring round-up of the latest specialty-coffee industry news. FROM STAFF REPORTS Featured image by Joshua Earle Derlin Roa of Colombia Wins 2026 World AeroPress Championship Derlin Roa, a coffee producer and two-time Colombian AeroPress [...] The post The Insider: Headline",
+      "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/The-Insider-WAC-Champion-11.11.2026.jpg",
+      "publishedAt": "2026-12-11T15:00:00+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-2",
       "rank": 2
     },
     {
-      "title": "Acaia Introduces Onyx, A Precision Coffee Scale For Every Stage Of The Brew",
-      "source": "Sprudge",
-      "sourceUrl": "https://sprudge.com/acaia-introduces-onyx-a-precision-coffee-scale-for-every-stage-of-the-brew-1768874.html",
-      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. From live brew-ratio calculations and on-device brew history to real-time water-retention measurement with Umbra, Onyx turns every brew into a record you can review and refine.",
-      "image": "https://sprudge.com/wp-content/uploads/2026/12/onyx_v23_display_1204-copy.jpg",
-      "publishedAt": "2026-12-10T20:24:23+00:00",
+      "title": "Weekly Coffee News: Indies Fueling San Francisco Boom + A Coffee Festival Expands",
+      "source": "Daily Coffee News",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
+      "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Indie Shops Fuel New San Francisco...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Le-Mill-San-Francisco-Coffee-cafe2-620x425.jpg",
+      "publishedAt": "2026-12-11T13:52:57+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-3",
       "rank": 3
     },
     {
-      "title": "Seoul Is Collecting Used Coffee Grounds From Local Coffee Shops",
+      "title": "In Los Angeles, An Immersive “Midnight Ballet” At File Systems Of Coffee",
       "source": "Sprudge",
-      "sourceUrl": "https://sprudge.com/seoul-is-collecting-used-coffee-grounds-from-local-coffee-shops-1762335.html",
-      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The program collects 27 metric tons of coffee grounds a day.",
-      "image": "https://sprudge.com/wp-content/uploads/2018/01/Seoul-Mapo-Guide-Michelle-Hwang-conquer-4.jpg",
-      "publishedAt": "2026-12-10T20:13:52+00:00",
+      "sourceUrl": "https://sprudge.com/in-los-angeles-an-immersive-midnight-ballet-at-file-systems-of-coffee-1765104.html",
+      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Midnight Ballet is “an immersive coffee opera omakase” by Royce Rollins of File Systems of Coffee.",
+      "image": "https://sprudge.com/wp-content/uploads/2026/12/midnight-ballet_04_act-one-tray.jpg",
+      "publishedAt": "2026-12-11T13:00:01+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-4",
       "rank": 4
-    },
-    {
-      "title": "Raihaan Esat on His Journey from Barista to Consultant",
-      "source": "Barista Magazine",
-      "sourceUrl": "https://www.baristamagazine.com/from-barista-to-consultant-raihaan-esat-on-navigating-a-career-in-coffee/",
-      "summary": "A barista who once hated coffee became head of production, a green trader, and now, a consultant. Raihaan Esat shares the lessons he learned along the way. BY VASILEIA FANARIOTI SENIOR ONLINE CORRESPONDENT Photos courtesy [...] The post Raihaan Esat on His Journey from Barista to",
-      "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/Raihaan-Esat-speaking-event-11.10.2026.png",
-      "publishedAt": "2026-12-10T15:00:00+00:00",
-      "category": "industry",
-      "categoryLabel": "Coffee Industry News & Trade Journals",
-      "id": "industry-5",
-      "rank": 5
-    },
-    {
-      "title": "Glomming",
-      "source": "Barista Hustle",
-      "sourceUrl": "https://www.baristahustle.com/glomming/",
-      "summary": "The brew method was engineered around the concept of hitting maximal aroma capture in as little time as possible. After Prof Abbott started working on the Aroma Project... The post Glomming appeared first on Barista Hustle .",
-      "image": "https://www.baristahustle.com/wp-content/uploads/2026/12/Blog-Post-Cotton-Filter-Post-Header.jpg",
-      "publishedAt": "2026-12-10T11:47:34+00:00",
-      "category": "science",
-      "categoryLabel": "Coffee Science & Technical",
-      "id": "science-1",
-      "rank": 6
     },
     {
       "title": "Effect of lactic acid bacteria-associated fermentation on the volatile, non-volatile, and sensory characteristics of Robusta coffee",
@@ -88,7 +64,31 @@
       "publishedAt": "2026-12-09T17:01:45+00:00",
       "category": "science",
       "categoryLabel": "Coffee Science & Technical",
+      "id": "science-1",
+      "rank": 5
+    },
+    {
+      "title": "Your daily coffee may be changing your gut in surprising ways",
+      "source": "Science Daily",
+      "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+      "summary": "",
+      "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+      "publishedAt": "2026-11-27T08:00:00+00:00",
+      "category": "science",
+      "categoryLabel": "Coffee Science & Technical",
       "id": "science-2",
+      "rank": 6
+    },
+    {
+      "title": "Beyond the Rankings: What Coffee Review’s Top 50 Coffees of 2026 Tell Us About Specialty Coffee Right Now",
+      "source": "Coffee Review",
+      "sourceUrl": "https://www.coffeereview.com/beyond-the-rankings-top-50-coffees-of-2026/",
+      "summary": "An extraordinary year for Colombia, the geographic migration of celebrated coffee varieties, and the complicated relationship between price and quality. Every year, after we complete the countdown of Coffee Review’s Top 50 Coffees, we like to step back from the individual ranking",
+      "image": "https://www.coffeereview.com/wp-content/uploads/2026/12/Coffee_Blossom_bernd-dittrich-q3E-ARBrOzc-unsplash-scaled-e1796914403880.jpg",
+      "publishedAt": "2026-12-11T19:55:10+00:00",
+      "category": "reviews",
+      "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+      "id": "reviews-1",
       "rank": 7
     },
     {
@@ -100,86 +100,62 @@
       "publishedAt": "2026-11-24T08:00:00+00:00",
       "category": "reviews",
       "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
-      "id": "reviews-1",
+      "id": "reviews-2",
       "rank": 8
     }
   ],
   "byCategory": {
     "industry": [
       {
-        "title": "Caffree Raises $6 Million to Develop Enzyme-Based Technology to Decaffeinate Coffee After Brewing",
-        "source": "Coffee Talk",
-        "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/12-2026/111548/",
-        "summary": "Startup Caffree secures $6 million to develop an enzyme that converts caffeine into a milder compound, aiming to enhance coffee enjoyment without disrupting sleep. The post Caffree Raises $6 Million to Develop Enzyme-Based Technology to Decaffeinate Coffee After Brewing appeared ",
-        "image": "https://coffeetalk.com/wp-content/uploads/2021/01/robert-shunev-OmOvMdiaZZ0-unsplash-scaled-1.jpg",
-        "publishedAt": "2026-12-10T21:13:45+00:00",
+        "title": "No One Should Cup 60 Holiday Coffees (But We Did) On The Coffee Sprudgecast",
+        "source": "Sprudge",
+        "sourceUrl": "https://sprudge.com/no-one-should-cup-60-holiday-coffees-but-we-did-on-the-coffee-sprudgecast-1768496.html",
+        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Cupping our way through 60 holiday blends on the Coffee Sprudgecast.",
+        "image": "https://sprudge.com/wp-content/uploads/2026/12/holiday-cupping-podcast-2026.jpg",
+        "publishedAt": "2026-12-11T15:00:08+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-1",
         "rank": 1
       },
       {
-        "title": "Notpla Develops Seaweed-Based Alternative to Single-Use Coffee Cups, Targeting 2028 Launch",
-        "source": "Coffee Talk",
-        "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111544/",
-        "summary": "Notpla, a sustainable packaging startup, aims to revolutionize single-use coffee cups with biodegradable materials, backed by £3.4m in Horizon Europe funding. The post Notpla Develops Seaweed-Based Alternative to Single-Use Coffee Cups, Targeting 2028 Launch appeared first on Cof",
-        "image": "https://coffeetalk.com/wp-content/uploads/jas-min-DR2jtLy8Fe4-unsplash-scaled.jpg",
-        "publishedAt": "2026-12-10T21:02:00+00:00",
+        "title": "The Insider: Headlines from the Coffee Industry",
+        "source": "Barista Magazine",
+        "sourceUrl": "https://www.baristamagazine.com/the-insider-headlines-from-the-coffee-industry-50/",
+        "summary": "Our recurring round-up of the latest specialty-coffee industry news. FROM STAFF REPORTS Featured image by Joshua Earle Derlin Roa of Colombia Wins 2026 World AeroPress Championship Derlin Roa, a coffee producer and two-time Colombian AeroPress [...] The post The Insider: Headline",
+        "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/The-Insider-WAC-Champion-11.11.2026.jpg",
+        "publishedAt": "2026-12-11T15:00:00+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-2",
         "rank": 2
       },
       {
-        "title": "Acaia Introduces Onyx, A Precision Coffee Scale For Every Stage Of The Brew",
-        "source": "Sprudge",
-        "sourceUrl": "https://sprudge.com/acaia-introduces-onyx-a-precision-coffee-scale-for-every-stage-of-the-brew-1768874.html",
-        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. From live brew-ratio calculations and on-device brew history to real-time water-retention measurement with Umbra, Onyx turns every brew into a record you can review and refine.",
-        "image": "https://sprudge.com/wp-content/uploads/2026/12/onyx_v23_display_1204-copy.jpg",
-        "publishedAt": "2026-12-10T20:24:23+00:00",
+        "title": "Weekly Coffee News: Indies Fueling San Francisco Boom + A Coffee Festival Expands",
+        "source": "Daily Coffee News",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
+        "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Indie Shops Fuel New San Francisco...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Le-Mill-San-Francisco-Coffee-cafe2-620x425.jpg",
+        "publishedAt": "2026-12-11T13:52:57+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-3",
         "rank": 3
       },
       {
-        "title": "Seoul Is Collecting Used Coffee Grounds From Local Coffee Shops",
+        "title": "In Los Angeles, An Immersive “Midnight Ballet” At File Systems Of Coffee",
         "source": "Sprudge",
-        "sourceUrl": "https://sprudge.com/seoul-is-collecting-used-coffee-grounds-from-local-coffee-shops-1762335.html",
-        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The program collects 27 metric tons of coffee grounds a day.",
-        "image": "https://sprudge.com/wp-content/uploads/2018/01/Seoul-Mapo-Guide-Michelle-Hwang-conquer-4.jpg",
-        "publishedAt": "2026-12-10T20:13:52+00:00",
+        "sourceUrl": "https://sprudge.com/in-los-angeles-an-immersive-midnight-ballet-at-file-systems-of-coffee-1765104.html",
+        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Midnight Ballet is “an immersive coffee opera omakase” by Royce Rollins of File Systems of Coffee.",
+        "image": "https://sprudge.com/wp-content/uploads/2026/12/midnight-ballet_04_act-one-tray.jpg",
+        "publishedAt": "2026-12-11T13:00:01+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-4",
         "rank": 4
-      },
-      {
-        "title": "Raihaan Esat on His Journey from Barista to Consultant",
-        "source": "Barista Magazine",
-        "sourceUrl": "https://www.baristamagazine.com/from-barista-to-consultant-raihaan-esat-on-navigating-a-career-in-coffee/",
-        "summary": "A barista who once hated coffee became head of production, a green trader, and now, a consultant. Raihaan Esat shares the lessons he learned along the way. BY VASILEIA FANARIOTI SENIOR ONLINE CORRESPONDENT Photos courtesy [...] The post Raihaan Esat on His Journey from Barista to",
-        "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/Raihaan-Esat-speaking-event-11.10.2026.png",
-        "publishedAt": "2026-12-10T15:00:00+00:00",
-        "category": "industry",
-        "categoryLabel": "Coffee Industry News & Trade Journals",
-        "id": "industry-5",
-        "rank": 5
       }
     ],
     "science": [
-      {
-        "title": "Glomming",
-        "source": "Barista Hustle",
-        "sourceUrl": "https://www.baristahustle.com/glomming/",
-        "summary": "The brew method was engineered around the concept of hitting maximal aroma capture in as little time as possible. After Prof Abbott started working on the Aroma Project... The post Glomming appeared first on Barista Hustle .",
-        "image": "https://www.baristahustle.com/wp-content/uploads/2026/12/Blog-Post-Cotton-Filter-Post-Header.jpg",
-        "publishedAt": "2026-12-10T11:47:34+00:00",
-        "category": "science",
-        "categoryLabel": "Coffee Science & Technical",
-        "id": "science-1",
-        "rank": 6
-      },
       {
         "title": "Effect of lactic acid bacteria-associated fermentation on the volatile, non-volatile, and sensory characteristics of Robusta coffee",
         "source": "Nature",
@@ -189,11 +165,35 @@
         "publishedAt": "2026-12-09T17:01:45+00:00",
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
+        "id": "science-1",
+        "rank": 5
+      },
+      {
+        "title": "Your daily coffee may be changing your gut in surprising ways",
+        "source": "Science Daily",
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+        "summary": "",
+        "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+        "publishedAt": "2026-11-27T08:00:00+00:00",
+        "category": "science",
+        "categoryLabel": "Coffee Science & Technical",
         "id": "science-2",
-        "rank": 7
+        "rank": 6
       }
     ],
     "reviews": [
+      {
+        "title": "Beyond the Rankings: What Coffee Review’s Top 50 Coffees of 2026 Tell Us About Specialty Coffee Right Now",
+        "source": "Coffee Review",
+        "sourceUrl": "https://www.coffeereview.com/beyond-the-rankings-top-50-coffees-of-2026/",
+        "summary": "An extraordinary year for Colombia, the geographic migration of celebrated coffee varieties, and the complicated relationship between price and quality. Every year, after we complete the countdown of Coffee Review’s Top 50 Coffees, we like to step back from the individual ranking",
+        "image": "https://www.coffeereview.com/wp-content/uploads/2026/12/Coffee_Blossom_bernd-dittrich-q3E-ARBrOzc-unsplash-scaled-e1796914403880.jpg",
+        "publishedAt": "2026-12-11T19:55:10+00:00",
+        "category": "reviews",
+        "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+        "id": "reviews-1",
+        "rank": 7
+      },
       {
         "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
         "source": "Gear Patrol",
@@ -203,7 +203,7 @@
         "publishedAt": "2026-11-24T08:00:00+00:00",
         "category": "reviews",
         "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
-        "id": "reviews-1",
+        "id": "reviews-2",
         "rank": 8
       }
     ],
@@ -267,7 +267,7 @@
     {
       "ok": true,
       "source": "Perfect Daily Grind",
-      "n": 30,
+      "n": 0,
       "url": "https://perfectdailygrind.com/feed"
     },
     {
@@ -297,13 +297,13 @@
     {
       "ok": true,
       "source": "Coffee Talk",
-      "n": 30,
+      "n": 0,
       "url": "https://www.coffeetalk.com/feed/"
     },
     {
       "ok": true,
       "source": "Barista Hustle",
-      "n": 30,
+      "n": 0,
       "url": "https://www.baristahustle.com/feed/"
     },
     {
@@ -333,14 +333,14 @@
     {
       "ok": true,
       "source": "Nature",
-      "n": 24,
+      "n": 22,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "News-Medical",
-      "n": 56,
+      "n": 50,
       "url": "google-news",
       "via": "google-news"
     },
@@ -359,21 +359,21 @@
     {
       "ok": true,
       "source": "The Conversation",
-      "n": 27,
+      "n": 28,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "ScienceDaily",
-      "n": 29,
+      "n": 26,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "ScienceAlert",
-      "n": 3,
+      "n": 2,
       "url": "google-news",
       "via": "google-news"
     },
@@ -396,9 +396,9 @@
       "url": "https://www.home-barista.com/rss.xml"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "Coffee Chronicler",
-      "n": 30,
+      "error": "HTTP Error 415: Unsupported Media Type",
       "url": "https://coffeechronicler.com/feed/"
     },
     {
@@ -436,7 +436,7 @@
     {
       "ok": true,
       "source": "Perfect Daily Grind Origins",
-      "n": 30,
+      "n": 0,
       "url": "https://perfectdailygrind.com/category/origins/feed/"
     },
     {
@@ -454,15 +454,15 @@
       "directError": "HTTP Error 403: Forbidden"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "Not a Barista",
-      "n": 30,
+      "error": "<urlopen error [Errno 101] Network is unreachable>",
       "url": "https://notabarista.org/feed/"
     },
     {
       "ok": true,
       "source": "Comunicaffe",
-      "n": 79,
+      "n": 83,
       "url": "google-news",
       "via": "google-news"
     },
@@ -476,7 +476,7 @@
     {
       "ok": true,
       "source": "International Coffee Organization",
-      "n": 14,
+      "n": 15,
       "url": "google-news",
       "via": "google-news"
     },

@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-12T08-12-58",
+      "scannedAt": "2026-12-12T08:12:58.065135+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "No One Should Cup 60 Holiday Coffees (But We Did) On The Coffee Sprudgecast",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/no-one-should-cup-60-holiday-coffees-but-we-did-on-the-coffee-sprudgecast-1768496.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Cupping our way through 60 holiday blends on the Coffee Sprudgecast.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/holiday-cupping-podcast-2026.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T15:00:08+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "The Insider: Headlines from the Coffee Industry",
+          "source": "Barista Magazine",
+          "sourceUrl": "https://www.baristamagazine.com/the-insider-headlines-from-the-coffee-industry-50/",
+          "summary": "Our recurring round-up of the latest specialty-coffee industry news. FROM STAFF REPORTS Featured image by Joshua Earle Derlin Roa of Colombia Wins 2026 World AeroPress Championship Derlin Roa, a coffee producer and two-time Colombian AeroPress [...] The post The Insider: Headline",
+          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/The-Insider-WAC-Champion-11.11.2026.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T15:00:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Weekly Coffee News: Indies Fueling San Francisco Boom + A Coffee Festival Expands",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/11/weekly-coffee-news-indies-fueling-san-francisco-boom-a-coffee-festival-expands/",
+          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Indie Shops Fuel New San Francisco...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Le-Mill-San-Francisco-Coffee-cafe2-620x425.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T13:52:57+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "In Los Angeles, An Immersive “Midnight Ballet” At File Systems Of Coffee",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/in-los-angeles-an-immersive-midnight-ballet-at-file-systems-of-coffee-1765104.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Midnight Ballet is “an immersive coffee opera omakase” by Royce Rollins of File Systems of Coffee.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/midnight-ballet_04_act-one-tray.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T13:00:01+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Effect of lactic acid bacteria-associated fermentation on the volatile, non-volatile, and sensory characteristics of Robusta coffee",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83630-z",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-44864-z/MediaObjects/41598_2026_44864_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T17:01:45+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Your daily coffee may be changing your gut in surprising ways",
+          "source": "Science Daily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+          "summary": "",
+          "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-27T08:00:00+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "Beyond the Rankings: What Coffee Review’s Top 50 Coffees of 2026 Tell Us About Specialty Coffee Right Now",
+          "source": "Coffee Review",
+          "sourceUrl": "https://www.coffeereview.com/beyond-the-rankings-top-50-coffees-of-2026/",
+          "summary": "An extraordinary year for Colombia, the geographic migration of celebrated coffee varieties, and the complicated relationship between price and quality. Every year, after we complete the countdown of Coffee Review’s Top 50 Coffees, we like to step back from the individual ranking",
+          "image": "https://www.coffeereview.com/wp-content/uploads/2026/12/Coffee_Blossom_bernd-dittrich-q3E-ARBrOzc-unsplash-scaled-e1796914403880.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T19:55:10+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "reviews-2",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-10",
       "scannedAt": "2026-12-11T20:47:36.261Z",
       "kind": "editorial_archive",
@@ -2816,86 +2918,6 @@
           "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-08T23:59:00+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-12T22-14-19",
-      "scannedAt": "2026-11-12T22:14:19.214619+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Nominations Are Now Open For The 18th Annual Sprudgie Awards",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/nominations-are-now-open-for-the-18th-annual-sprudgie-awards-1600761.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Nominations close Friday, December 4th at 11:59 PM PST.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T21:36:08+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "University of Kentucky Launches New Coffee Science Certificate Program",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/11-2026/111340/",
-          "summary": "The University of Kentucky launches a Coffee Science and Culture Certificate, blending practical skills with insights into the global coffee industry starting spring 2027. The post University of Kentucky Launches New Coffee Science Certificate Program appeared first on CoffeeTalk",
-          "image": "https://coffeetalk.com/wp-content/uploads/blake-verdoorn-gM-RfQsZK98-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T20:49:22+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Robot Barista Outperforms Human Baristas in Speed Competition",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/11-2026/111331/",
-          "summary": "Hi-Dolphin's COFE+ robotic café outperformed baristas in a competition, showcasing speed and consistency in beverage preparation at the Hongqiao Coffee Culture Festival. The post Robot Barista Outperforms Human Baristas in Speed Competition appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/35f5709ded7d4bfba63d48d76c4583c6.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T20:44:15+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "NY-Based Colombian Coffee Roaster Devoción Releases Limited-Edition 2026 Holiday Blend & Unveils Its Holiday Gift Guide",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/ny-based-colombian-coffee-roaster-devocion-releases-limited-edition-2026-holiday-blend-unveils-its-holiday-gift-guide-1600759.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A seasonal blend with notes of milk chocolate, orange marmalade, nutmeg and mulled wine leads a lineup of gifts for every coffee lover on the list, from stocking stuffers to coff",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/holiday-blend-devocion-144724924-copy.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T19:05:31+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Pumpkin seed protein puts a twist on nondairy coffee creamer",
-          "source": "Phys.org",
-          "sourceUrl": "https://phys.org/news/2026-11-pumpkin-seed-protein-nondairy-coffee.html",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T17:20:10+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "publisher refused (404); too small 320x320"
-        },
-        {
-          "id": "science-2",
-          "title": "Scientists Developed a Plant-Based Alternative to The Plastic Inside Your Coffee Cup",
-          "source": "ScienceAlert",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaU84RUhfNnFla3FodUV3TUhRWVc5RjczUWM5dk41aG5LWURnem1BMG1VX0pndldYYVdDTVltZWs0QTB3R0QyamM3Rjc5R1J1VlhPRlZjSVlwbmhpWndzYWpqRlczTHJRMWNqZ0JpNHI4NG4tVnFDNGxZeG5Ra0k0c0pKOE15NHlXZ09JUVRhZXdZcU1sTnplSFRkQklMMzZGMXhmUkd2WnVwMXRpaTdQazBmYw",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T16:04:36+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical",
           "coverNote": "Google News link; the publisher's own page was not found"
