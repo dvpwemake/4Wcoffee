@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-13T08-19-32",
+      "scannedAt": "2026-12-13T08:19:32.025801+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "It’s Beginning To Look A Lot Like Gear-mas",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/its-beginning-to-look-a-lot-like-gear-mas-1772315.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. This week's selection of gear is...",
+          "image": "https://sprudge.com/wp-content/uploads/2026/07/mhw-3bomber-x-press58-sprudge-coffee-gear.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-12T13:00:07+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Hojicha’s Cafe Takeover Is Just Getting Started",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/hojichas-cafe-takeover-is-just-getting-started/",
+          "summary": "Matcha may have been first on the scene, but its roasted green tea companion is cementing its place in coffee shop culture. The post Hojicha’s Cafe Takeover Is Just Getting Started appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Collage-matcha-meets-hojicha@1x-3.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T13:00:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Fair Mountain Coffee Roasters Climbs to Three New Jersey Cafes",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/10/fair-mountain-coffee-roasters-climbs-to-three-new-jersey-cafes/",
+          "summary": "Fair Mountain Coffee Roasters continues to reach for new peaks with the opening of a cafe in Florham Park, New Jersey. The new shop joins an existing cafe in Gladstone...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Fair-Mountain-Coffee-Florham-Park-bar-1-620x437.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T13:55:43+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Effect of lactic acid bacteria-associated fermentation on the volatile, non-volatile, and sensory characteristics of Robusta coffee",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83630-z",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-44864-z/MediaObjects/41598_2026_44864_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T17:01:45+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Your daily coffee may be changing your gut in surprising ways",
+          "source": "Science Daily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+          "summary": "",
+          "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-27T08:00:00+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "From hand-woven wicker to gold leaf, Victoria Arduino brings bespoke coffee machines to Seoul",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/from-hand-woven-wicker-to-gold-leaf-victoria-arduino-brings-bespoke-coffee-machines-to-seoul/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-105535.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T10:49:59+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "ICO report: World green coffee exports hit new all-time high of 123.91 million bags in 2025/26",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T23:59:17+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-12T08-12-58",
       "scannedAt": "2026-12-12T08:12:58.065135+00:00",
       "items": [
@@ -2839,85 +2941,6 @@
           "image": "",
           "imageLocked": false,
           "publishedAt": "2026-11-14T11:44:21+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-13T21-27-48",
-      "scannedAt": "2026-11-13T21:27:48.973510+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Ohio’s Branch Street Cafe Becomes Denizen as Managers Take Ownership",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/13/ohios-branch-street-cafe-becomes-denizen-as-managers-take-ownership/",
-          "summary": "After more than a decade of serving guests at their independent coffee shop in Boardman, Ohio, the owners of Branch Street Coffee Roasters have handed the keys to two longtime...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Branch-Street-Denizen-cafe-4-1-620x406.jpeg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-13T14:39:55+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Weekly Coffee News: New Coffee Education Certificate + ICO Price Edges Down",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/13/weekly-coffee-news-new-coffee-education-certificate-ico-price-edges-down/",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Cover Your Assets Unveils Major Software...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/CYA-coffee-software-620x349.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-13T13:41:57+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Our Brains Crave Coffee For More Than Just Flavor",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/our-brains-crave-coffee-for-more-than-just-flavor-1591204.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Our bodies may understand coffee's effect better than we realized.",
-          "image": "https://sprudge.com/wp-content/uploads/2021/11/brain_coffee_illo.jpeg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-13T13:00:36+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Seeds of Change in Colombia’s Caldas Department",
-          "source": "Fresh Cup",
-          "sourceUrl": "https://freshcup.com/seeds-of-change-in-colombias-caldas-department/",
-          "summary": "Forest Coffee’s Reforest program pays Colombian producers in Caldas a premium and supplies native tree seedlings while connecting them with specialty buyers. The post Seeds of Change in Colombia’s Caldas Department appeared first on Fresh Cup .",
-          "image": "https://freshcup.com/wp-content/uploads/2026/11/974297CE-2728-4EC3-8497-09764C3352FB-1945-00001FE43EF8DF9D.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-13T12:50:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-5",
-          "title": "Coffee News Recap, 13 Nov: First lots traded under ICE metric arabica futures contracts, Brazil’s 2027/28 crop expected to meet predictions, but El Niño threat looms & other stories",
-          "source": "Perfect Daily Grind",
-          "sourceUrl": "https://perfectdailygrind.com/2026/11/coffee-news-recap-13-november-2026/",
-          "summary": "First lots traded under ICE metric arabica futures contracts, Cropster and Algrano launch new integration, Manchester Coffee Festival to begin on 20 November & more. The post Coffee News Recap, 13 Nov: First lots traded under ICE metric arabica futures contracts, Brazil’s 2027/28",
-          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/11/13_11_FridayRecap__FB-THUMBNAIL.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-13T12:33:29+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Coffee, vegetables and exercise share a surprising connection in your gut",
-          "source": "News-Medical",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQc05iVjJ0YW5MMWlkN1JzazhFeU5IRzZUSjhKclE1QzVXdHVVM042anNFX1M0V3VSWUNDZm9hNlN4VVBPeTNKSUQtUDFtcTVvZV9Cc1ItOV9vVEk4aEZZU01yYU8tNGEyaE5aaUZrNklLWFZLNVVjRklWcEp3bHRRMnc1VWVxdW5oRHB4SWFyZlBWRWY5V0ZVU2p6d3lZbmpJbkdqZldPNkdJcGc4ckpYODhPM3ZsenRVck1Fbw",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-08T23:59:00+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical",
           "coverNote": "Google News link; the publisher's own page was not found"
