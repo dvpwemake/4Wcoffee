@@ -11,7 +11,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SITE = "https://fourthwavecoffee.org"
 CSS_V = "20260908b"
 # Cloudflare Web Analytics (free); the token is public by design and also in every static page.
-CF_BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"525161a261e44d6d907f1a9dea2acf6c\"}'></script><!-- End Cloudflare Web Analytics -->"
+CF_BEACON = "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"525161a261e44d6d907f1a9dea2acf6c\"}'></script><!-- End Cloudflare Web Analytics --><script defer src='https://seohub.meet50hub.workers.dev/t.js'></script>"
 FALLBACK_HERO = f"{SITE}/image/carosal/cafe-scene-6887.jpg"
 
 

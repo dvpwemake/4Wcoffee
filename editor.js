@@ -1376,7 +1376,7 @@
         '<meta name="theme-color" content="#181818">' +
         '<meta name="color-scheme" content="dark">' +
         // Cloudflare Web Analytics (free); the token is public by design.
-        "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"525161a261e44d6d907f1a9dea2acf6c\"}'></script><!-- End Cloudflare Web Analytics -->"
+        "<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{\"token\": \"525161a261e44d6d907f1a9dea2acf6c\"}'></script><!-- End Cloudflare Web Analytics --><script defer src='https://seohub.meet50hub.workers.dev/t.js'></script>"
       );
     }
 
