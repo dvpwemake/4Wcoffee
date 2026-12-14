@@ -1565,6 +1565,8 @@
         "<!DOCTYPE html>\n<html lang=\"en\"><head><meta charset=\"utf-8\">" +
         '<meta name="viewport" content="width=device-width, initial-scale=1">' +
         "<title>Editorials | Fourth Wave Coffee</title>" +
+        '<meta name="description" content="Archive of Fourth Wave Coffee daily editorials.">' +
+        '<link rel="canonical" href="https://fourthwavecoffee.org/e/">' +
         this.brandHead("../") +
         '<link rel="stylesheet" href="../site.css?v=20260908b">' +
         '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">' +
