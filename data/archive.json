@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-14T08-08-16",
+      "scannedAt": "2026-12-14T08:08:16.186955+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Forget Milk & Cookies, This Year Santa Wants A Curated Selection Of Coffees",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/forget-milk-cookies-this-year-santa-wants-a-curated-selection-of-coffees-1772330.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/night-swim-holiday-blend-copy.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-13T13:00:17+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Coffee News Recap, 11 Dec: PRF Mexico announces first speakers, Starbucks matcha sales pass US$1bn & other stories",
+          "source": "Perfect Daily Grind",
+          "sourceUrl": "https://perfectdailygrind.com/2026/12/coffee-news-recap-11-december-2026/",
+          "summary": "Producer & Roaster Forum announces first speakers for Mexico, Derlin Roa wins the 2026 World AeroPress Championship, Terres de Café opens Légendes omakase tastings to the public, Starbucks’ matcha sales surpass US$1bn & more The post Coffee News Recap, 11 Dec: PRF Mexico announce",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/11_12_FridayRecap__FB-THUMBNAIL.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T13:07:13+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Polish Designer Develops Coffee Shop Atlas for 3,200 of Europe’s Best Specialty Cafes",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111540/",
+          "summary": "A new app, Specialty Atlas, aims to guide coffee lovers to quality cafés, featuring hand-verified listings and unique brewing tools. The post Polish Designer Develops Coffee Shop Atlas for 3,200 of Europe’s Best Specialty Cafes appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/miquel-parera-KaLddMFJ2uc-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T20:57:20+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Effect of lactic acid bacteria-associated fermentation on the volatile, non-volatile, and sensory characteristics of Robusta coffee",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83630-z",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-44864-z/MediaObjects/41598_2026_44864_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-09T17:01:45+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Your daily coffee may be changing your gut in surprising ways",
+          "source": "Science Daily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261126063321.htm",
+          "summary": "",
+          "image": "https://www.sciencedaily.com/images/1920/espresso-coffee-flows-from-portafilter-into-cup.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-27T08:00:00+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "The Mid-Century Modern Moccamaster Coffee Maker Is Way Below Retail",
+          "source": "Gear Patrol",
+          "sourceUrl": "https://www.gearpatrol.com/deals/technivorm-moccamaster-kbgv-select-sale/",
+          "summary": "",
+          "image": "https://www.gearpatrol.com/wp-content/uploads/sites/2/2026/11/Moccamaster-KBGV-Select-16x9-Lead-1.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-11-24T08:00:00+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "From hand-woven wicker to gold leaf, Victoria Arduino brings bespoke coffee machines to Seoul",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/from-hand-woven-wicker-to-gold-leaf-victoria-arduino-brings-bespoke-coffee-machines-to-seoul/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-10-105535.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-11T10:49:59+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "ICO report: World green coffee exports hit new all-time high of 123.91 million bags in 2025/26",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/ico-report-global-green-coffee-exports-hit-new-record-of-123-91-million-bags-in-2025-26-up-1-3/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T23:59:17+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-13T08-19-32",
       "scannedAt": "2026-12-13T08:19:32.025801+00:00",
       "items": [
@@ -2889,61 +2991,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-11.html",
           "isEditorialArchive": true,
           "publishDate": "2026-11-11"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-14T19-58-16",
-      "scannedAt": "2026-11-14T19:58:16.405066+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Some Coffee Gear Ideas To Pique Your Holiday Shopping Interest",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/some-coffee-gear-ideas-to-pique-your-holiday-shopping-interest-1605703.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. This week's selection of gear is...",
-          "image": "https://sprudge.com/wp-content/uploads/2026/07/comandante-c60-baracuda-stone-washed-sprudge-coffee-gear.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-14T13:00:39+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Pesticides Banned in the EU See Continued Use on Kenyan Coffee Farms",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111328/",
-          "summary": "Activists warn that hazardous pesticides in Kenya's coffee industry pose serious health risks, despite increasing monitoring efforts and bans in Europe. The post Pesticides Banned in the EU See Continued Use on Kenyan Coffee Farms appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/michael-starkie-8T8zhNm2fpE-unsplash-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T20:30:13+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "China’s Zero-Tariff Policy Draws Significant Kenyan Coffee Exports",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/11-2026/111326/",
-          "summary": "Kenyan coffee exports to China surge under zero-tariff policy, as companies leverage the 9th China International Import Expo to expand partnerships and market presence. The post China’s Zero-Tariff Policy Draws Significant Kenyan Coffee Exports appeared first on CoffeeTalk .",
-          "image": "https://coffeetalk.com/wp-content/uploads/diego-catto-2NiVOHcIx4I-unsplash-1.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T20:17:23+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Scientists discover a surprisingly simple way to turn coffee waste into fuel",
-          "source": "Science Daily",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9YMnVWX21MTVpXMkFoM0RFVHpuenBrazVyUjMtVklxRTFJNU9Wd3BmbFFwSDhFWE1hSjhqbUhsbVZtTlZtcWEwWmRCT1FCQmZwZ2xKUktMSklNNldDOHp3WjhPRXMycHZGdEJMallB",
-          "summary": "",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-14T11:44:21+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical",
-          "coverNote": "Google News link; the publisher's own page was not found"
         }
       ]
     }
