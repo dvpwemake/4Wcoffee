@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-11",
+      "scannedAt": "2026-12-14T18:45:53.064Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-11",
+          "rank": 0,
+          "title": "From Seaweed Cups to Post-Brew Enzymes, Coffee Rethinks the Ritual",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Biotech, precision hardware, and circular waste reshape modern brewing.",
+          "image": "https://www.baristahustle.com/wp-content/uploads/2026/12/Blog-Post-Cotton-Filter-Post-Header.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-11.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-11"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-14T08-08-16",
       "scannedAt": "2026-12-14T08:08:16.186955+00:00",
       "items": [
@@ -2971,26 +2991,6 @@
           "publishedAt": "2026-11-14T11:44:21+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
-        }
-      ]
-    },
-    {
-      "batchId": "editorial_2026-11-11",
-      "scannedAt": "2026-11-14T20:49:03.976Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-11-11",
-          "rank": 0,
-          "title": "Brewing Niches, Nerves, and Novel Biology",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "As extraction methods and long-ferment experiments push the limits of flavor, science is finally unraveling exactly how coffee rewires our bodies.",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/coffee-decaf-620x414.jpg",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-11.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-11-11"
         }
       ]
     }
