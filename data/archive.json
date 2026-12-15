@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-15T12-02-41",
+      "scannedAt": "2026-12-15T12:02:41.681877+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "He Are The Results Of The 2027 Roasters Championship",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/he-are-the-results-of-the-2027-roasters-championship-1769060.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The results of the 2027 US Roasters Championship in Kona, Hawaii.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/2027-usrc.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T18:12:54+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Design Details: Rolling with Rock at Peacock in Hail, Saudi Arabia",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/14/design-details-rolling-with-rock-at-peacock-in-hail-saudi-arabia/",
+          "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/10/Peacock-Coffee-Hail-Saudi-Arabia-1-620x414.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T16:10:14+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "An Update on Matcha Prices: What the 2026 Tencha Auctions Will Mean for Cafés",
+          "source": "Barista Magazine",
+          "sourceUrl": "https://www.baristamagazine.com/what-the-2026-tencha-auctions-mean-for-cafes/",
+          "summary": "Rising tencha prices are driving up matcha costs, but café owners can manage the impact. BY HIROSHI ASAMI BARISTA MAGAZINE ONLINE Featured photo by Phuong Nguyen What to know: Matcha prices are rising; Japanese tencha [...] The post An Update on Matcha Prices: What the 2026 Tench",
+          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/tencha-tea-fields-11.14.2026-1.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T15:00:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "Study: Climate Change May Erode Coffee Quality and Price Premiums",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/14/study-climate-change-may-erode-coffee-quality-and-price-premiums/",
+          "summary": "Climate change threatens to undermine the economic value of coffee for farmers not only by reducing yields, but also by diminishing cup quality and the associated price premiums, according to...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/arabica-coffee-620x414.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T12:55:19+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-5",
+          "title": "Coffee News Club: December 14th",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/coffee-news-club-december-14th/",
+          "summary": "Caffree wants to decaffeinate your coffee—after brewing. Plus, labor disputes at Peace Coffee and Blue Bottle, and a new study finds coffee could lower the risk of recurring blood clots. The post Coffee News Club: December 14th appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Coffee-News-Club_-December-14th.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T12:54:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-6",
+          "title": "Nestlé Will Pay More For Coffee In Chiapas, But Farmers Wanted More",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/nestle-will-pay-more-for-coffee-in-chiapas-but-farmers-wanted-more/",
+          "summary": "Following protests from farmers and intervention from Mexico’s government, Nestlé has announced that it will increase the price it pays for Mexican robusta. The post Nestlé Will Pay More For Coffee In Chiapas, But Farmers Wanted More appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-24-1024x637.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-10T13:01:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83425-2",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-72577-w/MediaObjects/41598_2026_72577_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T11:55:21+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41538-026-01255-y",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-025-92401-1/MediaObjects/41598_2025_92401_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T09:44:41+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-11",
       "scannedAt": "2026-12-14T18:45:53.064Z",
       "kind": "editorial_archive",
@@ -2912,85 +3014,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-14.html",
           "isEditorialArchive": true,
           "publishDate": "2026-11-14"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-15T20-25-58",
-      "scannedAt": "2026-11-15T20:25:58.809368+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Your Coffee Is The Prettiest Coffee Of All The Coffee",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/your-coffee-is-the-prettiest-coffee-of-all-the-coffee-1605714.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. A weekly curated selection of coffees from the Sprudge Roaster's Village.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/perc_holidayhavoc_shop1_2026.png-copy.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-15T13:00:45+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Verena Street Coffee Launches Its Longest Black Friday Sale Yet With “Buy More, Save More” Savings Up to 40% Off",
-          "source": "Coffee Talk",
-          "sourceUrl": "https://coffeetalk.com/daily-dose/announcements/11-2026/111322/",
-          "summary": "Verena Street Coffee Co. launches its longest holiday sale, offering up to 40% off online coffee purchases from November 10 to 30, 2026. The post Verena Street Coffee Launches Its Longest Black Friday Sale Yet With “Buy More, Save More” Savings Up to 40% Off appeared first on Cof",
-          "image": "",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T20:02:11+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals",
-          "coverNote": "too small 338x107"
-        },
-        {
-          "id": "industry-3",
-          "title": "Researchers Have Created A Plant-Based To-Go Cup Liner To Keep You From Drinking Microplastics",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/researchers-have-created-a-plant-based-to-go-cup-liner-to-keep-you-from-drinking-microplastics-1586042.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Researchers have created a new plastic-free liner for to-go cups.",
-          "image": "https://sprudge.com/wp-content/uploads/2020/11/microplastics-paper-cup.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-12T17:41:33+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Tunable surface functionalities in coffee-waste–derived carbon enable high-capacity antibiotic adsorption",
-          "source": "Nature",
-          "sourceUrl": "https://doi.org/10.1038/s41598-026-80476-3",
-          "summary": "",
-          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-51191-w/MediaObjects/41598_2026_51191_Fig1_HTML.png",
-          "imageLocked": false,
-          "publishedAt": "2026-11-15T16:10:42+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "science-2",
-          "title": "Coffee Doesn't Just Help You Poop. It May Change The Physiology in Your Gut.",
-          "source": "ScienceAlert",
-          "sourceUrl": "https://www.sciencealert.com/coffee-doesnt-just-help-you-poop-it-may-change-the-physiology-in-your-gut",
-          "summary": "",
-          "image": "https://www.sciencealert.com/images/2026/11/GettyImages-540712457-2560x1440-1-1200x675.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-15T02:02:20+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "science-3",
-          "title": "Scientists discover a surprisingly simple way to turn coffee waste into fuel",
-          "source": "Science Daily",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBZM191UEhYNFZBQmxRQVd3dV9yMWNlYjdMSkIyNktXOU5idU05SWlzRGQyVUJDSTJWZjc0Xy1MZlpERklDMlVnaUlab2RwMHRZNGJJdENDQjVBNjk4aWJpcEhzWDZBYkRCYm95c0tzbw",
-          "summary": "",
-          "image": "https://www.sciencedaily.com/images/1920/used-cone-coffee-filter.webp",
-          "imageLocked": true,
-          "publishedAt": "2026-11-14T11:44:21+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
         }
       ]
     }
