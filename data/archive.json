@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-16T08-46-29",
+      "scannedAt": "2026-12-16T08:46:29.338072+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Brazil’s Coffee Sector Advances EUDR Traceability Ahead of Implementation Date",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/12-2026/111579/",
+          "summary": "Brazilian agribusiness exporters enhance readiness for EU's anti-deforestation law, with significant advancements in traceability and supply chain management ahead of December deadline. The post Brazil’s Coffee Sector Advances EUDR Traceability Ahead of Implementation Date appear",
+          "image": "https://coffeetalk.com/wp-content/uploads/diego-catto-9LqctKiRP5c-unsplash.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-15T20:10:47+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "The Hidden Costs of Opening a Cafe: Budgeting Secrets",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111571/",
+          "summary": "Avoid financial failure by uncovering the hidden costs of opening a cafe. Learn why your initial startup budget often falls short and how to plan ahead. The post The Hidden Costs of Opening a Cafe: Budgeting Secrets appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/sEYRAJt_ndU-HD.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-15T20:03:35+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "NBA Star Luka Dončić Gave The Gift Of Espresso This Holiday Season",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/nba-star-luka-doncic-gave-the-gift-of-espresso-this-holiday-season-1787604.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Dončić gifted over 140 Breville Oracle Jet espresso machines to teammates and staff.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/luka-claus.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-15T18:56:08+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "Portland Coffee Roasters Launches Year-End Giving Tuesday Match Campaign To Support Public Media",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/portland-coffee-roasters-launches-year-end-giving-tuesday-match-campaign-to-support-public-media-1790802.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. PCR Founder Mark Stell pledges to match $1 per-bag donations on all online purchases of OPBEANS through December 31.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/opbeans2.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-15T17:29:57+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+          "source": "Science Daily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+          "summary": "",
+          "image": "https://www.sciencedaily.com/images/1920/praearcturus-gigas-life-reconstruction.webp",
+          "imageLocked": false,
+          "publishedAt": "2026-12-15T12:53:17+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83425-2",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-72577-w/MediaObjects/41598_2026_72577_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T11:55:21+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "origin-1",
+          "title": "Kenya’s coffee industry at a pivotal moment: building value at origin and mapping the country’s flavour diversity",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/kenyas-coffee-industry-building-value-at-origin-and-mapping-the-countrys-flavour-diversity/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Sheila--1068x1159.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T23:59:44+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Coffee and chocolate prices fall in Europe, but cocoa’s 70% rebound could reverse the trend in 2027",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/coffee-and-chocolate-prices-fall-in-europe-but-cocoas-70-rebound-could-reverse-the-trend-in-2027/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2025/12/Dark-chocolate.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T23:20:23+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-15T12-02-41",
       "scannedAt": "2026-12-15T12:02:41.681877+00:00",
       "items": [
@@ -2994,26 +3096,6 @@
           "publishedAt": "2026-11-15T22:59:05+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
-        }
-      ]
-    },
-    {
-      "batchId": "editorial_2026-11-14",
-      "scannedAt": "2026-11-15T20:56:35.578Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-11-14",
-          "rank": 0,
-          "title": "Beyond the Roast: Trade Shifts, AI Espresso, and Origin Realities",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "Specialty coffee’s next chapter pairs technical leaps with urgent accountability.",
-          "image": "https://coffeetalk.com/wp-content/uploads/michael-starkie-8T8zhNm2fpE-unsplash-scaled.jpg",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-14.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-11-14"
         }
       ]
     }
