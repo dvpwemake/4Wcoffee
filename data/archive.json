@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-14",
+      "scannedAt": "2026-12-16T20:50:32.821Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-14",
+          "rank": 0,
+          "title": "Volume, Craft, and the Chemistry of the Cup",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Global coffee scales up as science and craft deepen.",
+          "image": "https://coffeetalk.com/wp-content/uploads/miquel-parera-KaLddMFJ2uc-unsplash-scaled.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-14.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-14"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-16T08-46-29",
       "scannedAt": "2026-12-16T08:46:29.338072+00:00",
       "items": [
@@ -3016,84 +3036,6 @@
           "image": "https://ars.els-cdn.com/content/image/1-s2.0-S2772416625003778-ga1.jpg",
           "imageLocked": true,
           "publishedAt": "2026-11-15T22:52:30+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-11-16T23-46-06",
-      "scannedAt": "2026-11-16T23:46:06.781730+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "BioPouches Expands Flexible Coffee Packaging Solutions As Brands Shift Toward Smaller Production Runs",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/biopouches-expands-flexible-coffee-packaging-solutions-as-brands-shift-toward-smaller-production-runs-1625594.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. BioPouches offers smaller order sizes for coffee packaging.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/factory-birdeye-view-scaled.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-16T20:19:17+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "Send Us Your Holiday Coffees For A Festive Podcast Cupping!",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/send-us-your-holiday-coffees-for-a-festive-podcast-cupping-1605731.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Friends, Romans, countrymen, lend me your blends.",
-          "image": "https://sprudge.com/wp-content/uploads/2025/12/holiday-blends-guide-buzzy-and-spesh-in-a-coffee-snowstorm.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-16T18:48:51+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "Bean-less in Berlin: Lupine Coffee Gets Its Second Win",
-          "source": "Barista Magazine",
-          "sourceUrl": "https://www.baristamagazine.com/bean-less-in-berlin-lupine-coffee-gets-its-second-win/",
-          "summary": "A German coffee substitute with roots reaching back to 1897 is brewing a comeback, and a U.S. brand is carrying it across the Atlantic. BY BHAVI PATEL BARISTA MAGAZINE ONLINE Featured photo courtesy of Kein [...] The post Bean-less in Berlin: Lupine Coffee Gets Its Second Win app",
-          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/11/Lupine-coffee-featured-image-11.16.2026.webp",
-          "imageLocked": false,
-          "publishedAt": "2026-11-16T15:00:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Forced Labor Import Bans Are Reaching the Coffee Sector. Are Companies Ready?",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/16/forced-labor-import-bans-are-reaching-the-coffee-sector-are-companies-ready/",
-          "summary": "For years, forced labor import bans have been viewed by many coffee companies as a remote legal concern. That perspective is changing, and quickly. U.S. Customs and Border Protection (CBP)...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/picked-coffee-drying-fermentation-620x414.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-16T14:00:10+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-5",
-          "title": "Crema Coffee Roasters Rises Again in Nashville with New Roastery",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/11/16/crema-coffee-roasters-rises-again-in-nashville-with-new-roastery/",
-          "summary": "Continually rising like its velvety, golden-brown namesake, Tennessee-based Crema Coffee Roasters recently moved into a 2,400-square-foot standalone roastery in East Nashville. Boosting capacity for its growing wholesale, retail and online...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Crema-Coffee-Roastery-East-Nashville-1-620x414.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-11-16T13:20:57+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Tunable surface functionalities in coffee-waste–derived carbon enable high-capacity antibiotic adsorption",
-          "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMickFVX3lxTFBLQ0tTZGp3T2J2eU5lM25ld0I5SThPUzFJS2pJQlV0amZpLXhpdkFBZDF3R2JFZDE5WlFEbkg2SzJ3NV8yZTNDVGhzWG53UmhQU1E1YU1SZXNQQ3BmUHlVUndySVFVRG9ua0hGQ05BQ05lQQ",
-          "summary": "",
-          "image": "https://ars.els-cdn.com/content/image/1-s2.0-S2772416625003778-ga1.jpg",
-          "imageLocked": true,
-          "publishedAt": "2026-11-15T22:59:05+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
         }
