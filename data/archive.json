@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-16",
+      "scannedAt": "2026-12-17T20:24:20.837Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-16",
+          "rank": 0,
+          "title": "The True Cost of the Cup",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Traceability, tolerance, and what coffee really costs.",
+          "image": "https://coffeetalk.com/wp-content/uploads/diego-catto-9LqctKiRP5c-unsplash.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-16.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-16"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-17T19-47-09",
       "scannedAt": "2026-12-17T19:47:09.921630+00:00",
       "items": [
@@ -3041,26 +3061,6 @@
           "category": "reviews",
           "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
           "coverNote": "Google News link; the publisher's own page was not found"
-        }
-      ]
-    },
-    {
-      "batchId": "editorial_2026-11-15",
-      "scannedAt": "2026-11-18T00:51:51.136Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-11-15",
-          "rank": 0,
-          "title": "Beyond the Brew: Coffee Science, Circular Waste, and Community Impact",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "New research reveals how spent grounds, daily cups, and plastic-free packaging are redefining coffee’s role in health and sustainability.",
-          "image": "https://www.sciencealert.com/images/2026/11/GettyImages-540712457-2560x1440-1-1536x864.jpg",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-11-15.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-11-15"
         }
       ]
     }
