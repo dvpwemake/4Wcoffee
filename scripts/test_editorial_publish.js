@@ -83,4 +83,20 @@ const crawler = fs.readFileSync(path.join(__dirname, "crawl-signals.py"), "utf8"
   check(!/vary form|Select hero from selected|Mark published when ready/.test(src), who + " has no dek-form, hero or mark-published lines");
 });
 
+// Latest Beat cover locks only grow (owner 2026-12-18): 1dd3cde rebuilt the file from today's items and dropped older locks.
+const locksOnMain = { "https://a.example/old": "https://img.example/old.jpg", "https://a.example/same": "https://img.example/before.jpg" };
+const locks = api.coverLocks(locksOnMain, [
+  { sourceUrl: "https://a.example/same", image: "https://img.example/after.jpg" },
+  { sourceUrl: "https://a.example/new", image: "https://img.example/new.jpg" },
+  { sourceUrl: "https://a.example/nocover", image: "" },
+]);
+check(locks["https://a.example/old"] === "https://img.example/old.jpg", "an older lock stays after a publish");
+check(locks["https://a.example/same"] === "https://img.example/after.jpg", "today's cover replaces the lock for the same address");
+check(locks["https://a.example/new"] === "https://img.example/new.jpg" && !("https://a.example/nocover" in locks), "new covers are added, empty ones are not");
+check(Object.keys(api.coverLocks(null, [])).length === 0 && Object.keys(api.coverLocks([1, 2], [])).length === 0, "a missing or bad file gives no locks");
+const editorSrc = fs.readFileSync(path.join(root, "editor.js"), "utf8");
+const pub = editorSrc.slice(editorSrc.indexOf("async publishSignals()"), editorSrc.indexOf("toast(msg, kind)"));
+check(/gh\.readAt\("data\/image-overrides\.json"/.test(pub) && /EditorialPublish\.coverLocks\(onMain, data\.items\)/.test(pub), "Latest Beat publish merges with the locks on main");
+check(!/var overrides = \{\};/.test(pub), "Latest Beat publish no longer starts the locks from nothing");
+
 console.log("editorial-publish tests ok " + n);

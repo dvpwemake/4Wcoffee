@@ -2500,10 +2500,20 @@
       var js = "window.SIGNALS = " + JSON.stringify(data) + ";\n";
       var json = JSON.stringify(data, null, 2) + "\n";
       this.toast("Publishing Latest Beat…", "info");
-      var overrides = {};
-      (data.items || []).forEach(function (it) {
-        if (it.sourceUrl && it.image) overrides[it.sourceUrl] = it.image;
-      });
+      /* Keep every lock already on main (read through the API, not the Pages copy); a failed read stops the publish. */
+      var gh = global.FwGitHubPublish;
+      var onMain = {};
+      try {
+        gh.setToken(this.readPat());
+        onMain = JSON.parse(await gh.readAt("data/image-overrides.json", gh.BRANCH));
+      } catch (e) {
+        if (e.status !== 404) {
+          this.toast("Could not read the cover locks on GitHub. Nothing was published.", "error");
+          this.log("err", "image-overrides.json: " + (e.message || e));
+          return;
+        }
+      }
+      var overrides = global.EditorialPublish.coverLocks(onMain, data.items);
       var ok0 = await this.putGithubFile(
         "data/image-overrides.json",
         JSON.stringify(overrides, null, 2) + "\n",

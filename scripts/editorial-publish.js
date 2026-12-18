@@ -86,12 +86,28 @@
     return String(now == null ? Date.now() : now);
   }
 
+  /* Latest Beat publish (owner 2026-12-18): admin cover locks only grow. The file on main is kept and
+     today's covers are added or replace the same address; a publish never drops an older lock. */
+  function coverLocks(onMain, items) {
+    var out = {};
+    if (onMain && typeof onMain === "object" && !Array.isArray(onMain)) {
+      Object.keys(onMain).forEach(function (k) {
+        if (k && typeof onMain[k] === "string" && onMain[k]) out[k] = onMain[k];
+      });
+    }
+    (items || []).forEach(function (it) {
+      if (it && it.sourceUrl && it.image) out[it.sourceUrl] = it.image;
+    });
+    return out;
+  }
+
   var api = {
     historyForPublish: historyForPublish,
     parseEditorialData: parseEditorialData,
     archiveWithEditorial: archiveWithEditorial,
     stampEditorialSrc: stampEditorialSrc,
     stampToken: stampToken,
+    coverLocks: coverLocks,
   };
   if (root) root.EditorialPublish = api;
   if (typeof module === "object" && module.exports) module.exports = api;
