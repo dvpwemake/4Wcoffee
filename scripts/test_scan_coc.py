@@ -37,16 +37,19 @@ def batch_at(iso, url="https://pub.example/a"):
 
 
 @with_root
-def test_archive_replaces_only_todays_scan_batch(root):
+def test_archive_replaces_only_todays_pacific_scan_batch_and_keeps_all(root):
     arc = root / "data" / "archive.json"
+    old = [{"batchId": "auto_old%d" % i, "scannedAt": "2026-10-01T20:00:00+00:00", "items": [{}]} for i in range(60)]
     arc.write_text(json.dumps({"batches": [
-        {"batchId": "editorial_2026-12-17", "scannedAt": "2026-12-18T01:00:00Z", "kind": "editorial_archive", "items": [{}]},
-        {"batchId": "auto_2026-12-18T04-00-00", "scannedAt": "2026-12-18T04:00:00+00:00", "items": [{}]},
-        {"batchId": "auto_2026-12-17T20-00-00", "scannedAt": "2026-12-17T20:00:00+00:00", "items": [{}]},
-    ]}))
-    mod.merge_archive(batch_at("2026-12-18T08:00:00+00:00"))
+        {"batchId": "editorial_2026-12-17", "scannedAt": "2026-12-19T01:00:00Z", "kind": "editorial_archive", "items": [{}]},
+        {"batchId": "auto_2026-12-19T02-00-00", "scannedAt": "2026-12-19T02:00:00+00:00", "items": [{}]},
+        {"batchId": "auto_2026-12-18T07-00-00", "scannedAt": "2026-12-18T07:00:00+00:00", "items": [{}]},
+    ] + old}))
+    # 2026-12-19T06:00Z is 22:00 Pacific on 12-18: it replaces the 18:00 Pacific batch, not the 12-17 23:00 one.
+    mod.merge_archive(batch_at("2026-12-19T06:00:00+00:00"))
     ids = [b["batchId"] for b in json.loads(arc.read_text())["batches"]]
-    assert ids == ["auto_2026-12-18T08-00-00", "editorial_2026-12-17", "auto_2026-12-17T20-00-00"], ids
+    assert ids[:3] == ["auto_2026-12-19T06-00-00", "editorial_2026-12-17", "auto_2026-12-18T07-00-00"], ids[:3]
+    assert len(ids) == 63, "history was cut: %d" % len(ids)
 
 
 @with_root
@@ -119,11 +122,12 @@ def test_workflows_follow_coc():
     assert (ROOT / ".nojekyll").exists()
     crawler = (ROOT / "scripts" / "crawl-signals.py").read_text()
     assert "once_a_day" not in crawler and "already_scanned_today" not in crawler
+    assert "ARCHIVE_MAX" not in crawler and "[:45]" not in crawler, "the archive is cut again"
 
 
 if __name__ == "__main__":
     for t in (
-        test_archive_replaces_only_todays_scan_batch,
+        test_archive_replaces_only_todays_pacific_scan_batch_and_keeps_all,
         test_scan_never_writes_the_draft,
         test_scan_with_no_items_fails_the_run,
         test_draft_waits_for_todays_scan_then_writes_once,

@@ -1707,28 +1707,7 @@
     }
 
     mergeScanIntoArchive(batch) {
-      if (!this.archive) this.archive = { batches: [] };
-      var scanned = (batch && batch.scannedAt) || new Date().toISOString();
-      var batchId = "auto_" + scanned.replace(/:/g, "-").slice(0, 19);
-      var slim = (batch.items || []).map(function (it) {
-        return {
-          id: it.id,
-          title: it.title,
-          source: it.source,
-          sourceUrl: it.sourceUrl,
-          summary: it.summary,
-          image: it.image || "",
-          imageLocked: !!it.imageLocked,
-          publishedAt: it.publishedAt,
-          category: it.category,
-          categoryLabel: it.categoryLabel,
-        };
-      });
-      var batches = (this.archive.batches || []).filter(function (b) {
-        return b.batchId !== batchId;
-      });
-      batches.unshift({ batchId: batchId, scannedAt: scanned, items: slim });
-      this.archive.batches = batches.slice(0, 45);
+      this.archive = global.EditorialPublish.mergeScanBatch(this.archive, batch);
     }
 
     async reloadNewsDesk() {
@@ -2491,56 +2470,65 @@
         this.toast("Publish already in progress.", "info");
         return;
       }
+      var token = this.readPat();
+      if (!token) {
+        var field = document.getElementById("ghPat") || document.querySelector(".gh-pat");
+        if (field) field.focus();
+        this.toast("Paste a GitHub PAT with Contents write on dvpwemake/4Wcoffee.", "error");
+        return;
+      }
       this._publishingSignals = true;
       this.setPublishBusy(true);
-      try {
-      var data = this.signalsPayload();
-      delete data.log;
-      global.SIGNALS = data;
-      var js = "window.SIGNALS = " + JSON.stringify(data) + ";\n";
-      var json = JSON.stringify(data, null, 2) + "\n";
-      this.toast("Publishing Latest Beat…", "info");
-      /* Keep every lock already on main (read through the API, not the Pages copy); a failed read stops the publish. */
       var gh = global.FwGitHubPublish;
-      var onMain = {};
+      var rules = global.EditorialPublish;
+      var self = this;
+      var data = this.signalsPayload();
+      var built = null;
+      var stale = false;
       try {
-        gh.setToken(this.readPat());
-        onMain = JSON.parse(await gh.readAt("data/image-overrides.json", gh.BRANCH));
-      } catch (e) {
-        if (e.status !== 404) {
-          this.toast("Could not read the cover locks on GitHub. Nothing was published.", "error");
-          this.log("err", "image-overrides.json: " + (e.message || e));
+        this.toast("Publishing Latest Beat…", "info");
+        gh.setToken(token);
+        /* ONE commit built from main at that commit (CoC commitFiles, like the editorial publish); if main moves, it is rebuilt. */
+        await gh.commitFiles(async function (read) {
+          var locks = {};
+          try {
+            locks = JSON.parse(await read("data/image-overrides.json"));
+          } catch (e) {
+            if (e.status !== 404) throw e;
+          }
+          var out = rules.beatPublish(
+            {
+              signals: JSON.parse(await read("data/signals.json")),
+              archive: JSON.parse(await read("data/archive.json")),
+              locks: locks,
+            },
+            { data: data, archive: self.archive }
+          );
+          if (out.stale) {
+            stale = true;
+            return null;
+          }
+          built = out;
+          return {
+            "data/image-overrides.json": JSON.stringify(out.locks, null, 2) + "\n",
+            "signals.data.js": "window.SIGNALS = " + JSON.stringify(out.signals) + ";\n",
+            "data/signals.json": JSON.stringify(out.signals, null, 2) + "\n",
+            "data/archive.json": JSON.stringify(out.archive, null, 2) + "\n",
+          };
+        }, "Latest Beat publish " + new Date().toISOString().slice(0, 10));
+        if (stale) {
+          this.toast("A newer scan is on GitHub. Reload the editor (wait a minute if it just ran), then edit again. Nothing was published.", "error");
+          this.log("err", "Latest Beat publish stopped: main has a newer scan than this page");
           return;
         }
-      }
-      var overrides = global.EditorialPublish.coverLocks(onMain, data.items);
-      var ok0 = await this.putGithubFile(
-        "data/image-overrides.json",
-        JSON.stringify(overrides, null, 2) + "\n",
-        "Lock admin Latest Beat covers " + new Date().toISOString().slice(0, 10)
-      );
-      if (!ok0) return;
-      var ok1 = await this.putGithubFile(
-        "signals.data.js",
-        js,
-        "Update Latest Beat signals " + new Date().toISOString().slice(0, 10)
-      );
-      if (!ok1) return;
-      await this.putGithubFile("data/signals.json", json, "Update signals.json " + new Date().toISOString().slice(0, 10));
-      if (this.archive) {
-        (this.archive.batches || []).forEach(function (b) {
-          (b.items || []).forEach(function (it) {
-            if (it.sourceUrl && overrides[it.sourceUrl]) it.image = overrides[it.sourceUrl];
-          });
-        });
-        await this.putGithubFile(
-          "data/archive.json",
-          JSON.stringify(this.archive, null, 2) + "\n",
-          "Update Latest Beat archive " + new Date().toISOString().slice(0, 10)
-        );
-      }
-      this.log("ok", "Published signals.data.js (" + (data.items || []).length + " items)");
-      this.toast("Latest Beat updated on GitHub.", "success");
+        global.SIGNALS = built.signals;
+        this.archive = built.archive;
+        this.log("ok", "Published Latest Beat in one commit (" + (built.signals.items || []).length + " items)");
+        this.toast("Latest Beat updated on GitHub.", "success");
+      } catch (e) {
+        var msg = (e && e.message) || "publish failed";
+        this.log("err", "Latest Beat publish: " + msg);
+        this.toast("Nothing was published. " + msg, "error");
       } finally {
         this._publishingSignals = false;
         this.setPublishBusy(false);

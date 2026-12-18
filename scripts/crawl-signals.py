@@ -910,6 +910,18 @@ def pacific_now():
         return datetime.now(timezone.utc)
 
 
+def pacific_day(raw) -> str:
+    """YYYY-MM-DD of an ISO time in America/Los_Angeles; '' when it does not parse."""
+    try:
+        dt = datetime.fromisoformat(str(raw or "").replace("Z", "+00:00"))
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        from zoneinfo import ZoneInfo
+        return dt.astimezone(ZoneInfo("America/Los_Angeles")).strftime("%Y-%m-%d")
+    except Exception:
+        return ""
+
+
 def scanned_pacific_date(path: Path):
     """Pacific calendar date of the batch in data/signals.json, or None."""
     if not path.exists():
@@ -1032,7 +1044,6 @@ def build_editorial_draft(batch: dict) -> dict:
     }
 
 
-ARCHIVE_MAX = 45
 
 
 def merge_archive(batch: dict) -> None:
@@ -1063,18 +1074,17 @@ def merge_archive(batch: dict) -> None:
     scanned = batch.get("scannedAt") or ""
     batch_id = "auto_" + scanned.replace(":", "-")[:19]
     entry = {"batchId": batch_id, "scannedAt": scanned, "items": slim}
-    # CoC scan-crawler.js rule: replace only today's auto_* scan batch (UTC day of scannedAt);
-    # keep every older batch and every editorial_* batch.
-    today = scanned[:10]
+    # CoC scan-crawler.js rule: replace only today's auto_* scan batch; keep every older batch and every
+    # editorial_* batch. Fourth Wave's day is the Pacific day (the same day the editorial draft uses).
+    today = pacific_day(scanned)
     batches = [
         b
         for b in (prev.get("batches") or [])
-        if not (str(b.get("scannedAt") or "")[:10] == today and str(b.get("batchId") or "").startswith("auto_"))
+        if not (pacific_day(b.get("scannedAt")) == today and str(b.get("batchId") or "").startswith("auto_"))
     ]
     batches.insert(0, entry)
-    path.write_text(
-        json.dumps({"batches": batches[:ARCHIVE_MAX]}, indent=2, ensure_ascii=False) + "\n"
-    )
+    # No cutoff: full history, as CoC saveArchive keeps it.
+    path.write_text(json.dumps({"batches": batches}, indent=2, ensure_ascii=False) + "\n")
 
 
 def load_js_object(path: Path, marker: str) -> dict:

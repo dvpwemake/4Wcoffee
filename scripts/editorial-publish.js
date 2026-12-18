@@ -43,7 +43,7 @@
 
   /* The essay that leaves the homepage becomes one Editorial card in data/archive.json.
      Works on the archive as it is on main, so a batch the daily scan added is kept. */
-  function archiveWithEditorial(archive, prev, max) {
+  function archiveWithEditorial(archive, prev) {
     var out = archive && Array.isArray(archive.batches) ? archive : { batches: [] };
     if (!prev || !prev.publishDate || !prev.title) return out;
     var id = "editorial_" + prev.publishDate;
@@ -69,7 +69,7 @@
       kind: "editorial_archive",
       items: [card],
     });
-    out.batches = batches.slice(0, max || 45);
+    out.batches = batches; /* full history, as CoC keeps it */
     return out;
   }
 
@@ -101,6 +101,105 @@
     return out;
   }
 
+  /* The Pacific calendar day (YYYY-MM-DD) of an ISO time; "" when it does not parse. */
+  function pacificDay(iso) {
+    var d = new Date(iso || "");
+    if (isNaN(d.getTime())) return "";
+    return d.toLocaleDateString("en-CA", { timeZone: "America/Los_Angeles" });
+  }
+
+  function urlKey(url) {
+    return String(url || "").split("?")[0].replace(/\/+$/, "").toLowerCase();
+  }
+
+  function slimBeat(it) {
+    return {
+      id: it.id,
+      title: it.title,
+      source: it.source,
+      sourceUrl: it.sourceUrl,
+      summary: it.summary,
+      image: it.image || "",
+      imageLocked: !!it.imageLocked,
+      publishedAt: it.publishedAt,
+      category: it.category,
+      categoryLabel: it.categoryLabel,
+    };
+  }
+
+  /* A scan batch goes into the archive the CoC way: it replaces that Pacific day's auto_* batch, every other batch stays. */
+  function mergeScanBatch(archive, batch) {
+    var out = archive && Array.isArray(archive.batches) ? archive : { batches: [] };
+    var scanned = (batch && batch.scannedAt) || new Date().toISOString();
+    var day = pacificDay(scanned);
+    var batches = out.batches.filter(function (b) {
+      return !(String(b.batchId || "").indexOf("auto_") === 0 && pacificDay(b.scannedAt) === day);
+    });
+    batches.unshift({
+      batchId: "auto_" + scanned.replace(/:/g, "-").slice(0, 19),
+      scannedAt: scanned,
+      items: ((batch && batch.items) || []).map(slimBeat),
+    });
+    out.batches = batches;
+    return out;
+  }
+
+  /* Latest Beat publish (owner 2026-12-18): the files are built from main at the commit, never from the copy the page
+     opened with. onMain = { signals, archive, locks } read from main; page = { data, archive } from the editor.
+     Stale (main has a newer scan than the page) -> { stale: true }, nothing is written. */
+  function beatPublish(onMain, page) {
+    var mainSig = (onMain && onMain.signals) || {};
+    var data = JSON.parse(JSON.stringify((page && page.data) || { items: [] }));
+    var mainAt = new Date(mainSig.scannedAt || 0).getTime() || 0;
+    var pageAt = new Date(data.scannedAt || 0).getTime() || 0;
+    if (pageAt < mainAt) return { stale: true };
+    var deleted = [];
+    var seen = {};
+    (mainSig.deleted || []).concat(data.deleted || []).forEach(function (d) {
+      var k = urlKey(d && d.url) || "t:" + String((d && d.title) || "").toLowerCase();
+      if (!d || seen[k]) return;
+      seen[k] = true;
+      deleted.push(d);
+    });
+    var gone = {};
+    deleted.forEach(function (d) {
+      if (d.url) gone[urlKey(d.url)] = true;
+    });
+    data.deleted = deleted;
+    delete data.log;
+    var keep = function (it) {
+      return !gone[urlKey(it && it.sourceUrl)];
+    };
+    data.items = (data.items || []).filter(keep);
+    Object.keys(data.byCategory || {}).forEach(function (c) {
+      data.byCategory[c] = (data.byCategory[c] || []).filter(keep);
+    });
+    var locks = coverLocks(onMain && onMain.locks, data.items);
+    var edited = {};
+    (((page && page.archive) || {}).batches || []).forEach(function (b) {
+      (b.items || []).forEach(function (it) {
+        edited[b.batchId + "\u0000" + it.id] = it;
+      });
+    });
+    var base = JSON.parse(JSON.stringify((onMain && onMain.archive) || { batches: [] }));
+    if (!Array.isArray(base.batches)) base.batches = [];
+    if (pageAt > mainAt) base = mergeScanBatch(base, data);
+    base.batches.forEach(function (b) {
+      b.items = (b.items || [])
+        .map(function (it) {
+          var mine = edited[b.batchId + "\u0000" + it.id];
+          return mine ? JSON.parse(JSON.stringify(mine)) : it;
+        })
+        .filter(function (it) {
+          return !gone[urlKey(it.sourceUrl)];
+        });
+      b.items.forEach(function (it) {
+        if (it.sourceUrl && locks[it.sourceUrl]) it.image = locks[it.sourceUrl];
+      });
+    });
+    return { stale: false, signals: data, archive: base, locks: locks };
+  }
+
   var api = {
     historyForPublish: historyForPublish,
     parseEditorialData: parseEditorialData,
@@ -108,6 +207,9 @@
     stampEditorialSrc: stampEditorialSrc,
     stampToken: stampToken,
     coverLocks: coverLocks,
+    pacificDay: pacificDay,
+    mergeScanBatch: mergeScanBatch,
+    beatPublish: beatPublish,
   };
   if (root) root.EditorialPublish = api;
   if (typeof module === "object" && module.exports) module.exports = api;

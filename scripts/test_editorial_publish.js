@@ -96,7 +96,43 @@ check(locks["https://a.example/new"] === "https://img.example/new.jpg" && !("htt
 check(Object.keys(api.coverLocks(null, [])).length === 0 && Object.keys(api.coverLocks([1, 2], [])).length === 0, "a missing or bad file gives no locks");
 const editorSrc = fs.readFileSync(path.join(root, "editor.js"), "utf8");
 const pub = editorSrc.slice(editorSrc.indexOf("async publishSignals()"), editorSrc.indexOf("toast(msg, kind)"));
-check(/gh\.readAt\("data\/image-overrides\.json"/.test(pub) && /EditorialPublish\.coverLocks\(onMain, data\.items\)/.test(pub), "Latest Beat publish merges with the locks on main");
-check(!/var overrides = \{\};/.test(pub), "Latest Beat publish no longer starts the locks from nothing");
+check(/gh\.commitFiles\(/.test(pub) && /rules\.beatPublish\(/.test(pub), "Latest Beat publish is ONE commitFiles commit built by beatPublish");
+check(!/putGithubFile\(/.test(pub), "Latest Beat publish no longer writes file by file");
+check(/if \(stale\)/.test(pub) && /Nothing was published/.test(pub), "a stale page or a failed commit says nothing was published");
+
+// beatPublish (owner 2026-12-18, Grok audit): built from main, never from the copy the page opened with.
+const mainSide = {
+  signals: { scannedAt: "2026-12-18T20:00:00Z", items: [], deleted: [{ url: "https://a.example/gone-main", title: "g1" }] },
+  archive: { batches: [
+    { batchId: "auto_2026-12-18T20-00-00", scannedAt: "2026-12-18T20:00:00Z", items: [
+      { id: "a1", title: "scan title", sourceUrl: "https://a.example/one", image: "" },
+      { id: "a2", title: "deleted by page", sourceUrl: "https://a.example/gone-page", image: "" },
+      { id: "a3", title: "deleted on main", sourceUrl: "https://a.example/gone-main", image: "" }] },
+    { batchId: "auto_2026-11-01T20-00-00", scannedAt: "2026-11-01T20:00:00Z", items: [{ id: "o1", title: "old", sourceUrl: "https://a.example/old" }] }] },
+  locks: { "https://a.example/old": "https://img.example/old.jpg" },
+};
+const pageSide = {
+  data: { scannedAt: "2026-12-18T20:00:00Z", items: [{ id: "a1", sourceUrl: "https://a.example/one", image: "https://img.example/one.jpg" }],
+    byCategory: { industry: [{ id: "a1", sourceUrl: "https://a.example/one" }] }, deleted: [{ url: "https://a.example/gone-page", title: "g2" }], log: [1] },
+  archive: { batches: [{ batchId: "auto_2026-12-18T20-00-00", items: [{ id: "a1", title: "admin title", sourceUrl: "https://a.example/one" }] }] },
+};
+const out = api.beatPublish(mainSide, pageSide);
+const today = out.archive.batches[0].items;
+check(!out.stale && out.signals.deleted.length === 2, "deletions from main and from the page are both kept");
+check(today.length === 1 && today[0].title === "admin title", "admin edits stay, deleted stories leave the archive");
+check(today[0].image === "https://img.example/one.jpg", "a cover lock is applied to the archive copy");
+check(out.archive.batches.length === 2 && out.archive.batches[1].items[0].image === "https://img.example/old.jpg", "older history on main stays and keeps its lock");
+check(out.locks["https://a.example/old"] && out.locks["https://a.example/one"], "locks only grow");
+check(!("log" in out.signals), "the scan log is not copied into the board");
+check(api.beatPublish(mainSide, { data: { scannedAt: "2026-12-18T16:00:00Z", items: [] }, archive: null }).stale === true, "a page opened before a newer scan is stopped");
+const browserScan = api.beatPublish(mainSide, { data: { scannedAt: "2026-12-18T23:00:00Z", items: [{ id: "n1", sourceUrl: "https://a.example/new" }] }, archive: null });
+check(browserScan.archive.batches[0].batchId === "auto_2026-12-18T23-00-00" && browserScan.archive.batches.length === 2, "a newer browser scan replaces that Pacific day's batch");
+const twoDays = api.mergeScanBatch({ batches: [{ batchId: "auto_x", scannedAt: "2026-12-19T02:00:00Z", items: [] }] }, { scannedAt: "2026-12-19T09:00:00Z", items: [] });
+check(twoDays.batches.length === 2, "18:00 and 01:00 Pacific are different days");
+const samePacificDay = api.mergeScanBatch({ batches: [{ batchId: "auto_x", scannedAt: "2026-12-19T02:00:00Z", items: [] }] }, { scannedAt: "2026-12-19T06:00:00Z", items: [] });
+check(samePacificDay.batches.length === 1, "18:00 and 22:00 Pacific are the same day");
+const many = { batches: Array.from({ length: 60 }, (_, i) => ({ batchId: "b" + i, scannedAt: "2026-10-01T00:00:00Z", items: [] })) };
+check(api.archiveWithEditorial(many, { publishDate: "2026-12-18", title: "t" }).batches.length === 61, "the archive keeps every batch (no 45 cut)");
+check(api.mergeScanBatch(many, { scannedAt: "2026-12-18T20:00:00Z", items: [] }).batches.length === 62, "a scan keeps every older batch");
 
 console.log("editorial-publish tests ok " + n);
