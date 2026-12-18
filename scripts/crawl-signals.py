@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import sys
 import time
 import re
 import ssl
@@ -909,23 +910,18 @@ def pacific_now():
         return datetime.now(timezone.utc)
 
 
-def already_scanned_today(path: Path) -> bool:
+def scanned_pacific_date(path: Path):
+    """Pacific calendar date of the batch in data/signals.json, or None."""
     if not path.exists():
-        return False
+        return None
     try:
         prev = json.loads(path.read_text())
         raw = prev.get("scannedAt") or ""
         dt = datetime.fromisoformat(raw.replace("Z", "+00:00"))
-        today = pacific_now().date()
-        dt = dt.astimezone(timezone.utc)
-        try:
-            from zoneinfo import ZoneInfo
-            dt = dt.astimezone(ZoneInfo("America/Los_Angeles"))
-        except Exception:
-            pass
-        return dt.date() == today
+        from zoneinfo import ZoneInfo
+        return dt.astimezone(ZoneInfo("America/Los_Angeles")).date()
     except Exception:
-        return False
+        return None
 
 
 CAT_LABEL = {
@@ -1067,7 +1063,14 @@ def merge_archive(batch: dict) -> None:
     scanned = batch.get("scannedAt") or ""
     batch_id = "auto_" + scanned.replace(":", "-")[:19]
     entry = {"batchId": batch_id, "scannedAt": scanned, "items": slim}
-    batches = [b for b in (prev.get("batches") or []) if b.get("batchId") != batch_id]
+    # CoC scan-crawler.js rule: replace only today's auto_* scan batch (UTC day of scannedAt);
+    # keep every older batch and every editorial_* batch.
+    today = scanned[:10]
+    batches = [
+        b
+        for b in (prev.get("batches") or [])
+        if not (str(b.get("scannedAt") or "")[:10] == today and str(b.get("batchId") or "").startswith("auto_"))
+    ]
     batches.insert(0, entry)
     path.write_text(
         json.dumps({"batches": batches[:ARCHIVE_MAX]}, indent=2, ensure_ascii=False) + "\n"
@@ -1170,29 +1173,54 @@ def repair_stored_covers() -> None:
     arc_path.write_text(json.dumps(arc, indent=2, ensure_ascii=False) + "\n")
 
 
+def draft_if_due() -> dict | None:
+    """Daily Editorial Draft job (CoC editorial-draft.yml pattern). The scan never writes the draft.
+    Writes today's Pacific outline once, from a batch scanned today; never replaces an existing draft for today."""
+    today = pacific_now().date()
+    sig = ROOT / "data" / "signals.json"
+    if scanned_pacific_date(sig) != today:
+        print("Skip draft: no scan yet for", today.isoformat(), "(America/Los_Angeles)")
+        return None
+    prev = ROOT / "data" / "editorial-draft.json"
+    if prev.exists():
+        try:
+            if json.loads(prev.read_text()).get("publishDate") == today.isoformat():
+                print("Draft already exists for", today.isoformat())
+                return None
+        except Exception:
+            pass
+    batch = json.loads(sig.read_text())
+    draft = keep_admin_hero(build_editorial_draft(batch))
+    write_editorial_draft(draft)
+    print("draft", draft["id"], "from", len(batch.get("items") or []), "items")
+    return draft
+
+
 def main() -> None:
     import argparse
     ap = argparse.ArgumentParser()
-    ap.add_argument("--once-a-day", action="store_true", help="Skip if already scanned today in Pacific time")
-    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--draft", action="store_true", help="Daily Editorial Draft job: write today's outline if due")
     ap.add_argument("--repair-covers", action="store_true", help="Re-check stored covers in signals and archive")
     args = ap.parse_args()
     if args.repair_covers:
         repair_stored_covers()
         return
-    out_json = ROOT / "data" / "signals.json"
-    if args.once_a_day and not args.force and already_scanned_today(out_json):
-        print("already scanned today (America/Los_Angeles); skip")
+    if args.draft:
+        draft_if_due()
         return
+    # Auto-Scan News job (CoC scan.yml + scan-crawler.js pattern): every run scans,
+    # replaces today's batch, keeps history, and never writes the editorial draft.
+    out_json = ROOT / "data" / "signals.json"
     batch = crawl(load_deleted(out_json))
+    if not batch.get("items"):
+        print("No articles found from any feed.", file=sys.stderr)
+        sys.exit(1)
     (ROOT / "data").mkdir(exist_ok=True)
     out_json.write_text(json.dumps(batch, indent=2, ensure_ascii=False) + "\n")
     js = "window.SIGNALS = " + json.dumps(batch, ensure_ascii=False) + ";\n"
     (ROOT / "signals.data.js").write_text(js)
     merge_archive(batch)
-    draft = keep_admin_hero(build_editorial_draft(batch))
-    write_editorial_draft(draft)
-    print("wrote", len(batch["items"]), "items; draft", draft["id"])
+    print("wrote", len(batch["items"]), "items")
 
 
 if __name__ == "__main__":

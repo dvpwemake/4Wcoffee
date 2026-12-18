@@ -1277,7 +1277,7 @@
       if (!cards || !urls) return;
       var items = (global.SIGNALS && global.SIGNALS.items) || [];
       if (!items.length) {
-        cards.innerHTML = '<p class="empty">No daily signal yet. Run Scan feeds or wait for the 8:15 AM Pacific packet (ready by 9 AM Pacific).</p>';
+        cards.innerHTML = '<p class="empty">No daily signal yet. Run Scan feeds or wait for the next scan (every 4 hours).</p>';
         urls.innerHTML = "";
         return;
       }

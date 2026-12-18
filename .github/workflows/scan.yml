@@ -1,0 +1,49 @@
+name: Auto-Scan News
+
+# Copied from CoC .github/workflows/scan.yml (owner 2026-12-18: same scan and publish pattern as CoC).
+# Every run scans; a lost or late run is repaired by the next one. A push that GitHub refuses fails the run.
+on:
+  schedule:
+    # Every 4 hours
+    - cron: '0 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-bot
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Crawl coffee feeds and covers
+        run: python3 scripts/crawl-signals.py
+
+      - name: Commit and push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Crawl updates the Latest Beat batch + archive only.
+          # The editorial outline is the Daily Editorial Draft job, not every 4h crawl (CoC rule).
+          git add data/signals.json signals.data.js data/archive.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Auto-scan: $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+            echo "Pushed successfully"
+          fi

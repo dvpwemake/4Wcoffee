@@ -1,0 +1,42 @@
+name: Daily Editorial Draft
+
+# CoC .github/workflows/editorial-draft.yml pattern: a separate job writes the outline the admin
+# turns into prose. Fourth Wave drafts today's Pacific date once, from a batch scanned today;
+# an existing draft for today is never replaced. Runs 30 minutes after each scan slot.
+on:
+  schedule:
+    - cron: '30 */4 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: content-bot
+  cancel-in-progress: false
+
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE24: 'true'
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Draft today's editorial outline
+        run: python3 scripts/crawl-signals.py --draft
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/editorial-draft.json editorial.draft.js
+          if git diff --cached --quiet; then
+            echo "No editorial draft changes"
+          else
+            git commit -m "Editorial draft: $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
