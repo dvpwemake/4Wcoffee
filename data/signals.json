@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-19T16:17:23.133957+00:00",
+  "scannedAt": "2026-12-19T22:41:52.027574+00:00",
   "categories": {
     "industry": "Coffee Industry News & Trade Journals",
     "science": "Coffee Science & Technical",
@@ -8,88 +8,102 @@
   },
   "items": [
     {
-      "title": "The Singaporean Startup Developing Coffee Flavors from Food Waste Using Fermentation",
-      "source": "Coffee Talk",
-      "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111602/",
-      "summary": "Startup Prefer, founded by DJ Tan and Jake Berber, creates sustainable coffee and cocoa substitutes from food waste, addressing climate-related price volatility. The post The Singaporean Startup Developing Coffee Flavors from Food Waste Using Fermentation appeared first on Coffee",
-      "image": "https://coffeetalk.com/wp-content/uploads/prefer.jpg",
-      "publishedAt": "2026-12-17T21:33:39+00:00",
+      "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
+      "source": "Daily Coffee News",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+      "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/green-coffee-sacks-620x398.jpg",
+      "publishedAt": "2026-12-18T16:49:29+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-1",
       "rank": 1
     },
     {
-      "title": "Expanding Brazil’s Coffee Growing Regions Without Deforestation",
-      "source": "Coffee Talk",
-      "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/12-2026/111600/",
-      "summary": "A study reveals that restoring degraded pasturelands in Minas Gerais could significantly boost coffee production without clearing new land. The post Expanding Brazil’s Coffee Growing Regions Without Deforestation appeared first on CoffeeTalk .",
-      "image": "https://coffeetalk.com/wp-content/uploads/2021/03/clint-mckoy-h28p96ICizo-unsplash-scaled.jpg",
-      "publishedAt": "2026-12-17T21:22:02+00:00",
+      "title": "The Eighteenth Annual Sprudgie Awards Finalists",
+      "source": "Sprudge",
+      "sourceUrl": "https://sprudge.com/the-eighteenth-annual-sprudgie-awards-finalists-1791087.html",
+      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Voting is open through January 10, 2027 11:59 PM PST.",
+      "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
+      "publishedAt": "2026-12-18T15:00:14+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-2",
       "rank": 2
     },
     {
-      "title": "CremaLoop Separates Chaff From Grounds with New Dechaffer",
+      "title": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
       "source": "Daily Coffee News",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/17/cremaloop-separates-chaff-from-grounds-with-new-dechaffer/",
-      "summary": "Boutique coffee accessory maker CremaLoop is rolling out a new device called the Dechaffer that mechanically separates flakes of chaff and loose fines from doses of ground coffee prior to...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Dechaffer-Production-620x469.jpg",
-      "publishedAt": "2026-12-17T14:07:12+00:00",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/",
+      "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Colombia’s Derlin Roa Wins 2026 World...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/WAC2026_AeroPress_Brewing_On-Stage_Crowd-Behind_Credit-Mavick-Media-620x414.jpg",
+      "publishedAt": "2026-12-18T13:30:41+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-3",
       "rank": 3
     },
     {
-      "title": "Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year",
-      "source": "Fresh Cup",
-      "sourceUrl": "https://freshcup.com/black-whites-kyle-ramage-on-pricing-margins-and-roasting-700000-pounds-a-year/",
-      "summary": "In a recent live session, Kyle Ramage explained how Black & White Coffee Roasters prices coffee, keeps an efficient roastery, and grows sustainably. The post Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year appeared first on Fresh Cup .",
-      "image": "https://freshcup.com/wp-content/uploads/2026/12/Black-White-Live-Session_website-feature-1.png",
-      "publishedAt": "2026-12-17T12:44:00+00:00",
+      "title": "A Global Barista Takeover At Partners Coffee In Brooklyn",
+      "source": "Sprudge",
+      "sourceUrl": "https://sprudge.com/a-global-barista-takeover-at-partners-coffee-in-brooklyn-1798442.html",
+      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Barista Bar takeover takes place Wednesday, December 23rd at Partners Coffee's Bedford cafe in Brooklyn.",
+      "image": "https://sprudge.com/wp-content/uploads/2026/12/partners-coffee-takeover.jpg",
+      "publishedAt": "2026-12-18T13:00:34+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-4",
       "rank": 4
     },
     {
-      "title": "Habitual coffee and tea consumption in relation to DNA methylation-based pace of aging in older US adults",
+      "title": "Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men",
       "source": "Nature",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVEx3VExQbERZcWtfNnBqQWpQQTJLVE9RakhybzlUeGE1bk1KN1FJWENrSWNmWWpydE8zR1ByRkN0MFAycmVyUlBWb2NLYzU4U3ktek5pYm11Mzdpa3Jn",
+      "sourceUrl": "https://doi.org/10.1038/s41598-026-83425-2",
       "summary": "",
-      "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41430-024-01478-w/MediaObjects/41430_2024_1478_Fig1_HTML.png",
-      "publishedAt": "2026-12-16T08:07:44+00:00",
-      "viaGoogleNews": true,
+      "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-72577-w/MediaObjects/41598_2026_72577_Fig1_HTML.png",
+      "publishedAt": "2026-12-14T11:55:21+00:00",
       "category": "science",
       "categoryLabel": "Coffee Science & Technical",
-      "imageLocked": true,
       "id": "science-1",
       "rank": 5
     },
     {
+      "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
+      "source": "Nature",
+      "sourceUrl": "https://doi.org/10.1038/s41538-026-01255-y",
+      "summary": "",
+      "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-025-92401-1/MediaObjects/41598_2025_92401_Fig1_HTML.png",
+      "publishedAt": "2026-12-14T09:44:41+00:00",
+      "category": "science",
+      "categoryLabel": "Coffee Science & Technical",
+      "id": "science-2",
+      "rank": 6
+    },
+    {
       "title": "StoneX: Global coffee output to rise 10.3% to 187.7m bags in 2026",
       "source": "Comunicaffe International",
-      "sourceUrl": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSlR2c0l0VU84VHFuLVFVa25OUnI1andHLTZicktmeURVbmVsNUZGblE1VWVZTmRsZkhnRlZRZlJKRkFsZ01LVUhLUFVWeVh3T0lGaHVQLVJTYndaN1JCVWpQdlc2QWlJWUtMa1VxdHNwQnhQbUlEQlJvdi1jOUpwOFl3OWRYMlpMTWh0WDNLMTZ3RUZyUGpUcHRNZGVfOExyZVREbEs3N3ZISjBDRDVsSGdteFc2UEZidXlxSFptM3NIc2dFbEhJNjlvQ19pOGVxTlprLU9CMExfN09hNDAtRlZjZnJwczVBOERtUHJYQVVJbElybmYtWnp4RnhhRlJRT2c",
       "summary": "",
       "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
       "publishedAt": "2026-12-17T23:59:11+00:00",
+      "viaGoogleNews": true,
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+      "imageLocked": true,
       "id": "origin-1",
       "rank": 7
     },
     {
       "title": "From award-winning arabica to Amazonian robusta, Angelino’s Coffee explores Brazil in a new documentary",
       "source": "Comunicaffe International",
-      "sourceUrl": "https://www.comunicaffe.com/angelinos-coffee-amazonian-robusta-brazil-documentary/",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVXp3NG5vOUtVTWd6azBoc1NKZGZQcEkzWHhnSkJLbFAxeGpCSGVRa3BudFYwSGhfdFowbzgzV1FDRV8zMFFGSnExNmRib3hLaUI5bm0yLXdvNkV6ZTN4MGtoQ3NzZlhzVlF0ZTVoX3FxRHVmeWpYN2lyaTQ3VEJtczlDSC1oX3NZQlE",
       "summary": "",
       "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-142331-1068x475.png",
       "publishedAt": "2026-12-17T23:55:57+00:00",
+      "viaGoogleNews": true,
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+      "imageLocked": true,
       "id": "origin-2",
       "rank": 8
     }
@@ -97,48 +111,48 @@
   "byCategory": {
     "industry": [
       {
-        "title": "The Singaporean Startup Developing Coffee Flavors from Food Waste Using Fermentation",
-        "source": "Coffee Talk",
-        "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111602/",
-        "summary": "Startup Prefer, founded by DJ Tan and Jake Berber, creates sustainable coffee and cocoa substitutes from food waste, addressing climate-related price volatility. The post The Singaporean Startup Developing Coffee Flavors from Food Waste Using Fermentation appeared first on Coffee",
-        "image": "https://coffeetalk.com/wp-content/uploads/prefer.jpg",
-        "publishedAt": "2026-12-17T21:33:39+00:00",
+        "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
+        "source": "Daily Coffee News",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+        "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/green-coffee-sacks-620x398.jpg",
+        "publishedAt": "2026-12-18T16:49:29+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-1",
         "rank": 1
       },
       {
-        "title": "Expanding Brazil’s Coffee Growing Regions Without Deforestation",
-        "source": "Coffee Talk",
-        "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/12-2026/111600/",
-        "summary": "A study reveals that restoring degraded pasturelands in Minas Gerais could significantly boost coffee production without clearing new land. The post Expanding Brazil’s Coffee Growing Regions Without Deforestation appeared first on CoffeeTalk .",
-        "image": "https://coffeetalk.com/wp-content/uploads/2021/03/clint-mckoy-h28p96ICizo-unsplash-scaled.jpg",
-        "publishedAt": "2026-12-17T21:22:02+00:00",
+        "title": "The Eighteenth Annual Sprudgie Awards Finalists",
+        "source": "Sprudge",
+        "sourceUrl": "https://sprudge.com/the-eighteenth-annual-sprudgie-awards-finalists-1791087.html",
+        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Voting is open through January 10, 2027 11:59 PM PST.",
+        "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
+        "publishedAt": "2026-12-18T15:00:14+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-2",
         "rank": 2
       },
       {
-        "title": "CremaLoop Separates Chaff From Grounds with New Dechaffer",
+        "title": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
         "source": "Daily Coffee News",
-        "sourceUrl": "https://dailycoffeenews.com/2026/12/17/cremaloop-separates-chaff-from-grounds-with-new-dechaffer/",
-        "summary": "Boutique coffee accessory maker CremaLoop is rolling out a new device called the Dechaffer that mechanically separates flakes of chaff and loose fines from doses of ground coffee prior to...",
-        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Dechaffer-Production-620x469.jpg",
-        "publishedAt": "2026-12-17T14:07:12+00:00",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/",
+        "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Colombia’s Derlin Roa Wins 2026 World...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/WAC2026_AeroPress_Brewing_On-Stage_Crowd-Behind_Credit-Mavick-Media-620x414.jpg",
+        "publishedAt": "2026-12-18T13:30:41+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-3",
         "rank": 3
       },
       {
-        "title": "Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year",
-        "source": "Fresh Cup",
-        "sourceUrl": "https://freshcup.com/black-whites-kyle-ramage-on-pricing-margins-and-roasting-700000-pounds-a-year/",
-        "summary": "In a recent live session, Kyle Ramage explained how Black & White Coffee Roasters prices coffee, keeps an efficient roastery, and grows sustainably. The post Black & White’s Kyle Ramage on Pricing, Margins, and Roasting 700,000 Pounds a Year appeared first on Fresh Cup .",
-        "image": "https://freshcup.com/wp-content/uploads/2026/12/Black-White-Live-Session_website-feature-1.png",
-        "publishedAt": "2026-12-17T12:44:00+00:00",
+        "title": "A Global Barista Takeover At Partners Coffee In Brooklyn",
+        "source": "Sprudge",
+        "sourceUrl": "https://sprudge.com/a-global-barista-takeover-at-partners-coffee-in-brooklyn-1798442.html",
+        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Barista Bar takeover takes place Wednesday, December 23rd at Partners Coffee's Bedford cafe in Brooklyn.",
+        "image": "https://sprudge.com/wp-content/uploads/2026/12/partners-coffee-takeover.jpg",
+        "publishedAt": "2026-12-18T13:00:34+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-4",
@@ -147,42 +161,57 @@
     ],
     "science": [
       {
-        "title": "Habitual coffee and tea consumption in relation to DNA methylation-based pace of aging in older US adults",
+        "title": "Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men",
         "source": "Nature",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVEx3VExQbERZcWtfNnBqQWpQQTJLVE9RakhybzlUeGE1bk1KN1FJWENrSWNmWWpydE8zR1ByRkN0MFAycmVyUlBWb2NLYzU4U3ktek5pYm11Mzdpa3Jn",
+        "sourceUrl": "https://doi.org/10.1038/s41598-026-83425-2",
         "summary": "",
-        "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41430-024-01478-w/MediaObjects/41430_2024_1478_Fig1_HTML.png",
-        "publishedAt": "2026-12-16T08:07:44+00:00",
-        "viaGoogleNews": true,
+        "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-72577-w/MediaObjects/41598_2026_72577_Fig1_HTML.png",
+        "publishedAt": "2026-12-14T11:55:21+00:00",
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
-        "imageLocked": true,
         "id": "science-1",
         "rank": 5
+      },
+      {
+        "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
+        "source": "Nature",
+        "sourceUrl": "https://doi.org/10.1038/s41538-026-01255-y",
+        "summary": "",
+        "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-025-92401-1/MediaObjects/41598_2025_92401_Fig1_HTML.png",
+        "publishedAt": "2026-12-14T09:44:41+00:00",
+        "category": "science",
+        "categoryLabel": "Coffee Science & Technical",
+        "id": "science-2",
+        "rank": 6
       }
     ],
+    "reviews": [],
     "origin": [
       {
         "title": "StoneX: Global coffee output to rise 10.3% to 187.7m bags in 2026",
         "source": "Comunicaffe International",
-        "sourceUrl": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNSlR2c0l0VU84VHFuLVFVa25OUnI1andHLTZicktmeURVbmVsNUZGblE1VWVZTmRsZkhnRlZRZlJKRkFsZ01LVUhLUFVWeVh3T0lGaHVQLVJTYndaN1JCVWpQdlc2QWlJWUtMa1VxdHNwQnhQbUlEQlJvdi1jOUpwOFl3OWRYMlpMTWh0WDNLMTZ3RUZyUGpUcHRNZGVfOExyZVREbEs3N3ZISjBDRDVsSGdteFc2UEZidXlxSFptM3NIc2dFbEhJNjlvQ19pOGVxTlprLU9CMExfN09hNDAtRlZjZnJwczVBOERtUHJYQVVJbElybmYtWnp4RnhhRlJRT2c",
         "summary": "",
         "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
         "publishedAt": "2026-12-17T23:59:11+00:00",
+        "viaGoogleNews": true,
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+        "imageLocked": true,
         "id": "origin-1",
         "rank": 7
       },
       {
         "title": "From award-winning arabica to Amazonian robusta, Angelino’s Coffee explores Brazil in a new documentary",
         "source": "Comunicaffe International",
-        "sourceUrl": "https://www.comunicaffe.com/angelinos-coffee-amazonian-robusta-brazil-documentary/",
+        "sourceUrl": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPVXp3NG5vOUtVTWd6azBoc1NKZGZQcEkzWHhnSkJLbFAxeGpCSGVRa3BudFYwSGhfdFowbzgzV1FDRV8zMFFGSnExNmRib3hLaUI5bm0yLXdvNkV6ZTN4MGtoQ3NzZlhzVlF0ZTVoX3FxRHVmeWpYN2lyaTQ3VEJtczlDSC1oX3NZQlE",
         "summary": "",
         "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-142331-1068x475.png",
         "publishedAt": "2026-12-17T23:55:57+00:00",
+        "viaGoogleNews": true,
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+        "imageLocked": true,
         "id": "origin-2",
         "rank": 8
       }
@@ -238,6 +267,243 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xQ3lCckZNRGRIXzJodzZJWnVLUkNNZ2JSdVh3Y3EtdTZ5N0lGNGQwWGU1U0JmQjVvZ2dEdkFhOWpFaGJ2djhfTXRTOXVDX09oS05vZGpyT2k0OG1yTVdKWXBfX0p5UnJMMGdsT0c4VQ",
       "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
       "deletedAt": "2026-12-19T18:46:18.121Z"
+    }
+  ],
+  "log": [
+    {
+      "ok": true,
+      "source": "Sprudge",
+      "n": 30,
+      "url": "https://sprudge.com/feed"
+    },
+    {
+      "ok": true,
+      "source": "Daily Coffee News",
+      "n": 30,
+      "url": "https://dailycoffeenews.com/feed"
+    },
+    {
+      "ok": true,
+      "source": "Perfect Daily Grind",
+      "n": 30,
+      "url": "https://perfectdailygrind.com/feed"
+    },
+    {
+      "ok": false,
+      "source": "Roast Magazine",
+      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
+      "url": "https://roastmagazine.com/feed"
+    },
+    {
+      "ok": true,
+      "source": "Standart",
+      "n": 2,
+      "url": "https://standartmag.com/blogs/journal.atom"
+    },
+    {
+      "ok": false,
+      "source": "Barista Magazine",
+      "error": "<urlopen error timed out>",
+      "url": "https://www.baristamagazine.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Fresh Cup",
+      "n": 30,
+      "url": "https://freshcup.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Coffee Talk",
+      "n": 30,
+      "url": "https://www.coffeetalk.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Barista Hustle",
+      "n": 30,
+      "url": "https://www.baristahustle.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Coffee Ad Astra",
+      "n": 30,
+      "url": "https://coffeeadastra.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Scott Rao",
+      "n": 0,
+      "url": "https://www.scottrao.com/blog?format=rss"
+    },
+    {
+      "ok": false,
+      "source": "Jim Seven",
+      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
+      "url": "https://www.jimseven.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "World Coffee Research",
+      "n": 0,
+      "url": "https://worldcoffeeresearch.org/news/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Nature",
+      "n": 48,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "News-Medical",
+      "n": 100,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "Medical Xpress",
+      "n": 30,
+      "url": "https://medicalxpress.com/rss-feed/search/?search=coffee"
+    },
+    {
+      "ok": true,
+      "source": "Phys.org",
+      "n": 30,
+      "url": "https://phys.org/rss-feed/search/?search=coffee"
+    },
+    {
+      "ok": true,
+      "source": "The Conversation",
+      "n": 27,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "ScienceDaily",
+      "n": 81,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "ScienceAlert",
+      "n": 0,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "Coffee Review",
+      "n": 30,
+      "url": "https://www.coffeereview.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "CoffeeGeek",
+      "n": 30,
+      "url": "https://coffeegeek.com/feed/"
+    },
+    {
+      "ok": false,
+      "source": "Home-Barista",
+      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
+      "url": "https://www.home-barista.com/rss.xml"
+    },
+    {
+      "ok": true,
+      "source": "Coffee Chronicler",
+      "n": 30,
+      "url": "https://coffeechronicler.com/feed/"
+    },
+    {
+      "ok": false,
+      "source": "Espresso My Espresso",
+      "error": "disabled: 403 for every client tried (checked 2026-10-06)",
+      "url": "https://espressomyespresso.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Serious Eats",
+      "n": 100,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "Gear Patrol",
+      "n": 100,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": false,
+      "source": "SCA News",
+      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
+      "url": "https://scanews.coffee/feed/"
+    },
+    {
+      "ok": false,
+      "source": "Sweet Maria's",
+      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
+      "url": "https://www.sweetmarias.com/blog/feed"
+    },
+    {
+      "ok": true,
+      "source": "Perfect Daily Grind Origins",
+      "n": 30,
+      "url": "https://perfectdailygrind.com/category/origins/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Cafe Imports",
+      "n": 0,
+      "url": "https://cafeimports.com/feed/"
+    },
+    {
+      "ok": true,
+      "source": "European Coffee Trip",
+      "n": 10,
+      "url": "https://europeancoffeetrip.com/feed/",
+      "via": "google-news",
+      "directError": "HTTP Error 403: Forbidden"
+    },
+    {
+      "ok": true,
+      "source": "Not a Barista",
+      "n": 30,
+      "url": "https://notabarista.org/feed/"
+    },
+    {
+      "ok": true,
+      "source": "Comunicaffe",
+      "n": 96,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "Fairtrade",
+      "n": 12,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "International Coffee Organization",
+      "n": 16,
+      "url": "google-news",
+      "via": "google-news"
+    },
+    {
+      "ok": true,
+      "source": "Specialty Coffee Association",
+      "n": 1,
+      "url": "google-news",
+      "via": "google-news"
     }
   ]
 }
