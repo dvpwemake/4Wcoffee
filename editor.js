@@ -784,6 +784,14 @@
           return String(it.id || "") === id;
         });
       }
+      /* Match the row to its story by id, never by position: a delete shifts positions (owner 2026-12-19). */
+      if (id) {
+        return (
+          (data.items || []).find(function (it) {
+            return String(it.id || "") === id;
+          }) || null
+        );
+      }
       var i = parseInt(row.getAttribute("data-i"), 10);
       return data.items[i] || null;
     }
@@ -814,6 +822,7 @@
       var it = this.rowItem(row);
       if (!it) return;
       if (!window.confirm("Remove this story from Latest Beat?\n\n" + (it.title || ""))) return;
+      this.collectSignals();
       var data = global.SIGNALS || { items: [] };
       if (!data.deleted) data.deleted = [];
       data.deleted.push({

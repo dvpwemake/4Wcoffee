@@ -144,6 +144,7 @@
           tree: Object.keys(files).map((p) => ({ path: p, mode: '100644', type: 'blob', content: files[p] }))
         }
       });
+      if (tree.sha === parent.tree.sha) return head;
       const made = await api(repo + '/git/commits', {
         method: 'POST',
         body: { message: message, tree: tree.sha, parents: [head] }
