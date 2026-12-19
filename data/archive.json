@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-19T03-08-46",
+      "scannedAt": "2026-12-19T03:08:46.271166+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Coffee News Recap, 18 Dec: Robusta prices slip to three-year low following Vietnam harvest prediction, MENA coffee market grows over 8% & other stories",
+          "source": "Perfect Daily Grind",
+          "sourceUrl": "https://perfectdailygrind.com/2026/12/coffee-news-recap-18-december-2026/",
+          "summary": "2027 World Coffee in Good Spirits and Cezve/Ibrik Championships to take place at HostMilano, robusta prices slip to three-year low, Aaron Zhao of Communal Space is the 2027 US Coffee Roasting Champion & more The post Coffee News Recap, 18 Dec: Robusta prices slip to three-year lo",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/18_12_FridayRecap__FB-THUMBNAIL.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-18T13:05:59+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages and High-Volume Coffee Service",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/new-product-frankes-new-a800-fresh-brew-supports-larger-beverages-and-high-volume-coffee-service/",
+          "summary": "Franke's New A800 Fresh Brew introduces enhanced brewing capabilities, larger beverage sizes, and simpler operations for high-volume self-service coffee programs. The post New Product: Franke’s New A800 Fresh Brew Supports Larger Beverages and High-Volume Coffee Service appeared ",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-23-1024x637.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-18T13:00:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "2027 World Coffee in Good Spirits and Cezve/Ibrik Championships to Take Place at HostMilano",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/12-2026/111608/",
+          "summary": "Milan will host the World Coffee in Good Spirits and Cezve/Ibrik Championships in 2027, showcasing global coffee culture at HostMilano. The post 2027 World Coffee in Good Spirits and Cezve/Ibrik Championships to Take Place at HostMilano appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/cq5dam.web_.1280.1280.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-17T21:48:23+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "Plain Bags, Branded Labels: Letting Small Roasters Rotate Coffee-Bag Branding",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111605/",
+          "summary": "Small coffee roasters are rethinking packaging by using labels for branding, allowing flexibility for seasonal and limited releases without wasting printed bags. The post Plain Bags, Branded Labels: Letting Small Roasters Rotate Coffee-Bag Branding appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/BevelExampleAlso.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-17T21:40:22+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41598-026-83425-2",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-72577-w/MediaObjects/41598_2026_72577_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T11:55:21+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41538-026-01255-y",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-025-92401-1/MediaObjects/41598_2025_92401_Fig1_HTML.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T09:44:41+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "origin-1",
+          "title": "StoneX: Global coffee output to rise 10.3% to 187.7m bags in 2026",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-17T23:59:11+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "From award-winning arabica to Amazonian robusta, Angelino’s Coffee explores Brazil in a new documentary",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/angelinos-coffee-amazonian-robusta-brazil-documentary/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-142331-1068x475.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-17T23:55:57+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-17",
       "scannedAt": "2026-12-18T23:41:19.686Z",
       "kind": "editorial_archive",
@@ -17,108 +119,6 @@
           "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-17.html",
           "isEditorialArchive": true,
           "publishDate": "2026-12-17"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-12-18T20-21-41",
-      "scannedAt": "2026-12-18T20:21:41.550414+00:00",
-      "items": [
-        {
-          "id": "industry-1",
-          "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
-          "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/green-coffee-sacks-620x398.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-12-18T16:49:29+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-2",
-          "title": "The Eighteenth Annual Sprudgie Awards Finalists",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/the-eighteenth-annual-sprudgie-awards-finalists-1791087.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Voting is open through January 10, 2027 11:59 PM PST.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-12-18T15:00:14+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-3",
-          "title": "After Hours: How Evening Events Are Keeping Indie Coffee Shops Going",
-          "source": "Barista Magazine",
-          "sourceUrl": "https://www.baristamagazine.com/after-hours-cafes-are-turning-evening-events-into-a-new-business-strategy/",
-          "summary": "Coffee shop by day, music venue by night? Faced with rising costs, small cafés are finding creative ways to transform after the daytime rush. BY EMILY JOY MENESES FOR BARISTA MAGAZINE Featured photo courtesy of [...] The post After Hours: How Evening Events Are Keeping Indie Coff",
-          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/After-Hours-Cafes-featured-image-11.18.2026.avif",
-          "imageLocked": false,
-          "publishedAt": "2026-12-18T15:00:00+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-4",
-          "title": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Colombia’s Derlin Roa Wins 2026 World...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/WAC2026_AeroPress_Brewing_On-Stage_Crowd-Behind_Credit-Mavick-Media-620x414.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-12-18T13:30:41+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "industry-5",
-          "title": "A Global Barista Takeover At Partners Coffee In Brooklyn",
-          "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/a-global-barista-takeover-at-partners-coffee-in-brooklyn-1798442.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Barista Bar takeover takes place Wednesday, December 23rd at Partners Coffee's Bedford cafe in Brooklyn.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/12/partners-coffee-takeover.jpg",
-          "imageLocked": false,
-          "publishedAt": "2026-12-18T13:00:34+00:00",
-          "category": "industry",
-          "categoryLabel": "Coffee Industry News & Trade Journals"
-        },
-        {
-          "id": "science-1",
-          "title": "Habitual coffee and tea consumption in relation to DNA methylation-based pace of aging in older US adults",
-          "source": "Nature",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBNVEx3VExQbERZcWtfNnBqQWpQQTJLVE9RakhybzlUeGE1bk1KN1FJWENrSWNmWWpydE8zR1ByRkN0MFAycmVyUlBWb2NLYzU4U3ktek5pYm11Mzdpa3Jn",
-          "summary": "",
-          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41430-024-01478-w/MediaObjects/41430_2024_1478_Fig1_HTML.png",
-          "imageLocked": true,
-          "publishedAt": "2026-12-16T08:07:44+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "science-2",
-          "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-          "source": "Science Daily",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xQ3lCckZNRGRIXzJodzZJWnVLUkNNZ2JSdVh3Y3EtdTZ5N0lGNGQwWGU1U0JmQjVvZ2dEdkFhOWpFaGJ2djhfTXRTOXVDX09oS05vZGpyT2k0OG1yTVdKWXBfX0p5UnJMMGdsT0c4VQ",
-          "summary": "",
-          "image": "https://www.sciencedaily.com/images/1920/praearcturus-gigas-life-reconstruction.webp",
-          "imageLocked": true,
-          "publishedAt": "2026-12-15T12:53:17+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "origin-1",
-          "title": "Paris Baguette expands their growing footprint with a new café opening in San Antonio on December 18",
-          "source": "Comunicaffe International",
-          "sourceUrl": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQS01acjdEbnpmVVY4N0YyMXllS09ONnktS1dORUlPeUUtZUlicVVmUFo2TWZzVFVJdUE2d1FudHJCUW5PeTFwTFgxbW54akNLVG1VMHJWUE1GWjFXYzhEOU90anFXemc0YmZsbjRMTVRYd3BJaTh2UlFEZmxya2M3Z0VyRzU2ZXFBQmNvSUZHRGpMRk44dF8xbTdHSVBhYzR0TjNENmkwczVCd3JveUVHYkxTRm04eWs2ZEdBU00wVF9jX0JLUzR4Rw",
-          "summary": "",
-          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
-          "imageLocked": true,
-          "publishedAt": "2026-12-17T12:40:17+00:00",
-          "category": "origin",
-          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
         }
       ]
     },
