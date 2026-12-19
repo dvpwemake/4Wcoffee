@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-19T09-46-58",
+      "scannedAt": "2026-12-19T09:46:58.859694+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
+          "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/green-coffee-sacks-620x398.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-18T16:49:29+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "The Eighteenth Annual Sprudgie Awards Finalists",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/the-eighteenth-annual-sprudgie-awards-finalists-1791087.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Voting is open through January 10, 2027 11:59 PM PST.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-18T15:00:14+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "After Hours: How Evening Events Are Keeping Indie Coffee Shops Going",
+          "source": "Barista Magazine",
+          "sourceUrl": "https://www.baristamagazine.com/after-hours-cafes-are-turning-evening-events-into-a-new-business-strategy/",
+          "summary": "Coffee shop by day, music venue by night? Faced with rising costs, small cafés are finding creative ways to transform after the daytime rush. BY EMILY JOY MENESES FOR BARISTA MAGAZINE Featured photo courtesy of [...] The post After Hours: How Evening Events Are Keeping Indie Coff",
+          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/After-Hours-Cafes-featured-image-11.18.2026.avif",
+          "imageLocked": false,
+          "publishedAt": "2026-12-18T15:00:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/",
+          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Colombia’s Derlin Roa Wins 2026 World...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/WAC2026_AeroPress_Brewing_On-Stage_Crowd-Behind_Credit-Mavick-Media-620x414.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-18T13:30:41+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-5",
+          "title": "A Global Barista Takeover At Partners Coffee In Brooklyn",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/a-global-barista-takeover-at-partners-coffee-in-brooklyn-1798442.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Barista Bar takeover takes place Wednesday, December 23rd at Partners Coffee's Bedford cafe in Brooklyn.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/partners-coffee-takeover.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-18T13:00:34+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-6",
+          "title": "The Pearl of the Indian Ocean—5 Cool Cafés in Sri Lanka",
+          "source": "Barista Magazine",
+          "sourceUrl": "https://www.baristamagazine.com/the-pearl-of-the-indian-ocean-5-cool-cafes-in-sri-lanka/",
+          "summary": "Best known for its Ceylon tea and historic temples, the South Asian country is also home to a growing number of specialty cafés. BY TANYA NANETTI BARISTA MAGAZINE ONLINE Featured photo by Nilanka Kariyawasam. All [...] The post The Pearl of the Indian Ocean—5 Cool Cafés in Sri La",
+          "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/Sri-Lanka-featured-image-11.17.2026.avif",
+          "imageLocked": false,
+          "publishedAt": "2026-12-17T15:00:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Habitual coffee and tea consumption in relation to DNA methylation-based pace of aging in older US adults",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41538-026-01289-2",
+          "summary": "",
+          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41430-024-01478-w/MediaObjects/41430_2024_1478_Fig1_HTML.png",
+          "imageLocked": true,
+          "publishedAt": "2026-12-16T08:07:44+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+          "source": "Science Daily",
+          "sourceUrl": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+          "summary": "",
+          "image": "https://www.sciencedaily.com/images/1920/praearcturus-gigas-life-reconstruction.webp",
+          "imageLocked": true,
+          "publishedAt": "2026-12-15T12:53:17+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-19T03-08-46",
       "scannedAt": "2026-12-19T03:08:46.271166+00:00",
       "items": [
