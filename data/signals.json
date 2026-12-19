@@ -71,41 +71,29 @@
     },
     {
       "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-      "source": "Science Daily",
-      "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xQ3lCckZNRGRIXzJodzZJWnVLUkNNZ2JSdVh3Y3EtdTZ5N0lGNGQwWGU1U0JmQjVvZ2dEdkFhOWpFaGJ2djhfTXRTOXVDX09oS05vZGpyT2k0OG1yTVdKWXBfX0p5UnJMMGdsT0c4VQ",
+      "source": "Comunicaffe International",
+      "sourceUrl": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/",
       "summary": "",
       "image": "https://www.sciencedaily.com/images/1920/praearcturus-gigas-life-reconstruction.webp",
-      "publishedAt": "2026-12-15T12:53:17+00:00",
-      "viaGoogleNews": true,
+      "publishedAt": "2026-12-17T23:59:11+00:00",
       "category": "science",
       "categoryLabel": "Coffee Science & Technical",
-      "imageLocked": true,
-      "id": "science-2",
-      "rank": 6
+      "id": "origin-1",
+      "rank": 7,
+      "imageLocked": true
     },
     {
       "title": "StoneX: Global coffee output to rise 10.3% to 187.7m bags in 2026",
       "source": "Comunicaffe International",
-      "sourceUrl": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/",
-      "summary": "",
-      "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
-      "publishedAt": "2026-12-17T23:59:11+00:00",
-      "category": "origin",
-      "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
-      "id": "origin-1",
-      "rank": 7
-    },
-    {
-      "title": "From award-winning arabica to Amazonian robusta, Angelino’s Coffee explores Brazil in a new documentary",
-      "source": "Comunicaffe International",
       "sourceUrl": "https://www.comunicaffe.com/angelinos-coffee-amazonian-robusta-brazil-documentary/",
       "summary": "",
-      "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-142331-1068x475.png",
+      "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
       "publishedAt": "2026-12-17T23:55:57+00:00",
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-2",
-      "rank": 8
+      "rank": 8,
+      "imageLocked": true
     }
   ],
   "byCategory": {
@@ -176,44 +164,31 @@
       },
       {
         "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
-        "source": "Science Daily",
-        "sourceUrl": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xQ3lCckZNRGRIXzJodzZJWnVLUkNNZ2JSdVh3Y3EtdTZ5N0lGNGQwWGU1U0JmQjVvZ2dEdkFhOWpFaGJ2djhfTXRTOXVDX09oS05vZGpyT2k0OG1yTVdKWXBfX0p5UnJMMGdsT0c4VQ",
+        "source": "Comunicaffe International",
+        "sourceUrl": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/",
         "summary": "",
         "image": "https://www.sciencedaily.com/images/1920/praearcturus-gigas-life-reconstruction.webp",
-        "publishedAt": "2026-12-15T12:53:17+00:00",
-        "viaGoogleNews": true,
+        "publishedAt": "2026-12-17T23:59:11+00:00",
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
-        "imageLocked": true,
-        "id": "science-2",
-        "rank": 6
+        "id": "origin-1",
+        "rank": 7,
+        "imageLocked": true
       }
     ],
-    "reviews": [],
     "origin": [
       {
         "title": "StoneX: Global coffee output to rise 10.3% to 187.7m bags in 2026",
         "source": "Comunicaffe International",
-        "sourceUrl": "https://www.comunicaffe.com/stonex-global-coffee-output-to-rise-10-3-to-187-7-million-bags-in-2026-with-13-9-million-bag-surplus-but-weather-and-logistics-still-pose-risks/",
-        "summary": "",
-        "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
-        "publishedAt": "2026-12-17T23:59:11+00:00",
-        "category": "origin",
-        "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
-        "id": "origin-1",
-        "rank": 7
-      },
-      {
-        "title": "From award-winning arabica to Amazonian robusta, Angelino’s Coffee explores Brazil in a new documentary",
-        "source": "Comunicaffe International",
         "sourceUrl": "https://www.comunicaffe.com/angelinos-coffee-amazonian-robusta-brazil-documentary/",
         "summary": "",
-        "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-142331-1068x475.png",
+        "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
         "publishedAt": "2026-12-17T23:55:57+00:00",
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-2",
-        "rank": 8
+        "rank": 8,
+        "imageLocked": true
       }
     ]
   },
@@ -262,243 +237,11 @@
       "url": "https://www.comunicaffe.com/usda-forecasts-2026-27-world-coffee-output-at-191-6-million-bags-6-1-exports-at-160-8-million-6-5-and-consumption-at-179-3-million-4-8/",
       "title": "USDA forecasts 2026/27 world coffee output at 191.6 million bags",
       "deletedAt": "2026-12-18T19:47:16.367Z"
-    }
-  ],
-  "log": [
-    {
-      "ok": true,
-      "source": "Sprudge",
-      "n": 30,
-      "url": "https://sprudge.com/feed"
     },
     {
-      "ok": true,
-      "source": "Daily Coffee News",
-      "n": 30,
-      "url": "https://dailycoffeenews.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Perfect Daily Grind",
-      "n": 30,
-      "url": "https://perfectdailygrind.com/feed"
-    },
-    {
-      "ok": false,
-      "source": "Roast Magazine",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://roastmagazine.com/feed"
-    },
-    {
-      "ok": true,
-      "source": "Standart",
-      "n": 2,
-      "url": "https://standartmag.com/blogs/journal.atom"
-    },
-    {
-      "ok": false,
-      "source": "Barista Magazine",
-      "error": "<urlopen error timed out>",
-      "url": "https://www.baristamagazine.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Fresh Cup",
-      "n": 30,
-      "url": "https://freshcup.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Talk",
-      "n": 30,
-      "url": "https://www.coffeetalk.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Barista Hustle",
-      "n": 30,
-      "url": "https://www.baristahustle.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Ad Astra",
-      "n": 30,
-      "url": "https://coffeeadastra.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Scott Rao",
-      "n": 0,
-      "url": "https://www.scottrao.com/blog?format=rss"
-    },
-    {
-      "ok": false,
-      "source": "Jim Seven",
-      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
-      "url": "https://www.jimseven.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "World Coffee Research",
-      "n": 0,
-      "url": "https://worldcoffeeresearch.org/news/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Nature",
-      "n": 53,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "News-Medical",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Medical Xpress",
-      "n": 30,
-      "url": "https://medicalxpress.com/rss-feed/search/?search=coffee"
-    },
-    {
-      "ok": true,
-      "source": "Phys.org",
-      "n": 30,
-      "url": "https://phys.org/rss-feed/search/?search=coffee"
-    },
-    {
-      "ok": true,
-      "source": "The Conversation",
-      "n": 26,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "ScienceDaily",
-      "n": 87,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "ScienceAlert",
-      "n": 0,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Review",
-      "n": 30,
-      "url": "https://www.coffeereview.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "CoffeeGeek",
-      "n": 30,
-      "url": "https://coffeegeek.com/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Home-Barista",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://www.home-barista.com/rss.xml"
-    },
-    {
-      "ok": true,
-      "source": "Coffee Chronicler",
-      "n": 30,
-      "url": "https://coffeechronicler.com/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Espresso My Espresso",
-      "error": "disabled: 403 for every client tried (checked 2026-10-06)",
-      "url": "https://espressomyespresso.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Serious Eats",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Gear Patrol",
-      "n": 100,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": false,
-      "source": "SCA News",
-      "error": "disabled: times out from here and from GitHub (checked 2026-10-06)",
-      "url": "https://scanews.coffee/feed/"
-    },
-    {
-      "ok": false,
-      "source": "Sweet Maria's",
-      "error": "disabled: feed address returns 404 (checked 2026-10-06); no replacement found",
-      "url": "https://www.sweetmarias.com/blog/feed"
-    },
-    {
-      "ok": true,
-      "source": "Perfect Daily Grind Origins",
-      "n": 30,
-      "url": "https://perfectdailygrind.com/category/origins/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Cafe Imports",
-      "n": 0,
-      "url": "https://cafeimports.com/feed/"
-    },
-    {
-      "ok": true,
-      "source": "European Coffee Trip",
-      "n": 10,
-      "url": "https://europeancoffeetrip.com/feed/",
-      "via": "google-news",
-      "directError": "HTTP Error 403: Forbidden"
-    },
-    {
-      "ok": true,
-      "source": "Not a Barista",
-      "n": 30,
-      "url": "https://notabarista.org/feed/"
-    },
-    {
-      "ok": true,
-      "source": "Comunicaffe",
-      "n": 96,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Fairtrade",
-      "n": 14,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "International Coffee Organization",
-      "n": 16,
-      "url": "google-news",
-      "via": "google-news"
-    },
-    {
-      "ok": true,
-      "source": "Specialty Coffee Association",
-      "n": 0,
-      "url": "google-news",
-      "via": "google-news"
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xQ3lCckZNRGRIXzJodzZJWnVLUkNNZ2JSdVh3Y3EtdTZ5N0lGNGQwWGU1U0JmQjVvZ2dEdkFhOWpFaGJ2djhfTXRTOXVDX09oS05vZGpyT2k0OG1yTVdKWXBfX0p5UnJMMGdsT0c4VQ",
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "deletedAt": "2026-12-19T18:46:18.121Z"
     }
   ]
 }
