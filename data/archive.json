@@ -1,79 +1,71 @@
 {
   "batches": [
     {
-      "batchId": "editorial_2026-12-20",
-      "scannedAt": "2026-12-21T18:04:05.869Z",
-      "kind": "editorial_archive",
-      "items": [
-        {
-          "id": "editorial_2026-12-20",
-          "rank": 0,
-          "title": "Surplus, Science, and Soil",
-          "category": "editorial",
-          "categoryLabel": "Editorial",
-          "summary": "Abundance tests specialty coffee’s real values",
-          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/22_10_Article__PDG-EN-FB-post.png",
-          "source": "Fourth Wave Coffee · Editorial",
-          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-20.html",
-          "isEditorialArchive": true,
-          "publishDate": "2026-12-20"
-        }
-      ]
-    },
-    {
-      "batchId": "auto_2026-12-21T11-24-42",
-      "scannedAt": "2026-12-21T11:24:42.134558+00:00",
+      "batchId": "auto_2026-12-21T20-38-12",
+      "scannedAt": "2026-12-21T20:38:12.637966+00:00",
       "items": [
         {
           "id": "industry-1",
-          "title": "Why scaling beyond a local market is challenging for specialty coffee roasters",
-          "source": "Perfect Daily Grind",
-          "sourceUrl": "https://perfectdailygrind.com/2026/12/scaling-beyond-local-market-coffee-roasters/",
-          "summary": "Crowded home markets, costly new cities, sales hires, and expensive equipment all make it hard for specialty roasters to expand. The post Why scaling beyond a local market is challenging for specialty coffee roasters appeared first on Perfect Daily Grind .",
-          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/21_12_Article-PDG-EN-FB-post.png",
+          "title": "Coffee News Club: December 21st",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/coffee-news-club-december-21st/",
+          "summary": "The EU’s deforestation law is imminent. Is the coffee industry ready? Plus, wild elephants threaten workers in India, and how coffee could help us as we age. The post Coffee News Club: December 21st appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Coffee-News-Club_-December-21st.png",
           "imageLocked": false,
-          "publishedAt": "2026-12-21T06:47:00+00:00",
+          "publishedAt": "2026-12-21T12:57:00+00:00",
           "category": "industry",
           "categoryLabel": "Coffee Industry News & Trade Journals"
         },
         {
           "id": "industry-2",
-          "title": "Robusta Drives Global Green Coffee Exports to Record High in 2025/26",
+          "title": "Korean Coffee Giant Mega MGC Makes US Debut in New York",
           "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/12/18/robusta-drives-global-green-coffee-exports-to-record-high-in-2025-26/",
-          "summary": "Global green coffee exports reached a record 123.91 million 60-kilogram bags in the 2025/26 coffee year, as a surge in robusta shipments more than offset declining arabica exports. The figures...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/green-coffee-sacks-620x398.jpg",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/21/korean-coffee-giant-mega-mgc-makes-us-debut-in-new-york/",
+          "summary": "South Korean coffee retail giant Mega MGC Coffee has entered the United States, bringing its formula of oversized drinks, relatively low prices and distinctly Korean menu items to Manhattan. The...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Mega-MGC-Coffee-Korea.jpg",
           "imageLocked": false,
-          "publishedAt": "2026-12-18T16:49:29+00:00",
+          "publishedAt": "2026-12-21T12:10:10+00:00",
           "category": "industry",
           "categoryLabel": "Coffee Industry News & Trade Journals"
         },
         {
           "id": "industry-3",
-          "title": "The Eighteenth Annual Sprudgie Awards Finalists",
+          "title": "A Global Barista Takeover At Partners Coffee In Brooklyn",
           "source": "Sprudge",
-          "sourceUrl": "https://sprudge.com/the-eighteenth-annual-sprudgie-awards-finalists-1791087.html",
-          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Voting is open through January 10, 2027 11:59 PM PST.",
-          "image": "https://sprudge.com/wp-content/uploads/2026/11/18th-sprudgie-awards.jpg",
+          "sourceUrl": "https://sprudge.com/a-global-barista-takeover-at-partners-coffee-in-brooklyn-1798442.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Barista Bar takeover takes place Wednesday, December 23rd at Partners Coffee's Bedford cafe in Brooklyn.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/partners-coffee-takeover.jpg",
           "imageLocked": false,
-          "publishedAt": "2026-12-18T15:00:14+00:00",
+          "publishedAt": "2026-12-18T13:00:34+00:00",
           "category": "industry",
           "categoryLabel": "Coffee Industry News & Trade Journals"
         },
         {
           "id": "industry-4",
-          "title": "Weekly Coffee News: The World AeroPress Champion + Supporting Public Broadcasting",
-          "source": "Daily Coffee News",
-          "sourceUrl": "https://dailycoffeenews.com/2026/12/18/weekly-coffee-news-the-world-aeropress-champion-supporting-public-broadcasting/",
-          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Colombia’s Derlin Roa Wins 2026 World...",
-          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/WAC2026_AeroPress_Brewing_On-Stage_Crowd-Behind_Credit-Mavick-Media-620x414.jpg",
+          "title": "Sustainability 2026 Issue",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/ctmagazine/2026.10",
+          "summary": "﻿ The post Sustainability 2026 Issue appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/October-26-Cover-scaled.jpg",
           "imageLocked": false,
-          "publishedAt": "2026-12-18T13:30:41+00:00",
+          "publishedAt": "2026-12-17T00:42:51+00:00",
           "category": "industry",
           "categoryLabel": "Coffee Industry News & Trade Journals"
         },
         {
           "id": "science-1",
+          "title": "From espresso to specialty: coffee and home (re)making in a transnational Chinese hometown",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1057/s41599-026-10041-w",
+          "summary": "",
+          "image": "https://media.springernature.com/full/springer-static/cover-hires/journal/41599",
+          "imageLocked": false,
+          "publishedAt": "2026-12-21T12:36:46+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
           "title": "Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men",
           "source": "Nature",
           "sourceUrl": "https://doi.org/10.1038/s41598-026-83425-2",
@@ -81,18 +73,6 @@
           "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-72577-w/MediaObjects/41598_2026_72577_Fig1_HTML.png",
           "imageLocked": false,
           "publishedAt": "2026-12-14T11:55:21+00:00",
-          "category": "science",
-          "categoryLabel": "Coffee Science & Technical"
-        },
-        {
-          "id": "science-2",
-          "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
-          "source": "Nature",
-          "sourceUrl": "https://doi.org/10.1038/s41538-026-01255-y",
-          "summary": "",
-          "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-025-92401-1/MediaObjects/41598_2025_92401_Fig1_HTML.png",
-          "imageLocked": false,
-          "publishedAt": "2026-12-14T09:44:41+00:00",
           "category": "science",
           "categoryLabel": "Coffee Science & Technical"
         },
@@ -110,15 +90,35 @@
         },
         {
           "id": "origin-2",
-          "title": "A new way to reduce acrylamide in coffee after it forms gains recognition in FoodDrinkEurope’s 2026 Toolbox",
+          "title": "ICE’s traceability platform accepted by Dutch NVWA as a Private Control System for coffee and cocoa under European Union's Deforestation Regulation",
           "source": "Comunicaffe International",
-          "sourceUrl": "https://www.comunicaffe.com/a-new-way-to-reduce-acrylamide-in-coffee-after-it-forms-gains-recognition-in-fooddrinkeuropes-2026-toolbox/",
+          "sourceUrl": "https://www.comunicaffe.com/ices-commodity-traceability-platform-accepted-by-the-national-competent-authority-for-the-netherlands-as-a-private-control-system-for-coffee-and-cocoa-under-eu-deforestation-regulation/",
           "summary": "",
-          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/09/Cup-coffee-beans.jpg",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
           "imageLocked": false,
-          "publishedAt": "2026-12-20T23:45:37+00:00",
+          "publishedAt": "2026-12-20T23:55:07+00:00",
           "category": "origin",
           "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
+      "batchId": "editorial_2026-12-20",
+      "scannedAt": "2026-12-21T18:04:05.869Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-20",
+          "rank": 0,
+          "title": "Surplus, Science, and Soil",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Abundance tests specialty coffee’s real values",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/22_10_Article__PDG-EN-FB-post.png",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-20.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-20"
         }
       ]
     },
