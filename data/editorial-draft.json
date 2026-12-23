@@ -1,83 +1,93 @@
 {
-  "id": "ed_2026-12-22",
-  "publishDate": "2026-12-22",
+  "id": "ed_2026-12-23",
+  "publishDate": "2026-12-23",
   "status": "draft",
   "draftKind": "outline",
   "formId": "outline_brief",
   "themeId": "outline",
-  "title": "Editorial brief — 2026-12-22",
+  "title": "Editorial brief — 2026-12-23",
   "dek": "Outline of selected article titles and key points for admin to write the final editorial.",
-  "heroImage": "https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-Year-In-Review-Midwest-Coffee-Shops-620x400.png",
-  "heroCredit": "Daily Coffee News",
-  "heroSource": "Daily Coffee News",
-  "heroSourceUrl": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/",
+  "heroImage": "https://freshcup.com/wp-content/uploads/2026/12/Featured-Image-2-1024x637.png",
+  "heroCredit": "Fresh Cup",
+  "heroSource": "Fresh Cup",
+  "heroSourceUrl": "https://freshcup.com/the-power-of-the-playlist/",
   "authorName": "Dr. Wallace Lynch",
   "authorTitle": "Editor in Chief",
   "paragraphs": [
-    "EDITORIAL BRIEF (outline only — not for publication as-is)\nPublish date: 2026-12-22\nInstruction: Use the titles and key points below to write the final ~300-word Fourth Wave editorial. Replace this entire brief with your finished prose before publishing.",
+    "EDITORIAL BRIEF (outline only — not for publication as-is)\nPublish date: 2026-12-23\nInstruction: Use the titles and key points below to write the final ~300-word Fourth Wave editorial. Replace this entire brief with your finished prose before publishing.",
     "— Selected articles of the day (8) —",
-    "1. [Industry] 2026 in Review: 10 Standout New Coffee Shops in the Midwest\n   Source: Daily Coffee News\n   URL: https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/\n   Key points:\n   • In a year in which speed, convenience and quick-service consistency remained the major selling points among large coffee chains, many independent coffee shop owners throughout the Midwest were slowing down...",
-    "2. [Industry] 2026 in Review: 10 Standout New Coffee Shops in the Southeast\n   Source: Daily Coffee News\n   URL: https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-southeast/\n   Key points:\n   • Subtlety was not necessarily the selling point among some of the most compelling new coffee shops in the American Southeast this year.\n   • Instead, bombastic branding, expressive interiors and playful drink...",
-    "3. [Industry] Is Big Coffee Skipping the Coffee?\n   Source: Fresh Cup\n   URL: https://freshcup.com/is-big-coffee-skipping-the-coffee/\n   Key points:\n   • Starbucks, McDonald’s, and Dutch Bros are leaning into refreshers, energy drinks, and cold foams to win younger customers.\n   • Independent cafes are following.\n   • The post Is Big Coffee Skipping the Coffee?\n   • appeared first on Fresh Cup .",
-    "4. [Industry] Coffee cocktails win world titles – but can customised drinks earn the same respect?\n   Source: Perfect Daily Grind\n   URL: https://perfectdailygrind.com/2026/12/coffee-cocktails-compared-to-customised-drinks/\n   Key points:\n   • Cocktail competitions reward innovation, yet many specialty cafés resist customisation.\n   • Shops can satisfy younger customers' tastes without lowering their standards.\n   • The post Coffee cocktails win world titles – but can customised drinks earn the same respect?",
-    "5. [Science] From espresso to specialty: coffee and home (re)making in a transnational Chinese hometown\n   Source: Nature\n   URL: https://doi.org/10.1057/s41599-026-10041-w\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)",
-    "6. [Science] Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men\n   Source: Nature\n   URL: https://doi.org/10.1038/s41598-026-83425-2\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)",
-    "7. [Origin] From loyal customer to franchise owner, Alexa Alcon brings Bad Ass Coffee of Hawaii to Denver\n   Source: Comunicaffe International\n   URL: https://www.comunicaffe.com/bad-ass-coffee-hawaii-denver-opening-2027/\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)",
-    "8. [Origin] Brazil: Coffee output could exceed 100 million bags within a decade, Mapa study finds\n   Source: Comunicaffe International\n   URL: https://www.comunicaffe.com/brazil-coffee-production-could-exceed-100-million-bags-within-a-decade-mapa-study-finds/\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)",
+    "1. [Industry] The Power of the Playlist\n   Source: Fresh Cup\n   URL: https://freshcup.com/the-power-of-the-playlist/\n   Key points:\n   • The soundtrack of a space influences its ambiance and can shape customer behavior.\n   • Here’s how to approach your cafe playlist thoughtfully.",
+    "2. [Industry] 2026 in Review: Big Coffee Got Even Bigger\n   Source: Daily Coffee News\n   URL: https://dailycoffeenews.com/2026/12/23/2026-in-review-big-coffee-got-even-bigger/\n   Key points:\n   • Billions of dollars changed hands throughout the global coffee industry in 2026, as some of the world’s largest coffee companies grew considerably larger and investment firms poured money into rapidly...",
+    "3. [Industry] 2026 in Review: 10 Standout New Coffee Shops on the West Coast\n   Source: Daily Coffee News\n   URL: https://dailycoffeenews.com/2026/12/23/2026-in-review-10-standout-new-coffee-shops-on-the-west-coast/\n   Key points:\n   • Having reported on nearly 30 outstanding coffee shop openings on the U.S.\n   • West Coast this year, narrowing the list to 10 involved some hard choices.\n   • Many of these shops came...",
+    "4. [Industry] More countries are growing Gesha: How do flavour & quality change?\n   Source: Perfect Daily Grind\n   URL: https://perfectdailygrind.com/2026/12/more-countries-growing-gesha-coffee/\n   Key points:\n   • Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality.\n   • The post More countries are growing Gesha: How do flavour & quality change?\n   • appeared first on Perfect Daily Grind .",
+    "5. [Science] Christmas Cracker\n   Source: Barista Hustle\n   URL: https://www.baristahustle.com/christmas-cracker/\n   Key points:\n   • On those days when you’re planning a little extra ceremony for your morning coffee – this Christmas morning for instance – there’s one extra step you need to try that will...",
+    "6. [Science] From espresso to specialty: coffee and home (re)making in a transnational Chinese hometown\n   Source: Nature\n   URL: https://doi.org/10.1057/s41599-026-10041-w\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)",
+    "7. [Origin] More countries are growing Gesha: How do flavour & quality change?\n   Source: Perfect Daily Grind Origins\n   URL: https://perfectdailygrind.com/2026/12/more-countries-growing-gesha-coffee/\n   Key points:\n   • Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality.\n   • The post More countries are growing Gesha: How do flavour & quality change?\n   • appeared first on Perfect Daily Grind .",
+    "8. [Origin] Luckin Coffee opens new Fifth Avenue location in Midtown Manhattan\n   Source: Comunicaffe International\n   URL: https://www.comunicaffe.com/luckin-coffee-opens-new-fifth-avenue-location-in-midtown-manhattan/\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)",
     "— Categories present —\nIndustry · Science · Origin",
     "— Admin checklist —\n• Draft original title + short subtitle within 10 words\n• Write body (~280–320 words) in Fourth Wave voice"
   ],
-  "body": "EDITORIAL BRIEF (outline only — not for publication as-is)\nPublish date: 2026-12-22\nInstruction: Use the titles and key points below to write the final ~300-word Fourth Wave editorial. Replace this entire brief with your finished prose before publishing.\n\n— Selected articles of the day (8) —\n\n1. [Industry] 2026 in Review: 10 Standout New Coffee Shops in the Midwest\n   Source: Daily Coffee News\n   URL: https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/\n   Key points:\n   • In a year in which speed, convenience and quick-service consistency remained the major selling points among large coffee chains, many independent coffee shop owners throughout the Midwest were slowing down...\n\n2. [Industry] 2026 in Review: 10 Standout New Coffee Shops in the Southeast\n   Source: Daily Coffee News\n   URL: https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-southeast/\n   Key points:\n   • Subtlety was not necessarily the selling point among some of the most compelling new coffee shops in the American Southeast this year.\n   • Instead, bombastic branding, expressive interiors and playful drink...\n\n3. [Industry] Is Big Coffee Skipping the Coffee?\n   Source: Fresh Cup\n   URL: https://freshcup.com/is-big-coffee-skipping-the-coffee/\n   Key points:\n   • Starbucks, McDonald’s, and Dutch Bros are leaning into refreshers, energy drinks, and cold foams to win younger customers.\n   • Independent cafes are following.\n   • The post Is Big Coffee Skipping the Coffee?\n   • appeared first on Fresh Cup .\n\n4. [Industry] Coffee cocktails win world titles – but can customised drinks earn the same respect?\n   Source: Perfect Daily Grind\n   URL: https://perfectdailygrind.com/2026/12/coffee-cocktails-compared-to-customised-drinks/\n   Key points:\n   • Cocktail competitions reward innovation, yet many specialty cafés resist customisation.\n   • Shops can satisfy younger customers' tastes without lowering their standards.\n   • The post Coffee cocktails win world titles – but can customised drinks earn the same respect?\n\n5. [Science] From espresso to specialty: coffee and home (re)making in a transnational Chinese hometown\n   Source: Nature\n   URL: https://doi.org/10.1057/s41599-026-10041-w\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)\n\n6. [Science] Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men\n   Source: Nature\n   URL: https://doi.org/10.1038/s41598-026-83425-2\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)\n\n7. [Origin] From loyal customer to franchise owner, Alexa Alcon brings Bad Ass Coffee of Hawaii to Denver\n   Source: Comunicaffe International\n   URL: https://www.comunicaffe.com/bad-ass-coffee-hawaii-denver-opening-2027/\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)\n\n8. [Origin] Brazil: Coffee output could exceed 100 million bags within a decade, Mapa study finds\n   Source: Comunicaffe International\n   URL: https://www.comunicaffe.com/brazil-coffee-production-could-exceed-100-million-bags-within-a-decade-mapa-study-finds/\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)\n\n— Categories present —\nIndustry · Science · Origin\n\n— Admin checklist —\n• Draft original title + short subtitle within 10 words\n• Write body (~280–320 words) in Fourth Wave voice",
-  "wordCount": 454,
+  "body": "EDITORIAL BRIEF (outline only — not for publication as-is)\nPublish date: 2026-12-23\nInstruction: Use the titles and key points below to write the final ~300-word Fourth Wave editorial. Replace this entire brief with your finished prose before publishing.\n\n— Selected articles of the day (8) —\n\n1. [Industry] The Power of the Playlist\n   Source: Fresh Cup\n   URL: https://freshcup.com/the-power-of-the-playlist/\n   Key points:\n   • The soundtrack of a space influences its ambiance and can shape customer behavior.\n   • Here’s how to approach your cafe playlist thoughtfully.\n\n2. [Industry] 2026 in Review: Big Coffee Got Even Bigger\n   Source: Daily Coffee News\n   URL: https://dailycoffeenews.com/2026/12/23/2026-in-review-big-coffee-got-even-bigger/\n   Key points:\n   • Billions of dollars changed hands throughout the global coffee industry in 2026, as some of the world’s largest coffee companies grew considerably larger and investment firms poured money into rapidly...\n\n3. [Industry] 2026 in Review: 10 Standout New Coffee Shops on the West Coast\n   Source: Daily Coffee News\n   URL: https://dailycoffeenews.com/2026/12/23/2026-in-review-10-standout-new-coffee-shops-on-the-west-coast/\n   Key points:\n   • Having reported on nearly 30 outstanding coffee shop openings on the U.S.\n   • West Coast this year, narrowing the list to 10 involved some hard choices.\n   • Many of these shops came...\n\n4. [Industry] More countries are growing Gesha: How do flavour & quality change?\n   Source: Perfect Daily Grind\n   URL: https://perfectdailygrind.com/2026/12/more-countries-growing-gesha-coffee/\n   Key points:\n   • Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality.\n   • The post More countries are growing Gesha: How do flavour & quality change?\n   • appeared first on Perfect Daily Grind .\n\n5. [Science] Christmas Cracker\n   Source: Barista Hustle\n   URL: https://www.baristahustle.com/christmas-cracker/\n   Key points:\n   • On those days when you’re planning a little extra ceremony for your morning coffee – this Christmas morning for instance – there’s one extra step you need to try that will...\n\n6. [Science] From espresso to specialty: coffee and home (re)making in a transnational Chinese hometown\n   Source: Nature\n   URL: https://doi.org/10.1057/s41599-026-10041-w\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)\n\n7. [Origin] More countries are growing Gesha: How do flavour & quality change?\n   Source: Perfect Daily Grind Origins\n   URL: https://perfectdailygrind.com/2026/12/more-countries-growing-gesha-coffee/\n   Key points:\n   • Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality.\n   • The post More countries are growing Gesha: How do flavour & quality change?\n   • appeared first on Perfect Daily Grind .\n\n8. [Origin] Luckin Coffee opens new Fifth Avenue location in Midtown Manhattan\n   Source: Comunicaffe International\n   URL: https://www.comunicaffe.com/luckin-coffee-opens-new-fifth-avenue-location-in-midtown-manhattan/\n   Key points:\n   • (No summary on file — open URL and note 2–3 facts before writing.)\n\n— Categories present —\nIndustry · Science · Origin\n\n— Admin checklist —\n• Draft original title + short subtitle within 10 words\n• Write body (~280–320 words) in Fourth Wave voice",
+  "wordCount": 459,
   "headlines": [
     {
-      "title": "2026 in Review: 10 Standout New Coffee Shops in the Midwest",
-      "source": "Daily Coffee News",
-      "category": "industry",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-midwest/",
-      "summary": "In a year in which speed, convenience and quick-service consistency remained the major selling points among large coffee chains, many independent coffee shop owners throughout the Midwest were slowing down...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-Year-In-Review-Midwest-Coffee-Shops-620x400.png",
-      "keyPoints": [
-        "In a year in which speed, convenience and quick-service consistency remained the major selling points among large coffee chains, many independent coffee shop owners throughout the Midwest were slowing down..."
-      ]
-    },
-    {
-      "title": "2026 in Review: 10 Standout New Coffee Shops in the Southeast",
-      "source": "Daily Coffee News",
-      "category": "industry",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-southeast/",
-      "summary": "Subtlety was not necessarily the selling point among some of the most compelling new coffee shops in the American Southeast this year. Instead, bombastic branding, expressive interiors and playful drink...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/New-coffee-shops-southeast-620x400.png",
-      "keyPoints": [
-        "Subtlety was not necessarily the selling point among some of the most compelling new coffee shops in the American Southeast this year.",
-        "Instead, bombastic branding, expressive interiors and playful drink..."
-      ]
-    },
-    {
-      "title": "Is Big Coffee Skipping the Coffee?",
+      "title": "The Power of the Playlist",
       "source": "Fresh Cup",
       "category": "industry",
-      "sourceUrl": "https://freshcup.com/is-big-coffee-skipping-the-coffee/",
-      "summary": "Starbucks, McDonald’s, and Dutch Bros are leaning into refreshers, energy drinks, and cold foams to win younger customers. Independent cafes are following. The post Is Big Coffee Skipping the Coffee? appeared first on Fresh Cup .",
-      "image": "https://freshcup.com/wp-content/uploads/2026/12/CNC-Breakout_-Is-Big-Coffee-Skipping-the-Coffee_-_-Dec-22.png",
+      "sourceUrl": "https://freshcup.com/the-power-of-the-playlist/",
+      "summary": "The soundtrack of a space influences its ambiance and can shape customer behavior. Here’s how to approach your cafe playlist thoughtfully. The post The Power of the Playlist appeared first on Fresh Cup .",
+      "image": "https://freshcup.com/wp-content/uploads/2026/12/Featured-Image-2-1024x637.png",
       "keyPoints": [
-        "Starbucks, McDonald’s, and Dutch Bros are leaning into refreshers, energy drinks, and cold foams to win younger customers.",
-        "Independent cafes are following.",
-        "The post Is Big Coffee Skipping the Coffee?",
-        "appeared first on Fresh Cup ."
+        "The soundtrack of a space influences its ambiance and can shape customer behavior.",
+        "Here’s how to approach your cafe playlist thoughtfully."
       ]
     },
     {
-      "title": "Coffee cocktails win world titles – but can customised drinks earn the same respect?",
+      "title": "2026 in Review: Big Coffee Got Even Bigger",
+      "source": "Daily Coffee News",
+      "category": "industry",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-big-coffee-got-even-bigger/",
+      "summary": "Billions of dollars changed hands throughout the global coffee industry in 2026, as some of the world’s largest coffee companies grew considerably larger and investment firms poured money into rapidly...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-business-news-620x400.png",
+      "keyPoints": [
+        "Billions of dollars changed hands throughout the global coffee industry in 2026, as some of the world’s largest coffee companies grew considerably larger and investment firms poured money into rapidly..."
+      ]
+    },
+    {
+      "title": "2026 in Review: 10 Standout New Coffee Shops on the West Coast",
+      "source": "Daily Coffee News",
+      "category": "industry",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-10-standout-new-coffee-shops-on-the-west-coast/",
+      "summary": "Having reported on nearly 30 outstanding coffee shop openings on the U.S. West Coast this year, narrowing the list to 10 involved some hard choices. Many of these shops came...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/New-U.S.-Coffee-Shops-west-coast-2027-620x400.png",
+      "keyPoints": [
+        "Having reported on nearly 30 outstanding coffee shop openings on the U.S.",
+        "West Coast this year, narrowing the list to 10 involved some hard choices.",
+        "Many of these shops came..."
+      ]
+    },
+    {
+      "title": "More countries are growing Gesha: How do flavour & quality change?",
       "source": "Perfect Daily Grind",
       "category": "industry",
-      "sourceUrl": "https://perfectdailygrind.com/2026/12/coffee-cocktails-compared-to-customised-drinks/",
-      "summary": "Cocktail competitions reward innovation, yet many specialty cafés resist customisation. Shops can satisfy younger customers' tastes without lowering their standards. The post Coffee cocktails win world titles – but can customised drinks earn the same respect? appeared first on Pe",
-      "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/Coffee_cocktails_FB_post.png",
+      "sourceUrl": "https://perfectdailygrind.com/2026/12/more-countries-growing-gesha-coffee/",
+      "summary": "Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality. The post More countries are growing Gesha: How do flavour & quality change? appeared first on Perfect Daily Grind .",
+      "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/Gesha-origins-FB-post.png",
       "keyPoints": [
-        "Cocktail competitions reward innovation, yet many specialty cafés resist customisation.",
-        "Shops can satisfy younger customers' tastes without lowering their standards.",
-        "The post Coffee cocktails win world titles – but can customised drinks earn the same respect?"
+        "Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality.",
+        "The post More countries are growing Gesha: How do flavour & quality change?",
+        "appeared first on Perfect Daily Grind ."
+      ]
+    },
+    {
+      "title": "Christmas Cracker",
+      "source": "Barista Hustle",
+      "category": "science",
+      "sourceUrl": "https://www.baristahustle.com/christmas-cracker/",
+      "summary": "On those days when you’re planning a little extra ceremony for your morning coffee – this Christmas morning for instance – there’s one extra step you need to try that will... The post Christmas Cracker appeared first on Barista Hustle .",
+      "image": "https://www.baristahustle.com/wp-content/uploads/2026/12/Christmas-Cracker-11-Header.jpg",
+      "keyPoints": [
+        "On those days when you’re planning a little extra ceremony for your morning coffee – this Christmas morning for instance – there’s one extra step you need to try that will..."
       ]
     },
     {
@@ -90,32 +100,27 @@
       "keyPoints": []
     },
     {
-      "title": "Chronic caffeine supplementation is associated with reduced acute caffeine responsiveness without greater high intensity interval training adaptations in young men",
-      "source": "Nature",
-      "category": "science",
-      "sourceUrl": "https://doi.org/10.1038/s41598-026-83425-2",
-      "summary": "",
-      "image": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-026-72577-w/MediaObjects/41598_2026_72577_Fig1_HTML.png",
-      "keyPoints": []
+      "title": "More countries are growing Gesha: How do flavour & quality change?",
+      "source": "Perfect Daily Grind Origins",
+      "category": "origin",
+      "sourceUrl": "https://perfectdailygrind.com/2026/12/more-countries-growing-gesha-coffee/",
+      "summary": "Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality. The post More countries are growing Gesha: How do flavour & quality change? appeared first on Perfect Daily Grind .",
+      "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/Gesha-origins-FB-post.png",
+      "keyPoints": [
+        "Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality.",
+        "The post More countries are growing Gesha: How do flavour & quality change?",
+        "appeared first on Perfect Daily Grind ."
+      ]
     },
     {
-      "title": "From loyal customer to franchise owner, Alexa Alcon brings Bad Ass Coffee of Hawaii to Denver",
+      "title": "Luckin Coffee opens new Fifth Avenue location in Midtown Manhattan",
       "source": "Comunicaffe International",
       "category": "origin",
-      "sourceUrl": "https://www.comunicaffe.com/bad-ass-coffee-hawaii-denver-opening-2027/",
+      "sourceUrl": "https://www.comunicaffe.com/luckin-coffee-opens-new-fifth-avenue-location-in-midtown-manhattan/",
       "summary": "",
       "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
       "keyPoints": []
-    },
-    {
-      "title": "Brazil: Coffee output could exceed 100 million bags within a decade, Mapa study finds",
-      "source": "Comunicaffe International",
-      "category": "origin",
-      "sourceUrl": "https://www.comunicaffe.com/brazil-coffee-production-could-exceed-100-million-bags-within-a-decade-mapa-study-finds/",
-      "summary": "",
-      "image": "https://www.comunicaffe.com/wp-content/uploads/2025/04/Pivot-Brazil.jpg",
-      "keyPoints": []
     }
   ],
-  "fromScan": "2026-12-22T15:28:28.569126+00:00"
+  "fromScan": "2026-12-23T15:23:51.996980+00:00"
 }
