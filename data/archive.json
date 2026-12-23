@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-23T15-23-51",
+      "scannedAt": "2026-12-23T15:23:51.996980+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "The Power of the Playlist",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/the-power-of-the-playlist/",
+          "summary": "The soundtrack of a space influences its ambiance and can shape customer behavior. Here’s how to approach your cafe playlist thoughtfully. The post The Power of the Playlist appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Featured-Image-2-1024x637.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T14:04:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "2026 in Review: Big Coffee Got Even Bigger",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-big-coffee-got-even-bigger/",
+          "summary": "Billions of dollars changed hands throughout the global coffee industry in 2026, as some of the world’s largest coffee companies grew considerably larger and investment firms poured money into rapidly...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-business-news-620x400.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T13:46:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "2026 in Review: 10 Standout New Coffee Shops on the West Coast",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-10-standout-new-coffee-shops-on-the-west-coast/",
+          "summary": "Having reported on nearly 30 outstanding coffee shop openings on the U.S. West Coast this year, narrowing the list to 10 involved some hard choices. Many of these shops came...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/New-U.S.-Coffee-Shops-west-coast-2027-620x400.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T13:43:47+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "More countries are growing Gesha: How do flavour & quality change?",
+          "source": "Perfect Daily Grind",
+          "sourceUrl": "https://perfectdailygrind.com/2026/12/more-countries-growing-gesha-coffee/",
+          "summary": "Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality. The post More countries are growing Gesha: How do flavour & quality change? appeared first on Perfect Daily Grind .",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/Gesha-origins-FB-post.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T06:34:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "Christmas Cracker",
+          "source": "Barista Hustle",
+          "sourceUrl": "https://www.baristahustle.com/christmas-cracker/",
+          "summary": "On those days when you’re planning a little extra ceremony for your morning coffee – this Christmas morning for instance – there’s one extra step you need to try that will... The post Christmas Cracker appeared first on Barista Hustle .",
+          "image": "https://www.baristahustle.com/wp-content/uploads/2026/12/Christmas-Cracker-11-Header.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T10:24:55+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "From espresso to specialty: coffee and home (re)making in a transnational Chinese hometown",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1057/s41599-026-10041-w",
+          "summary": "",
+          "image": "https://media.springernature.com/full/springer-static/cover-hires/journal/41599",
+          "imageLocked": false,
+          "publishedAt": "2026-12-21T12:36:46+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "origin-1",
+          "title": "More countries are growing Gesha: How do flavour & quality change?",
+          "source": "Perfect Daily Grind Origins",
+          "sourceUrl": "https://perfectdailygrind.com/2026/12/more-countries-growing-gesha-coffee/",
+          "summary": "Gesha now grows in many countries, and award-winning lots from various origins show farm conditions shape quality more than nationality. The post More countries are growing Gesha: How do flavour & quality change? appeared first on Perfect Daily Grind .",
+          "image": "https://perfectdailygrind.com/wp-content/uploads/2026/12/Gesha-origins-FB-post.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T06:34:00+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Luckin Coffee opens new Fifth Avenue location in Midtown Manhattan",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/luckin-coffee-opens-new-fifth-avenue-location-in-midtown-manhattan/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-22T23:50:12+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-23T04-03-08",
       "scannedAt": "2026-12-23T04:03:08.190367+00:00",
       "items": [
