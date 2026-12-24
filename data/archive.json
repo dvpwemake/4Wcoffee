@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-24T15-18-41",
+      "scannedAt": "2026-12-24T15:18:41.778413+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "2026 in Review: New Commercial Espresso and Brewing Equipment",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/24/2026-in-review-new-commercial-espresso-and-brewing-equipment/",
+          "summary": "If there’s a handy maxim to sum up the direction of commercial coffee brewing and espresso equipment in 2026, it might be: Tight, flight, out of sight. Tight are the...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-new-espresso-brewing-620x400.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-24T13:57:09+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Weekly Coffee News: Coffee Reforestation in Brazil + Nespresso Capsule Weight Backlash",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/24/weekly-coffee-news-coffee-reforestation-in-brazil-nespresso-capsule-weight-backlash/",
+          "summary": "Welcome to DCN’s Weekly Coffee News! Subscribe here for all the latest coffee industry news. Also, check out the latest career opportunities at CoffeeIndustryJobs.com. Rabobank Identifies Potential for Deforestation-Free Coffee...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Minas-Gerais-620x414.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-24T13:55:28+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "Coffee News Club: December 21st",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/coffee-news-club-december-21st/",
+          "summary": "The EU’s deforestation law is imminent. Is the coffee industry ready? Plus, wild elephants threaten workers in India, and how coffee could help us as we age. The post Coffee News Club: December 21st appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Coffee-News-Club_-December-21st.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-21T12:57:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "A Global Barista Takeover At Partners Coffee In Brooklyn",
+          "source": "Sprudge",
+          "sourceUrl": "https://sprudge.com/a-global-barista-takeover-at-partners-coffee-in-brooklyn-1798442.html",
+          "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. The Barista Bar takeover takes place Wednesday, December 23rd at Partners Coffee's Bedford cafe in Brooklyn.",
+          "image": "https://sprudge.com/wp-content/uploads/2026/12/partners-coffee-takeover.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-18T13:00:34+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-5",
+          "title": "Sustainability 2026 Issue",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/ctmagazine/2026.10",
+          "summary": "﻿ The post Sustainability 2026 Issue appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/October-26-Cover-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-17T00:42:51+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-6",
+          "title": "Researchers Optimize Coffee Aroma Extraction from Spent Grounds Using Rice Bran Oil and Subcritical Water",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/top-news/12-2026/111589/",
+          "summary": "Researchers found that combining rice bran oil with subcritical water extraction can effectively separate coffee aromas and phenolic compounds from spent coffee grounds, optimizing extraction conditions. The post Researchers Optimize Coffee Aroma Extraction from Spent Grounds Usi",
+          "image": "https://coffeetalk.com/wp-content/uploads/utsman-media-tyVcPQfncrg-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-16T21:47:36+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "origin-1",
+          "title": "Arabica coffee futures rally 5.4% as technical factors and Brazilian weather drive gains, London rises only marginally",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/arabica-coffee-futures-rally-5-4-as-technical-factors-and-brazilian-weather-forecasts-drive-gains-london-rises-marginally/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/06/coffee-3392168_640.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T23:59:09+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Sigep World 2027: Pastry, chocolate and coffee amid luxury hospitality and the culture of cacao",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/sigep-world-2027-pastry-chocolate-and-coffee-amid-luxury-hospitality-and-the-culture-of-cacao/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T23:57:39+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-24T04-10-02",
       "scannedAt": "2026-12-24T04:10:02.437973+00:00",
       "items": [
