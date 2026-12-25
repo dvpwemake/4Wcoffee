@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-25T11-18-01",
+      "scannedAt": "2026-12-25T11:18:01.652722+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-standout-new-coffee-shops-in-the-rockies-plains-and-southwest/",
+          "summary": "Expansion was the name of the game for a number of established independent specialty coffee purveyors in the Plains, Rockies and Southwestern United States this year. While every new location...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/New-Coffee-Shops-Rockies-Soutwest-620x400.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-23T13:41:40+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "2026 in Review: 10 Standout New Coffee Shops in the Northeast",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-northeast/",
+          "summary": "Two of the more intriguing coffee shop concepts we encountered in New York City this year came from operators with vastly different definitions of growth. In Brooklyn, Field Study Coffee...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-Year-In-Review-Coffee-Shops-Northeast-620x400.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-22T13:07:18+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "‘Back to Starbucks’ Plan is Gaining Momentum According to CEO Niccol",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111586/",
+          "summary": "Starbucks CEO Brian Niccol reports positive signs from his \"Back to Starbucks\" strategy, focusing on operational efficiency and customer experience amid rising stock performance. The post ‘Back to Starbucks’ Plan is Gaining Momentum According to CEO Niccol appeared first on Coffe",
+          "image": "https://coffeetalk.com/wp-content/uploads/tr-ng-tuy-t-ly-KHi-p6dHwI-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-16T21:30:50+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "South Korea’s Top Low-Cost Coffee Brand Mega MGC Coffee Opens Inaugural North American Store in Manhattan",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111584/",
+          "summary": "Mega MGC Coffee, South Korea's top low-cost brand, opens its first North American store in Manhattan, introducing unique Korean-style coffee offerings. The post South Korea’s Top Low-Cost Coffee Brand Mega MGC Coffee Opens Inaugural North American Store in Manhattan appeared firs",
+          "image": "https://coffeetalk.com/wp-content/uploads/megacoffee-1.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-16T21:27:01+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-5",
+          "title": "Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/",
+          "summary": "Grief, climate stress, and labor shortages push two growers to trade yield targets for stability, tending the land and the people who work it as one inheritance. The post Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates appea",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-1024x637.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-16T13:05:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-6",
+          "title": "Don’t Let the January Sales Slump Get You Down",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/dont-let-the-january-sales-slump-get-you-down/",
+          "summary": "Every year there is a rush of online conversation among coffee operators asking if anyone else is experiencing a sales slump. Yes, the answer is almost always yes. The post Don’t Let the January Sales Slump Get You Down appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/clay-leconey-KDsgJ7IGZy8-unsplash.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-16T12:44:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "origin-1",
+          "title": "Coffee King announces major India expansion alongside strategic investment in Welsh coffee manufacturing",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/coffee-king-announces-major-india-expansion-alongside-strategic-investment-in-welsh-coffee-manufacturing/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-24T10:29:45+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Sigep World 2027: Pastry, chocolate and coffee amid luxury hospitality and the culture of cacao",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/sigep-world-2027-pastry-chocolate-and-coffee-amid-luxury-hospitality-and-the-culture-of-cacao/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-24T10:29:45+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "editorial_2026-12-21",
       "scannedAt": "2026-12-25T07:55:45.402Z",
       "kind": "editorial_archive",
