@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-21",
+      "scannedAt": "2026-12-25T07:55:45.402Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-21",
+          "rank": 0,
+          "title": "Margins, Matter, and the Next Form",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Scaling tests coffee beyond the café",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/WAC2026_AeroPress_Brewing_On-Stage_Crowd-Behind_Credit-Mavick-Media-620x414.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-21.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-21"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-25T03-55-30",
       "scannedAt": "2026-12-25T03:55:30.279270+00:00",
       "items": [
