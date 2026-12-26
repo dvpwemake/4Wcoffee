@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-24",
+      "scannedAt": "2026-12-26T20:57:29.766Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-24",
+          "rank": 0,
+          "title": "Tighter Bars, Higher Stakes: Coffee’s Shift Into 2027",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Design, compliance, and craft converge across cafes and origins.",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-new-espresso-brewing-620x400.png",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-24.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-24"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-26T17-11-40",
       "scannedAt": "2026-12-26T17:11:40.129986+00:00",
       "items": [
