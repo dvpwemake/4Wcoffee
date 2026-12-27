@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-27T10:53:38.119728+00:00",
+  "scannedAt": "2026-12-27T17:40:57.794145+00:00",
   "categories": {
     "industry": "Coffee Industry News & Trade Journals",
     "science": "Coffee Science & Technical",
@@ -8,76 +8,64 @@
   },
   "items": [
     {
-      "title": "2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest",
+      "title": "Four Perspectives on Italy’s Evolving Coffee Culture",
       "source": "Daily Coffee News",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-standout-new-coffee-shops-in-the-rockies-plains-and-southwest/",
-      "summary": "Expansion was the name of the game for a number of established independent specialty coffee purveyors in the Plains, Rockies and Southwestern United States this year. While every new location...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/New-Coffee-Shops-Rockies-Soutwest-620x400.png",
-      "publishedAt": "2026-12-23T13:41:40+00:00",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/15/four-perspectives-on-italys-evolving-coffee-culture/",
+      "summary": "What does the rise of specialty coffee mean in a country where espresso is deeply embedded in the rhythms of everyday life? In Italy, where the art of blending and...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Italian-specialty-coffee-culture-620x400.png",
+      "publishedAt": "2026-12-15T14:27:35+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-1",
       "rank": 1
     },
     {
-      "title": "2026 in Review: 10 Standout New Coffee Shops in the Northeast",
+      "title": "Saint Drogo’s Coffee & Bake House Finds Its Second Calling",
       "source": "Daily Coffee News",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-northeast/",
-      "summary": "Two of the more intriguing coffee shop concepts we encountered in New York City this year came from operators with vastly different definitions of growth. In Brooklyn, Field Study Coffee...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-Year-In-Review-Coffee-Shops-Northeast-620x400.png",
-      "publishedAt": "2026-12-22T13:07:18+00:00",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/15/saint-drogos-coffee-bake-house-finds-its-second-calling/",
+      "summary": "With much rejoicing, Saint Drogo’s Coffee & Bake House has spread to a second location in New York’s North Country, breathing new life into another historic upstate building with laminated...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Saint-Drogos-Coffee-Dalla-Corte-Zero-620x465.jpeg",
+      "publishedAt": "2026-12-15T14:05:53+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-2",
       "rank": 2
     },
     {
-      "title": "EUDR Implementation is Finally Almost Here and Compliance Could Raise Costs and Reshape European Coffee Supply Chains",
-      "source": "Coffee Talk",
-      "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/12-2026/111582/",
-      "summary": "Europe's food industry braces for the EU Deforestation Regulation deadline on December 30, 2026, raising concerns over compliance costs and potential price hikes. The post EUDR Implementation is Finally Almost Here and Compliance Could Raise Costs and Reshape European Coffee Supp",
-      "image": "https://coffeetalk.com/wp-content/uploads/caelen-cockrum-7QScg8wbu74-unsplash.jpg",
-      "publishedAt": "2026-12-16T21:22:06+00:00",
+      "title": "Can Robots Make Great Specialty Coffee?",
+      "source": "Fresh Cup",
+      "sourceUrl": "https://freshcup.com/can-robots-make-great-specialty-coffee/",
+      "summary": "Robotic baristas promise consistent drinks and round-the-clock service. Coffee professionals say machines still miss taste, judgment, and human connection. The post Can Robots Make Great Specialty Coffee? appeared first on Fresh Cup .",
+      "image": "https://freshcup.com/wp-content/uploads/2026/12/Caffeo-1-scaled.jpg",
+      "publishedAt": "2026-12-09T13:05:00+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-3",
       "rank": 3
     },
     {
-      "title": "Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates",
-      "source": "Fresh Cup",
-      "sourceUrl": "https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/",
-      "summary": "Grief, climate stress, and labor shortages push two growers to trade yield targets for stability, tending the land and the people who work it as one inheritance. The post Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates appea",
-      "image": "https://freshcup.com/wp-content/uploads/2026/12/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-1024x637.png",
-      "publishedAt": "2026-12-16T13:05:00+00:00",
+      "title": "New Study Finds That Climate Change Will Make Coffee Taste Worse",
+      "source": "Sprudge",
+      "sourceUrl": "https://sprudge.com/new-study-finds-that-climate-change-will-make-coffee-taste-worse-1727060.html",
+      "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Climate change won't just affect where coffee is grown but how it will taste.",
+      "image": "https://sprudge.com/wp-content/uploads/2017/03/FLAVORWHEEL-ANIMATION.gif",
+      "publishedAt": "2026-12-09T13:00:31+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-4",
       "rank": 4
     },
     {
-      "title": "Don’t Let the January Sales Slump Get You Down",
+      "title": "I Swore I Wouldn’t Make a Signature Drink. Now I Can’t Imagine My Menu Without One.",
       "source": "Fresh Cup",
-      "sourceUrl": "https://freshcup.com/dont-let-the-january-sales-slump-get-you-down/",
-      "summary": "Every year there is a rush of online conversation among coffee operators asking if anyone else is experiencing a sales slump. Yes, the answer is almost always yes. The post Don’t Let the January Sales Slump Get You Down appeared first on Fresh Cup .",
-      "image": "https://freshcup.com/wp-content/uploads/2026/12/clay-leconey-KDsgJ7IGZy8-unsplash.jpg",
-      "publishedAt": "2026-12-16T12:44:00+00:00",
+      "sourceUrl": "https://freshcup.com/i-swore-i-wouldnt-make-a-signature-drink-now-i-cant-imagine-my-menu-without-one/",
+      "summary": "Great coffee isn’t enough to stand out. Signature drinks that can tell a story and work for your operation give customers a reason to return. The post I Swore I Wouldn’t Make a Signature Drink. Now I Can’t Imagine My Menu Without One. appeared first on Fresh Cup .",
+      "image": "https://freshcup.com/wp-content/uploads/2026/12/Featured-Image-7-1024x637.png",
+      "publishedAt": "2026-12-09T12:44:00+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-5",
       "rank": 5
-    },
-    {
-      "title": "OXO Rapid Brewer Hot – Cold Coffee Maker",
-      "source": "CoffeeGeek",
-      "sourceUrl": "https://coffeegeek.com/reviews/snapshot/oxo-rapid-brewer-hot-cold-coffee-maker-review/",
-      "summary": "Is the OXO Rapid Brewer worth $45? Our off the shelf review covers cold brew, hot concentrate, cleanup and how it compares to the Aeropress. The post OXO Rapid Brewer Hot – Cold Coffee Maker appeared first on CoffeeGeek .",
-      "image": "https://coffeegeek.com/wp-content/uploads/2026/12/Rapid-Brewer-Hero-Alt-1-800x533.jpg",
-      "publishedAt": "2026-12-26T23:30:00+00:00",
-      "category": "reviews",
-      "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
-      "id": "reviews-1",
-      "rank": 6
     },
     {
       "title": "Arabica coffee futures rally 5.4% as technical factors and Brazilian weather drive gains, London rises only marginally",
@@ -89,7 +77,7 @@
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-1",
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "ECF publishes updated EUDR Due Diligence Guidance for the coffee sector",
@@ -101,66 +89,66 @@
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-2",
-      "rank": 8
+      "rank": 7
     }
   ],
   "byCategory": {
     "industry": [
       {
-        "title": "2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest",
+        "title": "Four Perspectives on Italy’s Evolving Coffee Culture",
         "source": "Daily Coffee News",
-        "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-standout-new-coffee-shops-in-the-rockies-plains-and-southwest/",
-        "summary": "Expansion was the name of the game for a number of established independent specialty coffee purveyors in the Plains, Rockies and Southwestern United States this year. While every new location...",
-        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/New-Coffee-Shops-Rockies-Soutwest-620x400.png",
-        "publishedAt": "2026-12-23T13:41:40+00:00",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/15/four-perspectives-on-italys-evolving-coffee-culture/",
+        "summary": "What does the rise of specialty coffee mean in a country where espresso is deeply embedded in the rhythms of everyday life? In Italy, where the art of blending and...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Italian-specialty-coffee-culture-620x400.png",
+        "publishedAt": "2026-12-15T14:27:35+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-1",
         "rank": 1
       },
       {
-        "title": "2026 in Review: 10 Standout New Coffee Shops in the Northeast",
+        "title": "Saint Drogo’s Coffee & Bake House Finds Its Second Calling",
         "source": "Daily Coffee News",
-        "sourceUrl": "https://dailycoffeenews.com/2026/12/22/2026-in-review-10-standout-new-coffee-shops-in-the-northeast/",
-        "summary": "Two of the more intriguing coffee shop concepts we encountered in New York City this year came from operators with vastly different definitions of growth. In Brooklyn, Field Study Coffee...",
-        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/2026-Year-In-Review-Coffee-Shops-Northeast-620x400.png",
-        "publishedAt": "2026-12-22T13:07:18+00:00",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/15/saint-drogos-coffee-bake-house-finds-its-second-calling/",
+        "summary": "With much rejoicing, Saint Drogo’s Coffee & Bake House has spread to a second location in New York’s North Country, breathing new life into another historic upstate building with laminated...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Saint-Drogos-Coffee-Dalla-Corte-Zero-620x465.jpeg",
+        "publishedAt": "2026-12-15T14:05:53+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-2",
         "rank": 2
       },
       {
-        "title": "EUDR Implementation is Finally Almost Here and Compliance Could Raise Costs and Reshape European Coffee Supply Chains",
-        "source": "Coffee Talk",
-        "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/12-2026/111582/",
-        "summary": "Europe's food industry braces for the EU Deforestation Regulation deadline on December 30, 2026, raising concerns over compliance costs and potential price hikes. The post EUDR Implementation is Finally Almost Here and Compliance Could Raise Costs and Reshape European Coffee Supp",
-        "image": "https://coffeetalk.com/wp-content/uploads/caelen-cockrum-7QScg8wbu74-unsplash.jpg",
-        "publishedAt": "2026-12-16T21:22:06+00:00",
+        "title": "Can Robots Make Great Specialty Coffee?",
+        "source": "Fresh Cup",
+        "sourceUrl": "https://freshcup.com/can-robots-make-great-specialty-coffee/",
+        "summary": "Robotic baristas promise consistent drinks and round-the-clock service. Coffee professionals say machines still miss taste, judgment, and human connection. The post Can Robots Make Great Specialty Coffee? appeared first on Fresh Cup .",
+        "image": "https://freshcup.com/wp-content/uploads/2026/12/Caffeo-1-scaled.jpg",
+        "publishedAt": "2026-12-09T13:05:00+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-3",
         "rank": 3
       },
       {
-        "title": "Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates",
-        "source": "Fresh Cup",
-        "sourceUrl": "https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/",
-        "summary": "Grief, climate stress, and labor shortages push two growers to trade yield targets for stability, tending the land and the people who work it as one inheritance. The post Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates appea",
-        "image": "https://freshcup.com/wp-content/uploads/2026/12/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-1024x637.png",
-        "publishedAt": "2026-12-16T13:05:00+00:00",
+        "title": "New Study Finds That Climate Change Will Make Coffee Taste Worse",
+        "source": "Sprudge",
+        "sourceUrl": "https://sprudge.com/new-study-finds-that-climate-change-will-make-coffee-taste-worse-1727060.html",
+        "summary": "This article is from the coffee website Sprudge at http://sprudge.com . This is the RSS feed version. Climate change won't just affect where coffee is grown but how it will taste.",
+        "image": "https://sprudge.com/wp-content/uploads/2017/03/FLAVORWHEEL-ANIMATION.gif",
+        "publishedAt": "2026-12-09T13:00:31+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-4",
         "rank": 4
       },
       {
-        "title": "Don’t Let the January Sales Slump Get You Down",
+        "title": "I Swore I Wouldn’t Make a Signature Drink. Now I Can’t Imagine My Menu Without One.",
         "source": "Fresh Cup",
-        "sourceUrl": "https://freshcup.com/dont-let-the-january-sales-slump-get-you-down/",
-        "summary": "Every year there is a rush of online conversation among coffee operators asking if anyone else is experiencing a sales slump. Yes, the answer is almost always yes. The post Don’t Let the January Sales Slump Get You Down appeared first on Fresh Cup .",
-        "image": "https://freshcup.com/wp-content/uploads/2026/12/clay-leconey-KDsgJ7IGZy8-unsplash.jpg",
-        "publishedAt": "2026-12-16T12:44:00+00:00",
+        "sourceUrl": "https://freshcup.com/i-swore-i-wouldnt-make-a-signature-drink-now-i-cant-imagine-my-menu-without-one/",
+        "summary": "Great coffee isn’t enough to stand out. Signature drinks that can tell a story and work for your operation give customers a reason to return. The post I Swore I Wouldn’t Make a Signature Drink. Now I Can’t Imagine My Menu Without One. appeared first on Fresh Cup .",
+        "image": "https://freshcup.com/wp-content/uploads/2026/12/Featured-Image-7-1024x637.png",
+        "publishedAt": "2026-12-09T12:44:00+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-5",
@@ -168,20 +156,7 @@
       }
     ],
     "science": [],
-    "reviews": [
-      {
-        "title": "OXO Rapid Brewer Hot – Cold Coffee Maker",
-        "source": "CoffeeGeek",
-        "sourceUrl": "https://coffeegeek.com/reviews/snapshot/oxo-rapid-brewer-hot-cold-coffee-maker-review/",
-        "summary": "Is the OXO Rapid Brewer worth $45? Our off the shelf review covers cold brew, hot concentrate, cleanup and how it compares to the Aeropress. The post OXO Rapid Brewer Hot – Cold Coffee Maker appeared first on CoffeeGeek .",
-        "image": "https://coffeegeek.com/wp-content/uploads/2026/12/Rapid-Brewer-Hero-Alt-1-800x533.jpg",
-        "publishedAt": "2026-12-26T23:30:00+00:00",
-        "category": "reviews",
-        "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
-        "id": "reviews-1",
-        "rank": 6
-      }
-    ],
+    "reviews": [],
     "origin": [
       {
         "title": "Arabica coffee futures rally 5.4% as technical factors and Brazilian weather drive gains, London rises only marginally",
@@ -193,7 +168,7 @@
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-1",
-        "rank": 7
+        "rank": 6
       },
       {
         "title": "ECF publishes updated EUDR Due Diligence Guidance for the coffee sector",
@@ -205,7 +180,7 @@
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-2",
-        "rank": 8
+        "rank": 7
       }
     ]
   },
@@ -287,7 +262,7 @@
     {
       "ok": true,
       "source": "Perfect Daily Grind",
-      "n": 30,
+      "n": 0,
       "url": "https://perfectdailygrind.com/feed"
     },
     {
@@ -317,13 +292,13 @@
     {
       "ok": true,
       "source": "Coffee Talk",
-      "n": 30,
+      "n": 0,
       "url": "https://www.coffeetalk.com/feed/"
     },
     {
       "ok": true,
       "source": "Barista Hustle",
-      "n": 30,
+      "n": 0,
       "url": "https://www.baristahustle.com/feed/"
     },
     {
@@ -456,7 +431,7 @@
     {
       "ok": true,
       "source": "Perfect Daily Grind Origins",
-      "n": 30,
+      "n": 0,
       "url": "https://perfectdailygrind.com/category/origins/feed/"
     },
     {
@@ -482,14 +457,14 @@
     {
       "ok": true,
       "source": "Comunicaffe",
-      "n": 81,
+      "n": 82,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "Fairtrade",
-      "n": 6,
+      "n": 8,
       "url": "google-news",
       "via": "google-news"
     },
