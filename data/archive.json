@@ -1,6 +1,26 @@
 {
   "batches": [
     {
+      "batchId": "editorial_2026-12-26",
+      "scannedAt": "2026-12-27T20:33:08.368Z",
+      "kind": "editorial_archive",
+      "items": [
+        {
+          "id": "editorial_2026-12-26",
+          "rank": 0,
+          "title": "Rooted Through the Reckoning",
+          "category": "editorial",
+          "categoryLabel": "Editorial",
+          "summary": "Scale, compliance, and care test specialty coffee's next chapter.",
+          "image": "https://coffeetalk.com/wp-content/uploads/robert-gunnarsson-qMe1LI34pQ8-unsplash-1-scaled.jpg",
+          "source": "Fourth Wave Coffee · Editorial",
+          "sourceUrl": "https://fourthwavecoffee.org/e/2026-12-26.html",
+          "isEditorialArchive": true,
+          "publishDate": "2026-12-26"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-27T17-40-57",
       "scannedAt": "2026-12-27T17:40:57.794145+00:00",
       "items": [
