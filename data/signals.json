@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-29T19:26:48.327808+00:00",
+  "scannedAt": "2026-12-30T01:03:07.891854+00:00",
   "categories": {
     "industry": "Coffee Industry News & Trade Journals",
     "science": "Coffee Science & Technical",
@@ -8,64 +8,40 @@
   },
   "items": [
     {
-      "title": "2026 in Review: Coffee Accessories Go Beyond the Brew",
+      "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
       "source": "Daily Coffee News",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-coffee-accessories-go-beyond-the-brew/",
-      "summary": "Some of the year’s most interesting innovations in coffee equipment had little to do with brewing itself. From preparing water and coffee grounds to analyzing and manipulating the finished beverage,...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/new-coffee-accessories-620x400.png",
-      "publishedAt": "2026-12-29T13:51:52+00:00",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-new-rules-old-problems-in-green-coffee/",
+      "summary": "No single issue loomed larger over the global green coffee trade in 2026 than the European Union Deforestation Regulation (EUDR). Following years of debate, lobbying, delays and considerable investment in...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/year-in-review-coffee-620x400.png",
+      "publishedAt": "2026-12-29T13:48:45+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-1",
       "rank": 1
     },
     {
-      "title": "2026 in Review: Home Coffee Equipment Adds Complexity and Automation",
+      "title": "2026 in Review: The Art of the Coffee Space",
       "source": "Daily Coffee News",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-home-coffee-equipment-adds-complexity-and-automation/",
-      "summary": "For home coffee practitioners, 2026 was a year in which the makers of brewing and roasting equipment explored some of the finer details. From subtle adjustments to roast profiles to...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/new-home-coffee-brewers-1-620x400.png",
-      "publishedAt": "2026-12-29T13:51:17+00:00",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/28/2026-in-review-the-art-of-the-coffee-space/",
+      "summary": "One of the joys of editing our ongoing Design Details series is discovering how differently coffee professionals and architects might describe the very same room. For coffee people, it might...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Design-Details-YIR-620x400.png",
+      "publishedAt": "2026-12-28T13:29:40+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-2",
       "rank": 2
     },
     {
-      "title": "The EU’s Deforestation Law Takes Effect Tomorrow. Is Coffee Ready?",
-      "source": "Fresh Cup",
-      "sourceUrl": "https://freshcup.com/the-eus-deforestation-law-takes-effect-tomorrow-is-coffee-ready/",
-      "summary": "The EU’s deforestation regulation requires importers to prove their coffee hasn’t contributed to deforestation. Exporters are ready, but many suppliers are not. The post The EU’s Deforestation Law Takes Effect Tomorrow. Is Coffee Ready? appeared first on Fresh Cup .",
-      "image": "https://freshcup.com/wp-content/uploads/2026/12/CNC-Breakout_-The-EUs-Deforestation-Law-Takes-Effect-Tomorrow-_-Dec-29-1024x637.png",
-      "publishedAt": "2026-12-29T13:02:00+00:00",
+      "title": "EUDR Implementation is Finally Almost Here and Compliance Could Raise Costs and Reshape European Coffee Supply Chains",
+      "source": "Coffee Talk",
+      "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/12-2026/111582/",
+      "summary": "Europe's food industry braces for the EU Deforestation Regulation deadline on December 30, 2026, raising concerns over compliance costs and potential price hikes. The post EUDR Implementation is Finally Almost Here and Compliance Could Raise Costs and Reshape European Coffee Supp",
+      "image": "https://coffeetalk.com/wp-content/uploads/caelen-cockrum-7QScg8wbu74-unsplash.jpg",
+      "publishedAt": "2026-12-16T21:22:06+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-3",
       "rank": 3
-    },
-    {
-      "title": "Brazil’s Green Coffee Exports Rise 24% in November as US Demand Rebounds",
-      "source": "Coffee Talk",
-      "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/12-2026/111538/",
-      "summary": "Brazil's coffee exports surged 24% in November, driven by a 142% increase in U.S. purchases, according to lobby group Cecafe. The post Brazil’s Green Coffee Exports Rise 24% in November as US Demand Rebounds appeared first on CoffeeTalk .",
-      "image": "https://coffeetalk.com/wp-content/uploads/kelsen-fernandes-M5EnPWrSbj0-unsplash-scaled.jpg",
-      "publishedAt": "2026-12-10T20:36:47+00:00",
-      "category": "industry",
-      "categoryLabel": "Coffee Industry News & Trade Journals",
-      "id": "industry-4",
-      "rank": 4
-    },
-    {
-      "title": "Blue Bottle Coffee Faces Union-Busting Allegations Over Bustling Cafe Closure",
-      "source": "Coffee Talk",
-      "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111526/",
-      "summary": "Blue Bottle Coffee faces allegations of union-busting as it plans to close a busy Berkeley cafe, leaving baristas concerned about job losses and retaliation. The post Blue Bottle Coffee Faces Union-Busting Allegations Over Bustling Cafe Closure appeared first on CoffeeTalk .",
-      "image": "https://coffeetalk.com/wp-content/uploads/clay-banks-h4elZPxUXLU-unsplash.jpg",
-      "publishedAt": "2026-12-09T21:48:36+00:00",
-      "category": "industry",
-      "categoryLabel": "Coffee Industry News & Trade Journals",
-      "id": "industry-5",
-      "rank": 5
     },
     {
       "title": "From espresso to specialty: coffee and home (re)making in a transnational Chinese hometown",
@@ -77,7 +53,19 @@
       "category": "science",
       "categoryLabel": "Coffee Science & Technical",
       "id": "science-1",
-      "rank": 6
+      "rank": 4
+    },
+    {
+      "title": "OXO Rapid Brewer Hot – Cold Coffee Maker",
+      "source": "CoffeeGeek",
+      "sourceUrl": "https://coffeegeek.com/reviews/snapshot/oxo-rapid-brewer-hot-cold-coffee-maker-review/",
+      "summary": "Is the OXO Rapid Brewer worth $45? Our off the shelf review covers cold brew, hot concentrate, cleanup and how it compares to the Aeropress. The post OXO Rapid Brewer Hot – Cold Coffee Maker appeared first on CoffeeGeek .",
+      "image": "https://coffeegeek.com/wp-content/uploads/2026/12/Rapid-Brewer-Hero-Alt-1-800x533.jpg",
+      "publishedAt": "2026-12-26T23:30:00+00:00",
+      "category": "reviews",
+      "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+      "id": "reviews-1",
+      "rank": 5
     },
     {
       "title": "Kunshan in China’s Jiangsu province is a paradise for coffee lovers",
@@ -89,7 +77,7 @@
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-1",
-      "rank": 7
+      "rank": 6
     },
     {
       "title": "Rethinking the Hot Coffee Case: Restaurant experts say it’s about more than the temperature",
@@ -101,70 +89,58 @@
       "category": "origin",
       "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
       "id": "origin-2",
+      "rank": 7
+    },
+    {
+      "title": "Chou Tan Yun",
+      "source": "Not a Barista",
+      "sourceUrl": "https://notabarista.org/chou-tan-yun-keep-coffee-roastery/",
+      "summary": "For some of us, a neighborhood coffee shop is the one around the corner, close enough to walk to before we’re fully awake. For others, it’s the one we still cross town to visit, years after we’ve moved away. For Denny (Chou Tan Yun), who runs KEEP Coffee Roastery with her husband",
+      "image": "https://notabarista.b-cdn.net/wp-content/uploads/2026/12/Denny-keep-coffee-roastery-1024x576.jpg",
+      "publishedAt": "2026-12-28T10:58:12+00:00",
+      "category": "origin",
+      "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+      "id": "origin-3",
       "rank": 8
     }
   ],
   "byCategory": {
     "industry": [
       {
-        "title": "2026 in Review: Coffee Accessories Go Beyond the Brew",
+        "title": "2026 in Review: New Rules, Old Problems in Green Coffee",
         "source": "Daily Coffee News",
-        "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-coffee-accessories-go-beyond-the-brew/",
-        "summary": "Some of the year’s most interesting innovations in coffee equipment had little to do with brewing itself. From preparing water and coffee grounds to analyzing and manipulating the finished beverage,...",
-        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/new-coffee-accessories-620x400.png",
-        "publishedAt": "2026-12-29T13:51:52+00:00",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-new-rules-old-problems-in-green-coffee/",
+        "summary": "No single issue loomed larger over the global green coffee trade in 2026 than the European Union Deforestation Regulation (EUDR). Following years of debate, lobbying, delays and considerable investment in...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/year-in-review-coffee-620x400.png",
+        "publishedAt": "2026-12-29T13:48:45+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-1",
         "rank": 1
       },
       {
-        "title": "2026 in Review: Home Coffee Equipment Adds Complexity and Automation",
+        "title": "2026 in Review: The Art of the Coffee Space",
         "source": "Daily Coffee News",
-        "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-home-coffee-equipment-adds-complexity-and-automation/",
-        "summary": "For home coffee practitioners, 2026 was a year in which the makers of brewing and roasting equipment explored some of the finer details. From subtle adjustments to roast profiles to...",
-        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/new-home-coffee-brewers-1-620x400.png",
-        "publishedAt": "2026-12-29T13:51:17+00:00",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/28/2026-in-review-the-art-of-the-coffee-space/",
+        "summary": "One of the joys of editing our ongoing Design Details series is discovering how differently coffee professionals and architects might describe the very same room. For coffee people, it might...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Design-Details-YIR-620x400.png",
+        "publishedAt": "2026-12-28T13:29:40+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-2",
         "rank": 2
       },
       {
-        "title": "The EU’s Deforestation Law Takes Effect Tomorrow. Is Coffee Ready?",
-        "source": "Fresh Cup",
-        "sourceUrl": "https://freshcup.com/the-eus-deforestation-law-takes-effect-tomorrow-is-coffee-ready/",
-        "summary": "The EU’s deforestation regulation requires importers to prove their coffee hasn’t contributed to deforestation. Exporters are ready, but many suppliers are not. The post The EU’s Deforestation Law Takes Effect Tomorrow. Is Coffee Ready? appeared first on Fresh Cup .",
-        "image": "https://freshcup.com/wp-content/uploads/2026/12/CNC-Breakout_-The-EUs-Deforestation-Law-Takes-Effect-Tomorrow-_-Dec-29-1024x637.png",
-        "publishedAt": "2026-12-29T13:02:00+00:00",
+        "title": "EUDR Implementation is Finally Almost Here and Compliance Could Raise Costs and Reshape European Coffee Supply Chains",
+        "source": "Coffee Talk",
+        "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/12-2026/111582/",
+        "summary": "Europe's food industry braces for the EU Deforestation Regulation deadline on December 30, 2026, raising concerns over compliance costs and potential price hikes. The post EUDR Implementation is Finally Almost Here and Compliance Could Raise Costs and Reshape European Coffee Supp",
+        "image": "https://coffeetalk.com/wp-content/uploads/caelen-cockrum-7QScg8wbu74-unsplash.jpg",
+        "publishedAt": "2026-12-16T21:22:06+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-3",
         "rank": 3
-      },
-      {
-        "title": "Brazil’s Green Coffee Exports Rise 24% in November as US Demand Rebounds",
-        "source": "Coffee Talk",
-        "sourceUrl": "https://coffeetalk.com/daily-dose/from-origin/12-2026/111538/",
-        "summary": "Brazil's coffee exports surged 24% in November, driven by a 142% increase in U.S. purchases, according to lobby group Cecafe. The post Brazil’s Green Coffee Exports Rise 24% in November as US Demand Rebounds appeared first on CoffeeTalk .",
-        "image": "https://coffeetalk.com/wp-content/uploads/kelsen-fernandes-M5EnPWrSbj0-unsplash-scaled.jpg",
-        "publishedAt": "2026-12-10T20:36:47+00:00",
-        "category": "industry",
-        "categoryLabel": "Coffee Industry News & Trade Journals",
-        "id": "industry-4",
-        "rank": 4
-      },
-      {
-        "title": "Blue Bottle Coffee Faces Union-Busting Allegations Over Bustling Cafe Closure",
-        "source": "Coffee Talk",
-        "sourceUrl": "https://coffeetalk.com/daily-dose/for-roasters-retailers/12-2026/111526/",
-        "summary": "Blue Bottle Coffee faces allegations of union-busting as it plans to close a busy Berkeley cafe, leaving baristas concerned about job losses and retaliation. The post Blue Bottle Coffee Faces Union-Busting Allegations Over Bustling Cafe Closure appeared first on CoffeeTalk .",
-        "image": "https://coffeetalk.com/wp-content/uploads/clay-banks-h4elZPxUXLU-unsplash.jpg",
-        "publishedAt": "2026-12-09T21:48:36+00:00",
-        "category": "industry",
-        "categoryLabel": "Coffee Industry News & Trade Journals",
-        "id": "industry-5",
-        "rank": 5
       }
     ],
     "science": [
@@ -178,10 +154,23 @@
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
         "id": "science-1",
-        "rank": 6
+        "rank": 4
       }
     ],
-    "reviews": [],
+    "reviews": [
+      {
+        "title": "OXO Rapid Brewer Hot – Cold Coffee Maker",
+        "source": "CoffeeGeek",
+        "sourceUrl": "https://coffeegeek.com/reviews/snapshot/oxo-rapid-brewer-hot-cold-coffee-maker-review/",
+        "summary": "Is the OXO Rapid Brewer worth $45? Our off the shelf review covers cold brew, hot concentrate, cleanup and how it compares to the Aeropress. The post OXO Rapid Brewer Hot – Cold Coffee Maker appeared first on CoffeeGeek .",
+        "image": "https://coffeegeek.com/wp-content/uploads/2026/12/Rapid-Brewer-Hero-Alt-1-800x533.jpg",
+        "publishedAt": "2026-12-26T23:30:00+00:00",
+        "category": "reviews",
+        "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities",
+        "id": "reviews-1",
+        "rank": 5
+      }
+    ],
     "origin": [
       {
         "title": "Kunshan in China’s Jiangsu province is a paradise for coffee lovers",
@@ -193,7 +182,7 @@
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-1",
-        "rank": 7
+        "rank": 6
       },
       {
         "title": "Rethinking the Hot Coffee Case: Restaurant experts say it’s about more than the temperature",
@@ -205,6 +194,18 @@
         "category": "origin",
         "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
         "id": "origin-2",
+        "rank": 7
+      },
+      {
+        "title": "Chou Tan Yun",
+        "source": "Not a Barista",
+        "sourceUrl": "https://notabarista.org/chou-tan-yun-keep-coffee-roastery/",
+        "summary": "For some of us, a neighborhood coffee shop is the one around the corner, close enough to walk to before we’re fully awake. For others, it’s the one we still cross town to visit, years after we’ve moved away. For Denny (Chou Tan Yun), who runs KEEP Coffee Roastery with her husband",
+        "image": "https://notabarista.b-cdn.net/wp-content/uploads/2026/12/Denny-keep-coffee-roastery-1024x576.jpg",
+        "publishedAt": "2026-12-28T10:58:12+00:00",
+        "category": "origin",
+        "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+        "id": "origin-3",
         "rank": 8
       }
     ]
@@ -353,14 +354,14 @@
     {
       "ok": true,
       "source": "Nature",
-      "n": 40,
+      "n": 42,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "News-Medical",
-      "n": 97,
+      "n": 91,
       "url": "google-news",
       "via": "google-news"
     },
@@ -482,7 +483,7 @@
     {
       "ok": true,
       "source": "Comunicaffe",
-      "n": 79,
+      "n": 77,
       "url": "google-news",
       "via": "google-news"
     },
@@ -503,7 +504,7 @@
     {
       "ok": true,
       "source": "Specialty Coffee Association",
-      "n": 0,
+      "n": 1,
       "url": "google-news",
       "via": "google-news"
     }
