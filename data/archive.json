@@ -1,6 +1,108 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-30T11-29-07",
+      "scannedAt": "2026-12-30T11:29:07.395673+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "2026 in Review: Coffee Accessories Go Beyond the Brew",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-coffee-accessories-go-beyond-the-brew/",
+          "summary": "Some of the year’s most interesting innovations in coffee equipment had little to do with brewing itself. From preparing water and coffee grounds to analyzing and manipulating the finished beverage,...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/new-coffee-accessories-620x400.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-29T13:51:52+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "2026 in Review: Home Coffee Equipment Adds Complexity and Automation",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-home-coffee-equipment-adds-complexity-and-automation/",
+          "summary": "For home coffee practitioners, 2026 was a year in which the makers of brewing and roasting equipment explored some of the finer details. From subtle adjustments to roast profiles to...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/new-home-coffee-brewers-1-620x400.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-29T13:51:17+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "The EU’s Deforestation Law Takes Effect Tomorrow. Is Coffee Ready?",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/the-eus-deforestation-law-takes-effect-tomorrow-is-coffee-ready/",
+          "summary": "The EU’s deforestation regulation requires importers to prove their coffee hasn’t contributed to deforestation. Exporters are ready, but many suppliers are not. The post The EU’s Deforestation Law Takes Effect Tomorrow. Is Coffee Ready? appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/CNC-Breakout_-The-EUs-Deforestation-Law-Takes-Effect-Tomorrow-_-Dec-29-1024x637.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-29T13:02:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "science-1",
+          "title": "From espresso to specialty: coffee and home (re)making in a transnational Chinese hometown",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1057/s41599-026-10041-w",
+          "summary": "",
+          "image": "https://media.springernature.com/full/springer-static/cover-hires/journal/41599",
+          "imageLocked": false,
+          "publishedAt": "2026-12-21T12:36:46+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "science-2",
+          "title": "Valorization of spent coffee grounds to produce highly pure mannobiose and mannotriose using combined physical and enzymatic treatments",
+          "source": "Nature",
+          "sourceUrl": "https://doi.org/10.1038/s41538-026-01255-y",
+          "summary": "",
+          "image": "https://media.springernature.com/full/springer-static/cover-hires/journal/41538",
+          "imageLocked": false,
+          "publishedAt": "2026-12-14T09:44:41+00:00",
+          "category": "science",
+          "categoryLabel": "Coffee Science & Technical"
+        },
+        {
+          "id": "reviews-1",
+          "title": "The Best Pour Over Setups at Every Budget",
+          "source": "Coffee Chronicler",
+          "sourceUrl": "https://coffeechronicler.com/pour-over-setups-at-every-budget/",
+          "summary": "What I'd buy if I started again today, from around $80 and up. The post The Best Pour Over Setups at Every Budget appeared first on The Coffee Chronicler .",
+          "image": "https://coffeechronicler.b-cdn.net/wp-content/uploads/2018/05/brewista-kettle-1.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-30T08:01:16+00:00",
+          "category": "reviews",
+          "categoryLabel": "Coffee Reviews, Gear & Enthusiast Communities"
+        },
+        {
+          "id": "origin-1",
+          "title": "Kunshan in China’s Jiangsu province is a paradise for coffee lovers",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/kunshan-in-chinas-jiangsu-province-is-a-paradise-for-coffee-lovers/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/jiangsu.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-29T13:05:47+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "Rethinking the Hot Coffee Case: Restaurant experts say it’s about more than the temperature",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/rethinking-the-hot-coffee-case-restaurant-experts-say-its-about-more-than-the-temperature/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Restaurant-experts.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-29T12:10:20+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-30T01-03-07",
       "scannedAt": "2026-12-30T01:03:07.891854+00:00",
       "items": [
