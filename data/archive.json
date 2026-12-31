@@ -1,6 +1,96 @@
 {
   "batches": [
     {
+      "batchId": "auto_2026-12-31T11-47-32",
+      "scannedAt": "2026-12-31T11:47:32.941194+00:00",
+      "items": [
+        {
+          "id": "industry-1",
+          "title": "Design Details: A Sea of Light at Demer Coffee Roasters in Busan",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/30/design-details-a-sea-of-light-at-demer-coffee-roasters-in-busan/",
+          "summary": "Welcome to Design Details, an ongoing editorial feature in Daily Coffee News focused on individual examples of coffee shop architecture, interior design, packaging design or branding. If you are a...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/Demer-Coffee-Shop-Busan-01-620x465.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-30T15:57:59+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-2",
+          "title": "Coffee Drinkers Show Differences in Gut Bacteria and Intestinal Movement",
+          "source": "Daily Coffee News",
+          "sourceUrl": "https://dailycoffeenews.com/2026/12/30/coffee-drinkers-show-differences-in-gut-bacteria-and-intestinal-movement/",
+          "summary": "People who regularly drink coffee may have a richer assortment of gut bacteria and measurable differences in how their intestines function, according to a new study involving 61 healthy adults...",
+          "image": "https://dailycoffeenews.com/wp-content/uploads/2026/11/pourover-coffee-1-620x439.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-30T14:54:45+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-3",
+          "title": "The Best of Fresh Cup 2026",
+          "source": "Fresh Cup",
+          "sourceUrl": "https://freshcup.com/the-best-of-fresh-cup-2026/",
+          "summary": "We published a lot of stories in 2026. These are the 10 we’re proudest of. The post The Best of Fresh Cup 2026 appeared first on Fresh Cup .",
+          "image": "https://freshcup.com/wp-content/uploads/2026/12/Best-of-Fresh-Cup.png",
+          "imageLocked": false,
+          "publishedAt": "2026-12-30T13:00:00+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-4",
+          "title": "The Singaporean Startup Developing Coffee Flavors from Food Waste Using Fermentation",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/for-roasters-retailers/the-singaporean-startup-developing-coffee-flavors-from-food-waste-using-fermentation/",
+          "summary": "Startup Prefer, founded by DJ Tan and Jake Berber, creates sustainable coffee and cocoa substitutes from food waste, addressing climate-related price volatility. The post The Singaporean Startup Developing Coffee Flavors from Food Waste Using Fermentation appeared first on Coffee",
+          "image": "https://coffeetalk.com/wp-content/uploads/prefer.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-17T21:33:39+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "industry-5",
+          "title": "Expanding Brazil’s Coffee Growing Regions Without Deforestation",
+          "source": "Coffee Talk",
+          "sourceUrl": "https://coffeetalk.com/from-origin/expanding-brazils-coffee-growing-regions-without-deforestation/",
+          "summary": "A study reveals that restoring degraded pasturelands in Minas Gerais could significantly boost coffee production without clearing new land. The post Expanding Brazil’s Coffee Growing Regions Without Deforestation appeared first on CoffeeTalk .",
+          "image": "https://coffeetalk.com/wp-content/uploads/2021/03/clint-mckoy-h28p96ICizo-unsplash-scaled.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-17T21:22:02+00:00",
+          "category": "industry",
+          "categoryLabel": "Coffee Industry News & Trade Journals"
+        },
+        {
+          "id": "origin-1",
+          "title": "The Espresso Lab brings its specialty coffee culture to Sharjah at Thara",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/the-espresso-lab-brings-its-specialty-coffee-culture-to-sharjah-at-thara/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-30T12:16:57+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        },
+        {
+          "id": "origin-2",
+          "title": "TikTok marketing agency Young With Solutions cuts coffee brand's cost per acquisition in half in 7 days",
+          "source": "Comunicaffe International",
+          "sourceUrl": "https://www.comunicaffe.com/tiktok-marketing-agency-young-with-solutions-cuts-coffee-brands-cost-per-acquisition-in-half-in-7-days/",
+          "summary": "",
+          "image": "https://www.comunicaffe.com/wp-content/uploads/2026/12/Young-with-Solutions.jpg",
+          "imageLocked": false,
+          "publishedAt": "2026-12-30T12:11:57+00:00",
+          "category": "origin",
+          "categoryLabel": "Coffee Origin, Sourcing & Global Culture"
+        }
+      ]
+    },
+    {
       "batchId": "auto_2026-12-31T00-46-56",
       "scannedAt": "2026-12-31T00:46:56.421051+00:00",
       "items": [
