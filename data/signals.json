@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2027-01-01T19:31:50.463071+00:00",
+  "scannedAt": "2027-01-02T01:02:18.705203+00:00",
   "categories": {
     "industry": "Coffee Industry News & Trade Journals",
     "science": "Coffee Science & Technical",
@@ -8,52 +8,64 @@
   },
   "items": [
     {
-      "title": "2026 Rewind: Our Top 10 Most-Read Articles of the Year",
-      "source": "Barista Magazine",
-      "sourceUrl": "https://www.baristamagazine.com/looking-back-on-our-top-stories-of-2026/",
-      "summary": "From travel to gear to people, it’s a countdown of our most-popular online articles from the past year. FROM STAFF REPORTS Much like coffee, the end of another year is always a little bittersweet—but with [...] The post 2026 Rewind: Our Top 10 Most-Read Articles of the Year appea",
-      "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/2026-year-in-review-featured-image-12.31.2026-1.jpeg",
-      "publishedAt": "2026-12-31T15:00:00+00:00",
+      "title": "As EUDR Takes Effect, Coffee Producers Face Uneven Prospects",
+      "source": "Daily Coffee News",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/31/as-eudr-takes-effect-coffee-producers-face-uneven-prospects/",
+      "summary": "After two years of delays, Europe’s landmark anti-deforestation law began applying yesterday, with potentially far-reaching implications for global coffee producers and buyers — including in the United States. The European...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-landscape-EUDR-1-620x422.jpg",
+      "publishedAt": "2026-12-31T15:01:34+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-1",
       "rank": 1
     },
     {
-      "title": "Second-Flush Matcha for Milk Drinks: When It Works and How to Test It",
-      "source": "Barista Magazine",
-      "sourceUrl": "https://www.baristamagazine.com/second-flush-matcha-for-milk-drinks-when-it-works-and-how-to-test-it/",
-      "summary": "Generally stereotyped as “low-quality”, second-flush matcha can fit into a café’s operations without a sacrifice in flavor. BY HIROSHI ASAMI BARISTA MAGAZINE ONLINE Featured photo by Eduardo Ramos What to know: While first-flush matcha is [...] The post Second-Flush Matcha for Mi",
-      "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/Second-Flush-Matcha-featured-image-12.30.2026.avif",
-      "publishedAt": "2026-12-30T15:00:00+00:00",
+      "title": "2026 in Review: Home Coffee Equipment Adds Complexity and Automation",
+      "source": "Daily Coffee News",
+      "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-home-coffee-equipment-adds-complexity-and-automation/",
+      "summary": "For home coffee practitioners, 2026 was a year in which the makers of brewing and roasting equipment explored some of the finer details. From subtle adjustments to roast profiles to...",
+      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/new-home-coffee-brewers-1-620x400.png",
+      "publishedAt": "2026-12-29T13:51:17+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-2",
       "rank": 2
     },
     {
-      "title": "2026 in Review: Coffee Roasting Equipment Big on Small Batches",
-      "source": "Daily Coffee News",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/28/2026-in-review-coffee-roasting-equipment-big-on-small-batches/",
-      "summary": "The new technology and equipment that launched for coffee roasting professionals this year show an industry inspired to move forward, but not without prudence. For all the audacity involved in...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Untitled-Design-620x400.png",
-      "publishedAt": "2026-12-28T13:26:44+00:00",
+      "title": "Researchers Optimize Coffee Aroma Extraction from Spent Grounds Using Rice Bran Oil and Subcritical Water",
+      "source": "Coffee Talk",
+      "sourceUrl": "https://coffeetalk.com/top-news/researchers-optimize-coffee-aroma-extraction-from-spent-grounds-using-rice-bran-oil-and-subcritical-water/",
+      "summary": "Researchers found that combining rice bran oil with subcritical water extraction can effectively separate coffee aromas and phenolic compounds from spent coffee grounds, optimizing extraction conditions. The post Researchers Optimize Coffee Aroma Extraction from Spent Grounds Usi",
+      "image": "https://coffeetalk.com/wp-content/uploads/utsman-media-tyVcPQfncrg-unsplash-scaled.jpg",
+      "publishedAt": "2026-12-16T21:47:36+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-3",
       "rank": 3
     },
     {
-      "title": "2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest",
-      "source": "Daily Coffee News",
-      "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-standout-new-coffee-shops-in-the-rockies-plains-and-southwest/",
-      "summary": "Expansion was the name of the game for a number of established independent specialty coffee purveyors in the Plains, Rockies and Southwestern United States this year. While every new location...",
-      "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/New-Coffee-Shops-Rockies-Soutwest-620x400.png",
-      "publishedAt": "2026-12-23T13:41:40+00:00",
+      "title": "‘Back to Starbucks’ Plan is Gaining Momentum According to CEO Niccol",
+      "source": "Coffee Talk",
+      "sourceUrl": "https://coffeetalk.com/for-roasters-retailers/back-to-starbucks-plan-is-gaining-momentum-according-to-ceo-niccol/",
+      "summary": "Starbucks CEO Brian Niccol reports positive signs from his \"Back to Starbucks\" strategy, focusing on operational efficiency and customer experience amid rising stock performance. The post ‘Back to Starbucks’ Plan is Gaining Momentum According to CEO Niccol appeared first on Coffe",
+      "image": "https://coffeetalk.com/wp-content/uploads/tr-ng-tuy-t-ly-KHi-p6dHwI-unsplash-scaled.jpg",
+      "publishedAt": "2026-12-16T21:30:50+00:00",
       "category": "industry",
       "categoryLabel": "Coffee Industry News & Trade Journals",
       "id": "industry-4",
       "rank": 4
+    },
+    {
+      "title": "Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates",
+      "source": "Fresh Cup",
+      "sourceUrl": "https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/",
+      "summary": "Grief, climate stress, and labor shortages push two growers to trade yield targets for stability, tending the land and the people who work it as one inheritance. The post Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates appea",
+      "image": "https://freshcup.com/wp-content/uploads/2026/12/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-1024x637.png",
+      "publishedAt": "2026-12-16T13:05:00+00:00",
+      "category": "industry",
+      "categoryLabel": "Coffee Industry News & Trade Journals",
+      "id": "industry-5",
+      "rank": 5
     },
     {
       "title": "Why the world’s best coffee could taste worse in the future",
@@ -65,58 +77,94 @@
       "category": "science",
       "categoryLabel": "Coffee Science & Technical",
       "id": "science-1",
-      "rank": 5
+      "rank": 6
+    },
+    {
+      "title": "MSC strengthens coffee export links between Rwanda and global markets",
+      "source": "Comunicaffe International",
+      "sourceUrl": "https://www.comunicaffe.com/msc-strengthens-coffee-export-links-between-rwanda-and-global-markets/",
+      "summary": "",
+      "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+      "publishedAt": "2026-12-31T12:32:02+00:00",
+      "category": "origin",
+      "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+      "id": "origin-1",
+      "rank": 7
+    },
+    {
+      "title": "Saffronate expands wholesale availability through UNFI Endless Aisle, introducing saffron-infused coffee to retailers",
+      "source": "Comunicaffe International",
+      "sourceUrl": "https://www.comunicaffe.com/saffronate-expands-wholesale-availability-through-unfi-endless-aisle-introducing-saffron-infused-coffee-to-retailers/",
+      "summary": "",
+      "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+      "publishedAt": "2026-12-31T12:27:02+00:00",
+      "category": "origin",
+      "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+      "id": "origin-2",
+      "rank": 8
     }
   ],
   "byCategory": {
     "industry": [
       {
-        "title": "2026 Rewind: Our Top 10 Most-Read Articles of the Year",
-        "source": "Barista Magazine",
-        "sourceUrl": "https://www.baristamagazine.com/looking-back-on-our-top-stories-of-2026/",
-        "summary": "From travel to gear to people, it’s a countdown of our most-popular online articles from the past year. FROM STAFF REPORTS Much like coffee, the end of another year is always a little bittersweet—but with [...] The post 2026 Rewind: Our Top 10 Most-Read Articles of the Year appea",
-        "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/2026-year-in-review-featured-image-12.31.2026-1.jpeg",
-        "publishedAt": "2026-12-31T15:00:00+00:00",
+        "title": "As EUDR Takes Effect, Coffee Producers Face Uneven Prospects",
+        "source": "Daily Coffee News",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/31/as-eudr-takes-effect-coffee-producers-face-uneven-prospects/",
+        "summary": "After two years of delays, Europe’s landmark anti-deforestation law began applying yesterday, with potentially far-reaching implications for global coffee producers and buyers — including in the United States. The European...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/coffee-landscape-EUDR-1-620x422.jpg",
+        "publishedAt": "2026-12-31T15:01:34+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-1",
         "rank": 1
       },
       {
-        "title": "Second-Flush Matcha for Milk Drinks: When It Works and How to Test It",
-        "source": "Barista Magazine",
-        "sourceUrl": "https://www.baristamagazine.com/second-flush-matcha-for-milk-drinks-when-it-works-and-how-to-test-it/",
-        "summary": "Generally stereotyped as “low-quality”, second-flush matcha can fit into a café’s operations without a sacrifice in flavor. BY HIROSHI ASAMI BARISTA MAGAZINE ONLINE Featured photo by Eduardo Ramos What to know: While first-flush matcha is [...] The post Second-Flush Matcha for Mi",
-        "image": "https://www.baristamagazine.com/wp-content/uploads/2026/12/Second-Flush-Matcha-featured-image-12.30.2026.avif",
-        "publishedAt": "2026-12-30T15:00:00+00:00",
+        "title": "2026 in Review: Home Coffee Equipment Adds Complexity and Automation",
+        "source": "Daily Coffee News",
+        "sourceUrl": "https://dailycoffeenews.com/2026/12/29/2026-in-review-home-coffee-equipment-adds-complexity-and-automation/",
+        "summary": "For home coffee practitioners, 2026 was a year in which the makers of brewing and roasting equipment explored some of the finer details. From subtle adjustments to roast profiles to...",
+        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/new-home-coffee-brewers-1-620x400.png",
+        "publishedAt": "2026-12-29T13:51:17+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-2",
         "rank": 2
       },
       {
-        "title": "2026 in Review: Coffee Roasting Equipment Big on Small Batches",
-        "source": "Daily Coffee News",
-        "sourceUrl": "https://dailycoffeenews.com/2026/12/28/2026-in-review-coffee-roasting-equipment-big-on-small-batches/",
-        "summary": "The new technology and equipment that launched for coffee roasting professionals this year show an industry inspired to move forward, but not without prudence. For all the audacity involved in...",
-        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/Untitled-Design-620x400.png",
-        "publishedAt": "2026-12-28T13:26:44+00:00",
+        "title": "Researchers Optimize Coffee Aroma Extraction from Spent Grounds Using Rice Bran Oil and Subcritical Water",
+        "source": "Coffee Talk",
+        "sourceUrl": "https://coffeetalk.com/top-news/researchers-optimize-coffee-aroma-extraction-from-spent-grounds-using-rice-bran-oil-and-subcritical-water/",
+        "summary": "Researchers found that combining rice bran oil with subcritical water extraction can effectively separate coffee aromas and phenolic compounds from spent coffee grounds, optimizing extraction conditions. The post Researchers Optimize Coffee Aroma Extraction from Spent Grounds Usi",
+        "image": "https://coffeetalk.com/wp-content/uploads/utsman-media-tyVcPQfncrg-unsplash-scaled.jpg",
+        "publishedAt": "2026-12-16T21:47:36+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-3",
         "rank": 3
       },
       {
-        "title": "2026 in Review: Standout New Coffee Shops in the Rockies, Plains and Southwest",
-        "source": "Daily Coffee News",
-        "sourceUrl": "https://dailycoffeenews.com/2026/12/23/2026-in-review-standout-new-coffee-shops-in-the-rockies-plains-and-southwest/",
-        "summary": "Expansion was the name of the game for a number of established independent specialty coffee purveyors in the Plains, Rockies and Southwestern United States this year. While every new location...",
-        "image": "https://dailycoffeenews.com/wp-content/uploads/2026/12/New-Coffee-Shops-Rockies-Soutwest-620x400.png",
-        "publishedAt": "2026-12-23T13:41:40+00:00",
+        "title": "‘Back to Starbucks’ Plan is Gaining Momentum According to CEO Niccol",
+        "source": "Coffee Talk",
+        "sourceUrl": "https://coffeetalk.com/for-roasters-retailers/back-to-starbucks-plan-is-gaining-momentum-according-to-ceo-niccol/",
+        "summary": "Starbucks CEO Brian Niccol reports positive signs from his \"Back to Starbucks\" strategy, focusing on operational efficiency and customer experience amid rising stock performance. The post ‘Back to Starbucks’ Plan is Gaining Momentum According to CEO Niccol appeared first on Coffe",
+        "image": "https://coffeetalk.com/wp-content/uploads/tr-ng-tuy-t-ly-KHi-p6dHwI-unsplash-scaled.jpg",
+        "publishedAt": "2026-12-16T21:30:50+00:00",
         "category": "industry",
         "categoryLabel": "Coffee Industry News & Trade Journals",
         "id": "industry-4",
         "rank": 4
+      },
+      {
+        "title": "Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates",
+        "source": "Fresh Cup",
+        "sourceUrl": "https://freshcup.com/mothering-the-land-how-two-women-producers-are-transforming-coffee-farms-into-resilient-family-estates/",
+        "summary": "Grief, climate stress, and labor shortages push two growers to trade yield targets for stability, tending the land and the people who work it as one inheritance. The post Mothering the Land: How Two Women Producers Are Transforming Coffee Farms Into Resilient Family Estates appea",
+        "image": "https://freshcup.com/wp-content/uploads/2026/12/Copy-of-Template-_-Featured-Image-_-1800-x-1120-px-1024x637.png",
+        "publishedAt": "2026-12-16T13:05:00+00:00",
+        "category": "industry",
+        "categoryLabel": "Coffee Industry News & Trade Journals",
+        "id": "industry-5",
+        "rank": 5
       }
     ],
     "science": [
@@ -130,11 +178,36 @@
         "category": "science",
         "categoryLabel": "Coffee Science & Technical",
         "id": "science-1",
-        "rank": 5
+        "rank": 6
       }
     ],
     "reviews": [],
-    "origin": []
+    "origin": [
+      {
+        "title": "MSC strengthens coffee export links between Rwanda and global markets",
+        "source": "Comunicaffe International",
+        "sourceUrl": "https://www.comunicaffe.com/msc-strengthens-coffee-export-links-between-rwanda-and-global-markets/",
+        "summary": "",
+        "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+        "publishedAt": "2026-12-31T12:32:02+00:00",
+        "category": "origin",
+        "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+        "id": "origin-1",
+        "rank": 7
+      },
+      {
+        "title": "Saffronate expands wholesale availability through UNFI Endless Aisle, introducing saffron-infused coffee to retailers",
+        "source": "Comunicaffe International",
+        "sourceUrl": "https://www.comunicaffe.com/saffronate-expands-wholesale-availability-through-unfi-endless-aisle-introducing-saffron-infused-coffee-to-retailers/",
+        "summary": "",
+        "image": "https://www.comunicaffe.com/wp-content/uploads/2024/03/Cafetto_adv_sito_sq_oct26.jpg",
+        "publishedAt": "2026-12-31T12:27:02+00:00",
+        "category": "origin",
+        "categoryLabel": "Coffee Origin, Sourcing & Global Culture",
+        "id": "origin-2",
+        "rank": 8
+      }
+    ]
   },
   "deleted": [
     {
@@ -214,7 +287,7 @@
     {
       "ok": true,
       "source": "Perfect Daily Grind",
-      "n": 0,
+      "n": 30,
       "url": "https://perfectdailygrind.com/feed"
     },
     {
@@ -230,9 +303,9 @@
       "url": "https://standartmag.com/blogs/journal.atom"
     },
     {
-      "ok": true,
+      "ok": false,
       "source": "Barista Magazine",
-      "n": 30,
+      "error": "<urlopen error timed out>",
       "url": "https://www.baristamagazine.com/feed/"
     },
     {
@@ -244,13 +317,13 @@
     {
       "ok": true,
       "source": "Coffee Talk",
-      "n": 0,
+      "n": 30,
       "url": "https://www.coffeetalk.com/feed/"
     },
     {
       "ok": true,
       "source": "Barista Hustle",
-      "n": 0,
+      "n": 30,
       "url": "https://www.baristahustle.com/feed/"
     },
     {
@@ -313,7 +386,7 @@
     {
       "ok": true,
       "source": "ScienceDaily",
-      "n": 58,
+      "n": 94,
       "url": "google-news",
       "via": "google-news"
     },
@@ -343,9 +416,9 @@
       "url": "https://www.home-barista.com/rss.xml"
     },
     {
-      "ok": false,
+      "ok": true,
       "source": "Coffee Chronicler",
-      "error": "HTTP Error 415: Unsupported Media Type",
+      "n": 30,
       "url": "https://coffeechronicler.com/feed/"
     },
     {
@@ -383,7 +456,7 @@
     {
       "ok": true,
       "source": "Perfect Daily Grind Origins",
-      "n": 0,
+      "n": 30,
       "url": "https://perfectdailygrind.com/category/origins/feed/"
     },
     {
@@ -409,21 +482,21 @@
     {
       "ok": true,
       "source": "Comunicaffe",
-      "n": 79,
+      "n": 80,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "Fairtrade",
-      "n": 8,
+      "n": 9,
       "url": "google-news",
       "via": "google-news"
     },
     {
       "ok": true,
       "source": "International Coffee Organization",
-      "n": 15,
+      "n": 16,
       "url": "google-news",
       "via": "google-news"
     },
